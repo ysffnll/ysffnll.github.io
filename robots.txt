@@ -1,3 +1,30 @@
+# MORYUNA Studio crawl policy. Every group below allows the whole site; the groups are explicit so
+# the intent is on record, and so a bot that matches a named group reads that group, not "*".
+
+# --- Search and answer bots: always allowed. These are what make the site findable and quotable. ---
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+# --- Training bots: DISALLOWED (owner decision 2026-11-29). ---
+# These collect data for model training only; they do not decide search or answer visibility
+# (Googlebot, Bingbot, OAI-SearchBot, PerplexityBot and Claude-SearchBot above stay allowed).
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
+
+# --- Everyone else ---
 User-agent: *
 Allow: /
 
