@@ -1,0 +1,1 @@
+export{t as FIXED_SCENES}from"./plates-CkfN9V5B.js";
