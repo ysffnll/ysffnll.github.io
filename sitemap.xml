@@ -26,17 +26,107 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/ametist/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/aytasi/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/hikayemiz/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/hikayemiz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/hikayemiz/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/en/journal/stones/amethyst/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/en/journal/stones/moonstone/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/en/journal/stones/tigers-eye/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/en/journal/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/en/our-story/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/hikayemiz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/hikayemiz/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/es/cuaderno/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/" />
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/es/nuestra-historia/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/hikayemiz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/hikayemiz/" />
   </url>
 </urlset>
