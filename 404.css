@@ -12,4 +12,4 @@ a { color: var(--accent); text-underline-offset: 3px; }
 a:first-child { font-weight: 600; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 /* with the script only the visitor's language shows; without it the three stay (crawlers and script-less visitors) */
-html[data-pick="tr"] section:not([data-lang="tr"]), html[data-pick="en"] section:not([data-lang="en"]), html[data-pick="es"] section:not([data-lang="es"]) { display: none; }
+html[data-pick="tr"] section:not([data-lang="tr"]), html[data-pick="en"] section:not([data-lang="en"]), html[data-pick="es"] section:not([data-lang="es"]), html[data-pick="de"] section:not([data-lang="de"]) { display: none; }

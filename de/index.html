@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="de" class="atelier">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Content-Security-Policy (decision D24). GitHub Pages cannot send headers, so the policy is a meta tag; it must stay the
+         first element after charset. The strictest policy the production build really runs under (tools/qa/storage-check.mjs walks
+         the build on a phone and a laptop profile and fails on any securitypolicyviolation). The hashes are filled by the build
+         (tools/privacy-plugin.mjs). Why each relaxation exists:
+           script-src 'self' + hashes   no 'unsafe-inline', no 'unsafe-eval'. Inline boot scripts ship in this file (the stage
+                                        poster, first screen and workshop recovery); the build hashes their exact bytes.
+           style-src-elem 'self' + hash a stylesheet only from our own files; the one extra hash is the single <style> that the
+                                        opt-in ?olcum=1 measurement strip (src/olcum.js) creates; the build derives it from the source.
+           style-src-attr 'unsafe-inline' the editing surface (src/a2-surface.js) renders strand positions and widths as style="..."
+                                        attributes in its markup. Attributes only: never a <style> element, never a stylesheet.
+           img-src data: blob:          the finish sheet's picture and 3D stills are blob: URLs (dropping blob: makes the walk report img-src violations); the atmosphere art and thumbnails are data: URLs.
+           connect-src blob:            blob: pictures are read back through fetch (measured: the walk needs no data: here); 'self' covers every asset and the local owner API.
+           everything else              default-src 'none': no frames, workers, media, plugins or foreign hosts; base-uri and form-action 'self'.
+         What a meta policy cannot do: frame-ancestors, sandbox and report-uri/report-to are ignored in a meta tag (clickjacking
+         protection and violation reports need a real response header, for example a Cloudflare Response Header Transform Rule). -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5s2Olcyf45Ot99LFUqY2Cj2Meiejx8tzfxXPeU0NL20=' 'sha256-CXhmiOTI0ICnQHIu2IwUcafFEmYfs3KUmCLh3geWB/U=' 'sha256-USJRcWKda0Lj+vY8HHgyLKM6DCZfHrjUWwIUlDtqZX0=' 'sha256-dJasD24LJTTZWWbBEIFrRs+SisGahI7igM78Aby6qbE=' 'sha256-np+8y9s0JqrgLzgc5LikPxhJF5ZWTOg1iA6q1d2+wlM=' 'sha256-gtR1paeajTwpxoCMO9k7Qr8tS3/OwACleqQXROaD1yA='; style-src 'self'; style-src-elem 'self' 'sha256-6vB4R6CuONrVxxt/MoHNhbZDQpKPJSN6Fr3hCE+PHRo='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F5F0E8" />
+    <!-- Görünüm (src/theme.js, docs/guides/gorunum.md): sets <html data-theme="light|dark"> before the first paint from the stored choice (Sistem | Gündüz | Gece) and the system's colour scheme, so the page never flashes the other theme. Same rules as resolveTheme() in src/theme.js (a test runs this script against it); the build hashes its exact bytes into the policy above. -->
+    <meta name="color-scheme" content="light" />
+    <script id="theme-boot">(function(){var d=document.documentElement,c='system',q=/[?&]qaSession=([a-z0-9-]{8,64})(?:[&#]|$)/.exec(location.search),m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)');try{var v=localStorage.getItem((q?'jew-studio.qa.'+q[1]+'.':'')+'moryuna.gorunum.v1');if(v==='light'||v==='dark')c=v}catch(e){}var t=c==='system'?(m&&m.matches?'dark':'light'):c;d.setAttribute('data-theme',t);d.setAttribute('data-theme-choice',c);d.style.colorScheme=t;var s=document.querySelector('meta[name="color-scheme"]');if(s)s.setAttribute('content',t);if(t==='dark'){var b=document.querySelector('meta[name="theme-color"]');if(b)b.setAttribute('content','#241F1B')}})();</script>
+    <link rel="icon" href="/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/moryuna-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/moryuna-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/moryuna-180.png" />
+    <!-- Home Screen web app (docs/guides/ana-ekran.md): opened from the Home Screen icon the site has no browser bars. No service worker (the
+         privacy page says so); the manifest only names the app, its icons and colours. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="MORYUNA" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!--seo:head-->
+    <title>Natursteinarmband und Halskette selbst gestalten | MORYUNA</title>
+    <meta name="description" content="Gestalten Sie Armbänder und Halsketten aus Natursteinen in 3D. Wählen Sie Perlen, Größen und Anordnung. Nur Gestaltung, keine Bestellungen. Beispielpreise." />
+    <link rel="canonical" href="https://tasarla.moryuna.com/de/" />
+    <link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/tr/" />
+    <link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
+    <link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
+    <link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/" />
+    <link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tr/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MORYUNA" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:url" content="https://tasarla.moryuna.com/de/" />
+    <meta property="og:title" content="MORYUNA Studio | Gestalten Sie Ihren eigenen Natursteinschmuck" />
+    <meta property="og:description" content="Gestalten Sie Armbänder und Halsketten aus Natursteinen in 3D. Wählen Sie Perlen, Anordnung und Maße selbst. Keine Bestellungen möglich. Unverbindliche Preisbeispiele." />
+    <meta property="og:image" content="https://tasarla.moryuna.com/share/moryuna-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MORYUNA – ein Armband aus Natursteinen" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MORYUNA Studio | Gestalten Sie Ihren eigenen Natursteinschmuck" />
+    <meta name="twitter:description" content="Gestalten Sie Armbänder und Halsketten aus Natursteinen in 3D. Wählen Sie Perlen, Anordnung und Maße selbst. Keine Bestellungen möglich. Unverbindliche Preisbeispiele." />
+    <meta name="twitter:image" content="https://tasarla.moryuna.com/share/moryuna-share.jpg" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tasarla.moryuna.com/#marka","name":"MORYUNA","alternateName":"MORYUNA Studio","url":"https://tasarla.moryuna.com/","logo":"https://tasarla.moryuna.com/icons/moryuna-192.png","description":"MORYUNA ist eine Schmuckmarke mit Sitz in der Türkei, die sich auf handgefertigte Armbänder und Halsketten aus Natursteinen spezialisiert hat.","sameAs":["https://www.instagram.com/moryuna.co/","https://www.tiktok.com/@moryuna.com","https://tr.pinterest.com/moryunajewelry/","https://www.youtube.com/@moryuna","https://www.facebook.com/people/Moryuna/61596409244888/"]},{"@type":"WebSite","@id":"https://tasarla.moryuna.com/#site","name":"MORYUNA","alternateName":["MORYUNA Studio","Moryuna"],"url":"https://tasarla.moryuna.com/","description":"Das MORYUNA Studio ist ein browserbasiertes 3D-Designatelier für Armbänder und Halsketten aus Natursteinen. Bestellungen sind derzeit nicht möglich.","inLanguage":["tr","en","es","de"],"publisher":{"@id":"https://tasarla.moryuna.com/#marka"}},{"@type":"WebApplication","@id":"https://tasarla.moryuna.com/de/#studio","name":"MORYUNA Studio","url":"https://tasarla.moryuna.com/de/","description":"Ein 3D-Konfigurator im Browser, mit dem Sie Armbänder und Halsketten aus Natursteinen gestalten und Perlen, Anordnung und Maße individuell anpassen können. Bestellungen sind derzeit nicht möglich. Die angezeigten Preise sind unverbindliche Preisbeispiele.","applicationCategory":"DesignApplication","operatingSystem":"Web","inLanguage":"de","publisher":{"@id":"https://tasarla.moryuna.com/#marka"},"isPartOf":{"@id":"https://tasarla.moryuna.com/#site"}}]}</script>
+    <!--/seo:head-->
+    <!-- Brand serif (Gelasio, src/brand-font.css): the wordmark and the first heading; both unicode subsets, because the first screen requests latin-ext too (measured: it arrives 1-2 s after first paint when not preloaded; Turkish ğ ş İ are in latin-ext). -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/ba5b902e472cfe3456eba6b2d8fcf2d237988ff181d8da3cb5cf839de989ab15.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/2f3f0cd292326e19687d727f87400d91632ab2ab3a0020a187ce22db6f358961.woff2" />
+    <!-- L6 stage loading: decides before any stylesheet or module whether the stage shows the captured first frame of the default model ("photo", one poster preloaded for this aspect) or only its backdrop until stage-loading.js draws the piece ("piece"). Generated by tools/stage-poster/capture.mjs from src/stage-poster.json. -->
+    <script id="stage-poster-boot">(function(){var manifest={"recipeKey":"94e68a2e:4839","stageVersion":"204491411ab199a7","aspects":{"phone":{"url":"/stage-poster/phone-d8b85ba5d41a.webp","width":390,"height":316,"centroid":[192.96,162.22],"backdrop":["#e0e5ea","#e7ebef","#eff1f5","#f5f6f7","#f1f2f4"],"braceletBox":[36,61,317,205],"necklaceBox":[80,10,229,237],"samples":[[320,205,0.72152,157.43,105.92,"h",320,640],[320,282,0.80036,158.51,142.91,"w",320,740],[360,282,0.90689,177.71,145.15,"w",360,740],[375,284,0.94727,185.17,146.99,"w",375,812],[390,316,1.00005,192.51,162.51,"w",390,844],[393,324,1.00765,194.59,165.94,"w",393,852],[412,405,1.06772,203.8,203.24,"w",412,915],[430,422,1.11528,212.49,211.58,"w",430,932],[360,272,0.89819,177.78,140.49,"w",360,800],[414,296,1.05219,204.84,154.88,"w",414,736],[414,972,1.16351,205.49,474.27,"w",768,1024],[414,1128,1.16667,205.24,550.51,"w",768,1180],[320,202,0.70706,158.01,104.36,"h",320,660],[320,222,0.77853,157.12,114.26,"w",320,680],[320,242,0.77563,157.74,124.23,"w",320,700],[320,262,0.78797,158.03,133.28,"w",320,720],[320,232,0.78045,157.22,118.56,"w",320,690],[340,242,0.82783,167.64,125.13,"w",340,700],[360,232,0.84278,177.77,119.82,"w",360,690],[375,282,0.945,185.53,146.14,"w",375,740],[390,302,0.99699,193.17,156.59,"w",390,760],[412,270,0.97213,203.79,141.11,"h",412,780],[421,308,0.97852,207.95,161.38,"w",780,360],[442,328,1.03358,218.76,171.47,"w",820,380],[480,348,1.1197,236.96,182.05,"w",880,400],[500,352,1.16364,247.38,185.06,"w",900,412],[624,708,1.78355,309.54,364.51,"w",1024,768],[412,300,1.05659,203.49,156.72,"w",412,740],[412,320,1.0568,204.13,165.49,"h",412,760],[412,290,1.03352,204.02,151.65,"h",412,800],[414,270,0.97252,204.34,140.87,"h",414,780],[432,308,1.00448,213.37,161.96,"w",800,360],[455,338,1.06331,225.4,176.48,"w",844,390],[532,370,1.23748,263.3,194.42,"w",932,430]],"night":{"url":"/stage-poster/phone-night-b9139d5aa277.webp","backdrop":["#090b0f","#121216","#201f20","#252428","#17191f"]}},"desktop":{"url":"/stage-poster/desktop-88d76db9f9d8.webp","width":1040,"height":840,"centroid":[515.49,427.85],"backdrop":["#e0e5ea","#e8ebef","#eff1f4","#f5f6f7","#f1f2f4"],"braceletBox":[127,188,785,498],"necklaceBox":[85,63,869,665],"samples":[[780,700,0.75043,386,356.05,"w",1180,760],[880,660,0.83972,435.59,341.39,"w",1280,720],[880,740,0.84407,435.36,377.97,"w",1280,800],[966,708,0.92423,479.29,362.21,"w",1366,768],[1040,840,1.00013,515.55,427.82,"w",1440,900],[1136,804,1.08559,562.77,414.99,"w",1536,864],[1280,990,1.2285,634.31,505.95,"w",1680,1050],[1520,1020,1.44809,754.45,527.35,"w",1920,1080],[880,964,0.85747,436.72,482.33,"w",1280,1024]],"night":{"url":"/stage-poster/desktop-night-593be04eb7d4.webp","backdrop":["#0b0c10","#131316","#1f1e1f","#242325","#17191e"]}},"landscape":{"url":"/stage-poster/landscape-4b093f3e0427.webp","width":740,"height":252,"centroid":[233.05,133.74],"backdrop":["#e1e6eb","#e5e8ed","#eaeef1","#eff1f4","#f2f3f5"],"braceletBox":[97,47,283,176],"necklaceBox":[103,20,268,197],"samples":[[320,200,0.49727,158.85,72.31,"w",320,568],[375,209,0.83484,185.58,107.74,"h",375,667],[360,205,0.81451,177.44,105.92,"h",360,640],[568,212,0.79952,166.35,109.99,"w",568,320],[600,252,0.84865,176.01,131.27,"w",600,360],[640,252,0.90746,187.9,132.08,"w",640,360],[667,267,0.94978,196.25,139.84,"w",667,375],[700,252,1.00016,210.84,133.99,"h",700,360],[700,292,1.02929,210.42,152.55,"w",700,400],[720,292,1.08702,220.61,153.25,"w",720,400],[740,252,1.00017,232.55,133.85,"h",740,360],[740,282,1.13135,231.42,150.15,"w",740,390],[760,252,1.0006,243.54,133.68,"h",760,360]],"night":{"url":"/stage-poster/landscape-night-f3852c77842e.webp","backdrop":["#0a0c0f","#0f0f13","#161619","#1a1b1f","#1a1b21"]}}}};function stagePosterRecipeKey(recipe) { if (!recipe || typeof recipe !== 'object' || !Array.isArray(recipe.occurrences)) return null; var ids = {}; for (var i = 0; i < recipe.occurrences.length; i++) { var id = recipe.occurrences[i] && recipe.occurrences[i].id; if (typeof id === 'string' && !Object.prototype.hasOwnProperty.call(ids, id)) ids[id] = '#' + i; } var copy = {}; for (var key in recipe) if (Object.prototype.hasOwnProperty.call(recipe, key)) copy[key] = recipe[key]; copy.id = null; copy.name = null; var text = JSON.stringify(copy, function (k, value) { return typeof value === 'string' && Object.prototype.hasOwnProperty.call(ids, value) ? ids[value] : value; }); var hash = 0x811c9dc5; for (var j = 0; j < text.length; j++) { hash ^= text.charCodeAt(j); hash = Math.imul(hash, 0x01000193) >>> 0; } return ('0000000' + hash.toString(16)).slice(-8) + ':' + text.length; } function stagePosterMode(env, recipeKey, keyOf) { try { if (env.dark === true && env.night !== true) return 'piece'; var search = String(env.search || ''), hash = String(env.hash || ''); if (/(?:^#|&)([dj])=([A-Za-z0-9_-]*)/.test(hash)) return 'piece'; var qa = /[?&]qaSession=([^&#]*)/.exec(search); var prefix = ''; if (qa) { var session = decodeURIComponent(qa[1]); if (!/^[a-z0-9-]{8,64}$/.test(session)) return 'piece'; prefix = 'jew-studio.qa.' + session + '.'; } var storage = env.storage; if (!storage) return 'piece'; if (storage.getItem(prefix + 'jew-studio.started.v1') === '1') return 'piece'; var saved = storage.getItem(prefix + 'jew-studio.recipe.v1'); if (!saved) return recipeKey ? 'photo' : 'piece'; return recipeKey && keyOf(JSON.parse(saved)) === recipeKey ? 'photo' : 'piece'; } catch (error) { return 'piece'; } } function stagePosterAspect(width, height) { if (!(width > 0) || !(height > 0)) return null; if (width > 760) return 'desktop'; return width / height >= 1.6 ? 'landscape' : 'phone'; } function stagePosterPlacement(entry, width, height, win) { if (!entry || !(width > 0) || !(height > 0) || !entry.samples || !entry.samples.length) return null; var lw = Math.log(width), lh = Math.log(height), rows = [], tall = Math.round(height) > Math.round(width) * 1.1, same = 0, orient = 0, sameO = 0; if (win && win[0] > 0 && win[1] > 0) orient = win[0] > win[1] ? 1 : -1; for (var t = 0; t < entry.samples.length; t++) { var q = entry.samples[t]; if ((q[1] > q[0] * 1.1) !== tall) continue; same++; if (orient && q[6] > 0 && q[7] > 0 && (q[6] > q[7] ? 1 : -1) === orient) sameO++; } for (var i = 0; i < entry.samples.length; i++) { var s = entry.samples[i], dw = Math.log(s[0]) - lw, dh = Math.log(s[1]) - lh; if (same && (s[1] > s[0] * 1.1) !== tall) continue; if (sameO && !(s[6] > 0 && s[7] > 0 && (s[6] > s[7] ? 1 : -1) === orient)) continue; rows.push({ d: dw * dw + dh * dh, scale: s[2] * (s[5] === 'h' ? height / s[1] : width / s[0]), u: s[3] / s[0], v: s[4] / s[1] }); } rows.sort(function (a, b) { return a.d - b.d; }); var near = rows.slice(0, 4), total = 0, scale = 0, u = 0, v = 0; if (near[0].d < 1e-10) near = [near[0]]; for (var j = 0; j < near.length; j++) { var w = near.length === 1 ? 1 : 1 / near[j].d; total += w; scale += w * near[j].scale; u += w * near[j].u; v += w * near[j].v; } scale /= total; u /= total; v /= total; return { scale: scale, width: entry.width * scale, height: entry.height * scale, left: u * width - entry.centroid[0] * scale, top: v * height - entry.centroid[1] * scale }; } function stagePosterCovers(entry, width, height) { if (!entry || !(width > 0) || !(height > 0) || !entry.samples || !entry.samples.length) return false; var tall = Math.round(height) > Math.round(width) * 1.1, minW = Infinity, minH = Infinity, any = false; for (var i = 0; i < entry.samples.length; i++) { var s = entry.samples[i]; if ((s[1] > s[0] * 1.1) !== tall) continue; any = true; if (s[0] < minW) minW = s[0]; if (s[1] < minH) minH = s[1]; } if (!any) for (var j = 0; j < entry.samples.length; j++) { minW = Math.min(minW, entry.samples[j][0]); minH = Math.min(minH, entry.samples[j][1]); } return width >= minW * 0.96 && height >= minH * 0.96; } function stagePosterSweep(entry, place) { if (!entry || !entry.backdrop || !entry.backdrop.length || !place) return ''; var stops = []; for (var i = 0; i < entry.backdrop.length; i++) stops.push(entry.backdrop[i] + ' ' + (place.top + place.height * i / (entry.backdrop.length - 1)).toFixed(1) + 'px'); return 'linear-gradient(180deg, ' + stops.join(', ') + ')'; } function stagePosterExpectedBox(manifest, viewWidth, viewHeight) { var best = null, bestD = Infinity; for (var name in manifest.aspects) { var rows = manifest.aspects[name].samples || []; for (var i = 0; i < rows.length; i++) { var r = rows[i]; if (!(r[6] > 0 && r[7] > 0)) continue; var dw = Math.log(r[6] / viewWidth), dh = Math.log(r[7] / viewHeight), d = dw * dw + dh * dh; if (d < bestD) { bestD = d; best = r; } } } if (!best) return null; return [Math.max(1, viewWidth - (best[6] - best[0])), Math.max(1, viewHeight - (best[7] - best[1]))]; } function stagePosterMount(doc, poster) { var root = doc.documentElement, scene = doc.getElementById('scene'), img = doc.getElementById('scene-poster'); if (!scene || !img || !poster) return null; if (root.getAttribute('data-stage-poster') !== 'photo') { img.hidden = true; return null; } var box = scene.getBoundingClientRect(), size = [box.width, box.height], studio = doc.getElementById('studio'); var view = doc.defaultView; if (studio && (studio.getAttribute('data-mode') !== 'kesfet' || root.getAttribute('data-boot-modeller') === 'true') && !root.hasAttribute('data-stage-modeller') && view) size = poster.expected(poster.manifest, view.innerWidth, view.innerHeight) || size; var aspect = poster.aspect(size[0], size[1]), entry = aspect && poster.manifest.aspects[aspect]; var place = entry && poster.covers(entry, size[0], size[1]) && poster.place(entry, size[0], size[1], view ? [view.innerWidth, view.innerHeight] : null); if (!place) { img.hidden = true; return null; } var night = poster.night === true; if (night && !entry.night) { img.hidden = true; return null; } var url = night ? entry.night.url : entry.url; if (img.getAttribute('src') !== url) img.setAttribute('src', url); img.style.left = place.left.toFixed(2) + 'px'; img.style.top = place.top.toFixed(2) + 'px'; img.style.width = place.width.toFixed(2) + 'px'; img.style.height = place.height.toFixed(2) + 'px'; var sweep = scene.querySelector('.stage-loading-backdrop'); if (sweep) sweep.style.setProperty('--stage-loading-sweep', poster.sweep(night ? { backdrop: entry.night.backdrop } : entry, place)); img.hidden = false; img.setAttribute('data-aspect', aspect); return { aspect: aspect, place: place, box: [box.width, box.height], laidOutFor: size }; } function stagePosterBootModeller(doc) { var root = doc.documentElement, studio = doc.getElementById('studio'), bar = doc.getElementById('kesfet-bar'); if (studio && !studio.hasAttribute('data-edit-state')) studio.setAttribute('data-edit-state', 'idle'); if (root.getAttribute('data-stage-poster') !== 'photo' || !studio || !bar || studio.hasAttribute('data-mode')) return false; root.setAttribute('data-boot-modeller', 'true'); studio.setAttribute('data-mode', 'kesfet'); bar.setAttribute('data-first', 'true'); bar.setAttribute('data-featured', 'true'); var show = { 'kesfet-headline': true, 'kesfet-exit': false, 'kesfet-apply-help': false }; for (var id in show) { var el = doc.getElementById(id); if (el) el.hidden = !show[id]; } var name = doc.getElementById('kesfet-name'); if (name && !name.textContent) name.textContent = '\u00a0'; bar.hidden = false; var height = Math.ceil(bar.getBoundingClientRect().height); if (height > 0) studio.style.setProperty('--kesfet-bar-height', height + 'px'); return true; } var dark=document.documentElement.getAttribute('data-theme')==='dark',night=dark;try{for(var n in manifest.aspects)if(!manifest.aspects[n].night)night=false;}catch(e){night=false;}var mode='piece';try{mode=stagePosterMode({search:location.search,hash:location.hash,storage:window.localStorage,dark:dark,night:night},manifest.recipeKey,stagePosterRecipeKey);}catch(e){}document.documentElement.setAttribute('data-stage-poster',mode);window.__jewStagePoster={manifest:manifest,mode:mode,night:night,key:stagePosterRecipeKey,aspect:stagePosterAspect,place:stagePosterPlacement,covers:stagePosterCovers,sweep:stagePosterSweep,expected:stagePosterExpectedBox,mount:function(){try{return stagePosterMount(document,window.__jewStagePoster);}catch(e){return null;}},modeller:function(){try{var on=stagePosterBootModeller(document);if(on)window.__jewStagePoster.mount();return on;}catch(e){return false;}}};if(mode==='photo'){try{var x=document.createElement('link');x.rel='expect';x.href='#kesfet-boot';x.setAttribute('blocking','render');document.head.appendChild(x);}catch(e){}}if(mode==='photo'){try{var box=stagePosterExpectedBox(manifest,window.innerWidth,window.innerHeight),name=box&&stagePosterAspect(box[0],box[1]),a=name&&stagePosterCovers(manifest.aspects[name],box[0],box[1])&&manifest.aspects[name];if(a){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=night?a.night.url:a.url;l.setAttribute('fetchpriority','high');document.head.appendChild(l);}}catch(e){}}})();</script><!-- /stage-poster-boot -->
+    <!-- No image preloads in markup: the default stage is "Stüdyo" (photo-s1), a procedural sweep with no fetch.
+         Preload only what a fresh session shows in the first seconds (guarded by src/startup-assets.test.js). -->
+    <!-- Keep the cascade explicit and the semantic fallback styled without JS. -->
+    <script id="workshop-boot-recovery">
+      // The module did not load, so no dictionary is there: the two lines of this screen are written in the four languages here
+      // (?lang=, the saved choice, the browser's language: the same order src/i18n/locale.js uses).
+      var bootWords = (function () {
+        var words = { tr: ['Atölye yüklenemedi.', 'Yeniden dene'], en: ['The studio could not be loaded.', 'Try again'], es: ['No se pudo cargar el taller.', 'Inténtalo de nuevo'], de: ['Das Studio konnte nicht geladen werden.', 'Erneut versuchen'] };
+        try {
+          var chosen = /^\/(tr|en|es|de)(?:\/|$)/.exec(location.pathname) || /[?&]lang=(tr|en|es|de)(?:&|#|$)/.exec(location.search), saved = null;
+          try { saved = localStorage.getItem('moryuna.locale.v1'); } catch (storageError) { saved = null; }
+          var guess = String((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase();
+          var code = chosen ? chosen[1] : (words[saved] ? saved : (words[guess] ? guess : 'tr'));
+          return words[code];
+        } catch (error) { return words.tr; }
+      })();
+      document.addEventListener('error', event => {
+        if (event.target !== document.querySelector('script[type="module"][src]')) return;
+        const showRetry = () => {
+          const scene = document.getElementById('scene');
+          const message = document.querySelector('#scene-fallback .scene-fallback-message');
+          scene.setAttribute('aria-busy', 'false');
+          message.setAttribute('role', 'status');
+          message.querySelector('.stage-loading-mark').hidden = true;
+          message.querySelector('p').textContent = bootWords[0];
+          document.getElementById('kesfet-apply').disabled = true;
+          const retry = document.getElementById('retry-assets');
+          retry.textContent = bootWords[1];
+          retry.hidden = false;
+          retry.addEventListener('click', () => location.reload());
+        };
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showRetry, { once: true });
+        else showRetry();
+      }, true);
+    </script>
+    <!-- Retain Sedef surfaces; the final layer owns workshop layout. -->
+    <!-- L6: the stage while 3D loads (poster, drawing of the piece, loading mark, fade). -->
+    <!-- R1b Modeller front door: bar, picker and doors. Before the shell layer. -->
+    <!-- R2 menu: short menu, sub-views, Ortam, Tasarımlarım, one sheet/dialog style. Before the shell layer. -->
+    <!-- R1a shell: tokens, header, finish dialog. Loaded last on purpose. -->
+    <!-- Tur 2b navigation shell: the bar exists only in a build with two sections or more (src/shell-nav.js). -->
+    <!-- Portre: only the finish dialog's quiet button; the layer's own styles load with its chunk (src/portre/layer.js). -->
+    <!-- Fit and finish: the one place focus rings are placed, and hidden for touch (src/input-modality.js). Loaded last. -->
+    <!-- Fit and finish round 2: the shared rules (stage control row, sheet header, one primary, text fields). Loaded after the rings. -->
+    <!-- Görünüm: the night palette (html[data-theme="dark"]) over the tokens above, and the Menü's Görünüm row. Loaded after every sheet that declares a token (src/theme.js, docs/guides/gorunum.md). -->
+    <script type="module" fetchpriority="low" crossorigin src="/assets/workshop-BO-RXo8Q.js"></script>
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/i18n-w1fyAIQ2.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/entry-notice-tCm8KVkd.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/part-manifest-DRAXDTuk.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/bead-sizing-DiY24YoD.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/three.core-Dp-eO7LC.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/render-path-CGh2SvlU.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/source-presets-D_YOnyLv.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/BufferGeometryUtils-BQUZb3zE.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/appearance-versions-D_4jCH7U.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/stone-profiles-COaDHb9y.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/model-BmfgMFFJ.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/layer-history-D5g3unTN.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/material-measurement-DoOVQVW5.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/material-catalog-binding-Vo9-ovyc.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/production-blueprint-BebsTyhn.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/preload-helper-BLdHbfdN.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/component-registry-DHT2oIVS.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/strand-fit-CqMPSbzc.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/tr-CM48kPK3.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/design-snapshot-Cfc4XTK_.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/a2-items-CEkCJklA.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/motifs-PB8xVykP.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/figure-370721CT.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/mood-DFrDCdYh.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/first-texture-prefetch-CAAzRRb0.js">
+    <link rel="stylesheet" crossorigin href="/assets/entry-notice-DHBm9ooM.css">
+    <link rel="stylesheet" crossorigin href="/assets/workshop-DhIKpnmI.css">
+    <link rel="stylesheet" crossorigin href="/assets/brand-font-ClQOCUaS.css">
+    <link rel="stylesheet" crossorigin href="/assets/shell-nav-C0hghgKl.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#studio" data-i18n="shell.header.skip">Zum Studio springen</a>
+    <header class="site-header">
+      <a class="brand" href="/de/" aria-label="MORYUNA Startseite" data-i18n-attr="aria-label:shell.header.homeLabel"><svg class="brand-monogram" viewBox="40 50 176 160" aria-hidden="true"><g transform="translate(18 18)"><path d="m 193.60257,178.397 h -19.809 V 44.846 h 19.809 v -6.603 h -40.683 l -44.73,110.76 -39.191995,-110.76 h -41.961 v 6.603 h 11.928 c 3.834,0 5.964,1.704 6.39,4.899 v 110.334 c 0,7.455 -1.917,12.993 -5.964,16.401 -1.491,1.278 -6.177,1.917 -14.058,1.917 V 185 h 46.86 v -6.603 c -8.307,0 -12.993,-0.639 -14.484,-2.13 -3.621,-3.621 -5.325,-8.946 -5.325,-16.188 v -106.5 l 47.073,129.291 3.194995,-0.213 51.546,-129.717 v 125.457 h -19.809 V 185 h 59.214 z" fill="currentColor" stroke="none" /><circle cx="110" cy="102" r="7.6" fill="#AF8264" stroke="none" /></g></svg><span>MORYUNA</span></a>
+      <div class="header-note header-save"><span class="save-dot" aria-hidden="true"></span><span id="save-status" role="status" data-i18n="shell.save.idle">Automatisch auf diesem Gerät gespeichert</span></div>
+      <div class="header-actions">
+        <div class="history"><button id="undo" class="icon-button" type="button" title="Rückgängig (Strg+Z)" aria-label="Rückgängig" data-i18n-attr="title:shell.header.undoTitle;aria-label:common.action.undo" disabled><svg class="ui-icon history-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button><button id="redo" class="icon-button" type="button" title="Wiederholen (Strg+Umschalt+Z)" aria-label="Wiederholen" data-i18n-attr="title:shell.header.redoTitle;aria-label:common.action.redo" disabled><svg class="ui-icon history-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button></div>
+        <a class="header-new text-button" href="#design-start" role="button" aria-haspopup="dialog" aria-controls="workshop-tools" data-workspace-target data-workshop-task="new" data-i18n-attr="aria-label:shell.header.newLabel" hidden aria-label="Neuer Entwurf"><span aria-hidden="true">＋</span> <span data-i18n="shell.header.newShort">Neu</span></a>
+        <button id="kesfet-open" class="text-button header-kesfet" type="button" aria-controls="kesfet-bar" title="Fertige Modelle nach Thema entdecken" data-i18n="shell.header.models" data-i18n-attr="title:shell.header.modelsTitle">Modelle</button>
+        <button id="workshop-tools-trigger" class="text-button header-tools" type="button" aria-haspopup="dialog" aria-controls="workshop-tools" title="Studio-Menü" data-i18n="shell.header.menu" data-i18n-attr="title:shell.header.menuTitle">Menü</button>
+        <details id="download-menu" class="download-menu">
+          <summary id="download-trigger" class="button button-dark"><span data-i18n="shell.header.download">Herunterladen</span> <span class="download-chevron" aria-hidden="true">▾</span></summary>
+          <div class="download-options">
+            <button id="export" class="download-option" type="button" aria-labelledby="export-label" aria-describedby="export-note">
+              <span id="export-label" class="download-label">Entwurfssicherung <span class="download-format">JSON</span></span>
+              <span id="export-note" class="download-note">Zum erneuten Öffnen und Bearbeiten.</span>
+            </button>
+            <button id="export-recovered-draft" class="download-option" type="button" aria-labelledby="export-recovered-draft-label" aria-describedby="export-recovered-draft-note" hidden>
+              <span id="export-recovered-draft-label" class="download-label">Sicherungsentwurf <span class="download-format">JSON</span></span>
+              <span id="export-recovered-draft-note" class="download-note">Originalkopie eines separaten Eintrags auf dem Gerät.</span>
+            </button>
+            <!-- Root enables capture only after a useful live frame; never export the poster. -->
+            <button id="export-image" class="download-option" type="button" aria-labelledby="export-image-label" aria-describedby="export-image-note" disabled>
+              <span id="export-image-label" class="download-label">Szenenbild <span class="download-format">PNG</span></span>
+              <span id="export-image-note" class="download-note">Sobald die 3D-Szene bereit ist.</span>
+            </button>
+          </div>
+        </details>
+        <button id="finish-open" class="button header-finish" type="button" aria-haspopup="dialog" aria-controls="order-summary-dialog" data-i18n="common.word.finish">Fertigstellen</button>
+      </div>
+    </header>
+    <main>
+      <!--seo:body--><section class="seo-intro" id="seo-intro" lang="de" aria-labelledby="seo-h1"><h1 id="seo-h1">Gestalten Sie Ihren eigenen Natursteinschmuck in 3D</h1><p>MORYUNA ist eine Schmuckmarke mit Sitz in der Türkei, die sich auf handgefertigte Armbänder und Halsketten aus Natursteinen spezialisiert hat. Im MORYUNA Studio können Sie Ihren eigenen Schmuck direkt im Browser in 3D gestalten und betrachten. Ob Sie ein Armband für den Alltag oder eine persönliche Halskette als Geschenk entwerfen möchten – entdecken Sie das Zusammenspiel von Steinfarben, Perlengrößen und Anordnung. Bestellungen sind derzeit nicht möglich. Die angezeigten Preise sind unverbindliche Preisbeispiele.</p><p>Ihr Entwurf entsteht in drei Schritten. Wählen Sie zunächst ein Modell für ein Armband oder eine Halskette. Als Ausgangspunkt dienen vorgefertigte Entwürfe, die von Farbwelten, Sternzeichen oder den vier Elementen inspiriert sind. Anschließend wählen Sie die Natursteinperlen einzeln aus und passen deren Durchmesser und Reihenfolge an. Zum Schluss stellen Sie den gewünschten Handgelenkumfang oder die gewünschte Kettenlänge ein. Betrachten Sie Ihren Entwurf aus verschiedenen Blickwinkeln und kombinieren Sie Farben und Perlengrößen nach Ihrem Geschmack.</p><p>Symbolische Steinzuordnungen beschreiben wir ausschließlich im Rahmen kultureller Überlieferungen. Wir schreiben den Steinen keine gesundheitlichen, heilenden oder sonstigen Wirkungen auf Menschen zu.</p><nav class="seo-paths" aria-label="Starten"><a href="/de/">Eigenen Schmuck gestalten</a> <a href="/de/steinjournal/">Steine entdecken</a> <a href="/de/unsere-geschichte/">Unsere Geschichte</a></nav><h2>So funktioniert es</h2><ol><li>Wählen Sie ein Modell für ein Armband oder eine Halskette.</li><li>Wählen Sie die Natursteinperlen aus und legen Sie deren Durchmesser und Anordnung fest.</li><li>Passen Sie die Maße an und betrachten Sie Ihren Entwurf in 3D.</li></ol><h2>Häufig gestellte Fragen</h2><h3>Was ist MORYUNA Studio und wie kann ich mein Armband oder meine Halskette selbst gestalten?</h3><p>Das MORYUNA Studio ist ein 3D-Konfigurator für Armbänder und Halsketten aus Natursteinen, der direkt im Browser funktioniert. Wählen Sie ein Modell, passen Sie die einzelnen Perlen an und betrachten Sie Ihren Entwurf aus verschiedenen Blickwinkeln. Bestellungen sind derzeit nicht möglich.</p><h3>Wie messe ich meinen Handgelenkumfang für ein Armband?</h3><p>Legen Sie ein flexibles Maßband dort um Ihr Handgelenk, wo Sie das Armband tragen möchten. Es sollte anliegen, ohne einzuschneiden. Messen Sie den Umfang in Zentimetern und verwenden Sie das Maß als Ausgangspunkt im Studio. Der Perlendurchmesser und die gewünschte Weite können den Sitz des Armbands beeinflussen.</p><h3>Welche Natursteine kann ich für meinen Entwurf wählen?</h3><p>Im Katalog des Studios finden Sie Natursteinperlen für Ihren Entwurf. Dort können Sie die zur Gestaltung auswählbaren Steine nach Farbe und Aussehen vergleichen.</p><h3>Wie verändert die Perlengröße das Aussehen eines Armbands oder einer Halskette?</h3><p>Kleinere Perlen lassen den Schmuck filigraner erscheinen, größere setzen markante Akzente. Vergleichen Sie die verschiedenen Perlendurchmesser in der 3D-Ansicht. Wie viele Perlen für eine bestimmte Länge nötig sind, hängt auch von ihrem Durchmesser ab.</p><h3>Kann ich meinen Schmuck nach Sternzeichen, Geburtssteinen oder den vier Elementen gestalten?</h3><p>Nutzen Sie Modelle, die von Sternzeichen, den vier Elementen oder Farbwelten inspiriert sind, als Ausgangspunkt. Auch Geburtssteine können Ihnen als gestalterische Anregung dienen. Die Zuordnung von Steinen zu Sternzeichen oder Geburtsmonaten gehört zur kulturellen Überlieferung und ist keine Aussage über eine Wirkung auf Menschen.</p><h3>Sind die in MORYUNA Studio angezeigten Preise verbindlich?</h3><p>Nein. Die angezeigten Beträge sind unverbindliche Preisbeispiele, keine verbindlichen Verkaufsangebote. Bestellungen sind derzeit nicht möglich.</p><h3>Kann ich meinen Entwurf für ein Armband oder eine Halskette in 3D ansehen?</h3><p>Ja. Sie können Ihren Entwurf in 3D aus verschiedenen Blickwinkeln betrachten. Das Studio dient derzeit ausschließlich der Gestaltung; Bestellungen sind nicht möglich.</p><nav aria-label="Sprachen"><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/en/" hreflang="en" lang="en">English</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/de/" hreflang="de" lang="de" aria-current="true">Deutsch</a></nav></section><!--/seo:body-->
+      <div class="intro"><div><p class="eyebrow">Ihre persönliche Schmuckwerkstatt</p><h2 class="intro-title">Ein wenig Fantasie, <em>ein Stück von Ihnen.</em></h2></div><p class="intro-copy">Beginnen Sie mit einem Entwurf und wählen Sie Ihre Teile.</p></div>
+      <noscript><p class="noscript">3D atölyeyi ve tasarım kaydını kullanmak için JavaScript'i aç. Görsel bir örnektir; takı ve görünüm seçeneklerini aşağıda inceleyebilirsin.</p></noscript>
+      <section class="workbench" id="studio" data-catalog-mode="tray" data-catalog-rows="1" aria-label="Schmuckwerkstatt" tabindex="-1">
+        <div class="editor-layout">
+          <section class="workspace" aria-label="Entwurfsansicht">
+            <div class="stage-shell" id="scene-stage" role="group" aria-label="3D-Szene und Ansichtssteuerung" data-i18n-attr="aria-label:atmosphere.stage.group" tabindex="-1">
+              <div class="stage-heading">
+                <span class="eyebrow" id="design-kind">Armband · 1 Teil</span>
+                <span id="focus-caption" class="focus-caption" role="status" aria-live="polite">Gesamter Entwurf</span>
+              </div>
+              <div class="stage-toolbar" role="toolbar" aria-label="Szenen- und Auswahlwerkzeuge" data-i18n-attr="aria-label:shell.stage.tools">
+              <div class="scene-view-tools" role="group" aria-label="Entwurf betrachten" data-i18n-attr="aria-label:shell.stage.viewTools">
+                <button id="full-design" class="view-button" type="button" aria-label="Alles anzeigen" data-i18n-attr="aria-label:shell.stage.fullDesign" aria-pressed="true" aria-controls="scene" disabled><span aria-hidden="true">⤢</span><span class="view-label" data-i18n="shell.stage.fullDesign">Alles anzeigen</span></button>
+                <button id="focus-selection" class="view-button" type="button" aria-label="Auswahl betrachten" data-i18n-attr="aria-label:shell.stage.focusSelection" aria-pressed="false" aria-controls="scene" disabled><span aria-hidden="true">⌕</span><span class="view-label" data-i18n="shell.stage.focusSelection">Auswahl betrachten</span></button>
+                <button id="reset-camera" class="view-button" type="button" title="Kamera zurücksetzen" aria-label="Zurücksetzen: Kamera zur Ausgangsansicht zurückführen" data-i18n-attr="title:shell.stage.resetTitle;aria-label:shell.stage.resetAria" aria-controls="scene" data-scene-control disabled><span aria-hidden="true">⌂</span><span class="view-label" data-i18n="shell.stage.reset">Zurücksetzen</span></button>
+                <button id="scene-fullscreen" class="view-button" type="button" title="Szene im Vollbild öffnen" data-i18n-attr="title:shell.stage.fullscreenTitle" aria-expanded="false" aria-controls="scene-stage" disabled>
+                  <svg class="stage-size-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path class="stage-size-icon__open" d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/>
+                    <path class="stage-size-icon__close" d="m6 6 12 12M18 6 6 18"/>
+                  </svg>
+                  <span id="scene-fullscreen-label" class="view-label" data-i18n="shell.stage.fullscreen">Vollbild</span>
+                </button>
+              </div>
+              <div class="stage-selection-tools" data-studio-camera-obstacle="bottom" role="group" aria-label="Teileauswahl im Entwurf">
+                <a id="parts-quick-link" href="#part-list" role="button" aria-haspopup="dialog" aria-controls="workshop-tools" data-workspace-target data-workshop-task="parts" aria-label="Teileliste des Entwurfs öffnen" hidden><span class="parts-quick-label">Teileliste</span><span class="parts-quick-short" aria-hidden="true">Liste</span></a>
+                <button id="multi-mode" class="text-button" type="button" aria-label="Mehrfachauswahl" aria-pressed="false"><span class="mobile-tool-icon" aria-hidden="true"><svg class="multi-mode-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" focusable="false"><rect x="8" y="3.5" width="12.5" height="12.5" rx="3"/><path d="M16 19.5a1 1 0 0 1-1 1H6.5a3 3 0 0 1-3-3V9a1 1 0 0 1 1-1"/></svg></span><span class="stage-tool-label">Mehrfach</span></button>
+                <button id="multi-done" class="text-button" type="button" aria-label="Mehrfachauswahl beenden" hidden><span class="mobile-tool-icon" aria-hidden="true">✓</span><span class="stage-tool-label">Fertig</span></button>
+                <button id="kesfet-open-stage" class="text-button" type="button" aria-label="Modelle: fertige Modelle entdecken" aria-controls="kesfet-bar"><span class="mobile-tool-icon" aria-hidden="true"><svg class="kesfet-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" focusable="false"><path d="M12 3.5 14 10l6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2Z"/></svg></span><span class="stage-tool-label">Modelle</span></button>
+              </div>
+              <div id="main-atmosphere-bar" class="main-atmosphere-bar" role="group" aria-label="Atmosphärenbewegung" data-i18n-attr="aria-label:atmosphere.bar.group" data-studio-camera-obstacle="top" hidden>
+                <button id="main-atmosphere-play" type="button" aria-pressed="false" aria-describedby="main-atmosphere-status" disabled data-i18n="atmosphere.bar.play">Abspielen</button>
+                <span id="main-atmosphere-status" role="status" aria-live="polite" aria-atomic="true" data-i18n="atmosphere.bar.preparing">Atmosphäre wird vorbereitet…</span>
+                <button id="main-atmosphere-settings-open" type="button" aria-controls="workshop-tools" aria-haspopup="dialog" data-i18n="atmosphere.bar.settings">Einstellungen</button>
+              </div>
+              </div>
+              <button id="retry-assets" class="asset-retry" type="button" hidden data-i18n="atmosphere.stage.retryAssets">Modell neu laden ↻</button>
+              <div id="scene" class="scene" tabindex="0" role="group" aria-roledescription="3D-Szene" aria-busy="true" aria-describedby="scene-keyboard-help" aria-label="3D-Schmuckszene. Auf dem Touchscreen gedrückt halten, um Teile auszuwählen und entlang des Bandes anzuordnen; mit der Maus klicken oder ziehen. Nutzen Sie zur Auswahl per Tastatur die Teileliste." data-i18n-attr="aria-label:atmosphere.stage.scene;aria-roledescription:atmosphere.stage.roleDescription">                <div id="scene-fallback" class="scene-fallback stage-loading"><div class="stage-loading-backdrop" aria-hidden="true"></div><img id="scene-poster" class="stage-loading-photo" alt="" decoding="async" fetchpriority="high" hidden /><div id="stage-sketch" class="stage-loading-sketch" aria-hidden="true" hidden></div><noscript><img class="stage-loading-noscript" src="/premium-poster.webp" alt="Örnek takı tasarımı" width="1440" height="1080" /></noscript><div class="scene-fallback-message"><span class="loading-ring stage-loading-mark" aria-hidden="true"><i></i><i></i><i></i></span><p data-i18n="atmosphere.scene.preparingShort">3D wird vorbereitet…</p></div></div><script>window.__jewStagePoster&&window.__jewStagePoster.mount()</script>
+              </div>
+              <p id="scene-keyboard-help" class="sr-only" data-i18n="atmosphere.stage.keyboardHelp">Die Szene hat einen einzigen Tabstopp. Verschieben Sie das ausgewählte Teil mit der linken und rechten Pfeiltaste entlang des Bandes; mit Entf entfernen Sie es. In der Produktansicht drehen die Pfeiltasten links und rechts das Schmuckstück; Pos1 führt zur Ausgangsansicht zurück.</p>
+              <p id="scene-expansion-status" class="sr-only" role="status" aria-live="polite"></p>
+              <p id="stage-atmosphere-caption" class="stage-atmosphere-caption" hidden></p><div id="stage-atmosphere-scenes" class="stage-atmosphere-scenes" role="group" aria-label="Szene wählen" data-i18n-attr="aria-label:atmosphere.list.title" hidden><div class="stage-atmosphere-scenes-head"><span class="stage-atmosphere-scenes-title" data-i18n="atmosphere.list.title">Szene wählen</span><button type="button" class="stage-atmosphere-scenes-done" data-i18n="atmosphere.list.done">Fertig</button></div><div class="stage-atmosphere-scenes-row"></div></div><button id="stage-atmosphere" class="stage-atmosphere" type="button" title="Ein Raum aus dem Licht Ihrer Steine" aria-label="Atmosphäre" data-i18n-attr="title:atmosphere.pill.hint;aria-label:atmosphere.pill.name" aria-pressed="false" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 17.5A7 7 0 0 1 8 5.5a7 7 0 1 0 7.5 12Z"/><path d="M17.5 4.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8Z"/></svg><span class="stage-atmosphere-label" data-i18n="atmosphere.pill.name">Atmosphäre</span></button>
+              <div id="stage-sigils" class="stage-sigils" hidden><i class="sg-reserve" data-studio-camera-obstacle="left" aria-hidden="true"></i><i class="sg-band" aria-hidden="true"></i><div class="sg-strip" aria-hidden="true"></div></div>
+              <button id="stage-sigils-toggle" class="stage-sigils-toggle" type="button" aria-pressed="true" aria-label="Symbole ausblenden" title="Symbole ausblenden" data-i18n-attr="aria-label:shell.sigils.hide;title:shell.sigils.hide" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 13.9 10.1 20.5 12 13.9 13.9 12 20.5 10.1 13.9 3.5 12 10.1 10.1Z"/><path class="sg-slash" d="M5 19 19 5"/></svg></button>
+              <button id="stage-scene-pick" class="stage-atmosphere-choose stage-infobtn" type="button" data-atmos-mode="choose" aria-expanded="false" aria-controls="stage-atmosphere-scenes" aria-label="Szene wählen" title="Szene wählen" data-i18n-attr="aria-label:atmosphere.list.pick;title:atmosphere.list.pick" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.5" width="16" height="13" rx="2.5"/><path d="m4.5 15.5 4-4 3.5 3.5 2.5-2.5 5 4.5"/></svg></button>
+              <div id="stage-infodock" class="stage-infodock" hidden>
+                <button id="stage-info" class="stage-infobtn" type="button" aria-expanded="false" aria-controls="stage-info-card" aria-label="Bedeutung der Symbole" title="Bedeutung der Symbole" data-i18n-attr="aria-label:shell.sigils.info;title:shell.sigils.info"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 7.9h.01"/></svg></button>
+                <button id="stage-fullview" class="stage-infobtn" type="button" aria-label="Alles anzeigen" title="Alles anzeigen" data-i18n-attr="aria-label:shell.sigils.fullView;title:shell.sigils.fullView"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5"/></svg></button>
+              </div>
+              <div id="stage-info-card" class="stage-info-card" role="group" aria-label="Bedeutung der Symbole" data-i18n-attr="aria-label:shell.sigils.cardLabel" hidden></div>
+              <svg id="a2-marks" class="a2-marks" aria-hidden="true"></svg><div id="a2-stageui" class="a2-stageui"></div>
+            </div>
+            <div id="a2-dock" class="a2-dock"></div>
+          </section>
+          <div class="controls-panel" id="controls-panel"><section id="a2-panel" class="a2-panel" aria-label="Bearbeitung"></section>
+            <dialog id="workshop-tools" class="workshop-dialog" aria-labelledby="workshop-tools-title">
+              <div class="workshop-dialog-header">
+                <button id="workshop-sheet-handle" type="button" aria-label="Zum Schließen des Menüs nach unten wischen" title="Zum Schließen des Menüs nach unten wischen" data-i18n-attr="aria-label:shell.menu.handle;title:shell.menu.handle"><span aria-hidden="true"></span></button>
+                <button id="workshop-hub-link" class="workshop-hub-link" type="button" aria-controls="workshop-tools"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14.5 6-6 6 6 6"/></svg>Gesamtes Menü</button>
+                <h2 id="workshop-tools-title"><span class="workshop-menu-heading">Menü <small>Entwurf, Teile, Szene und gespeicherte Entwürfe.</small></span><span class="workshop-task-heading" data-task-heading="new">Neuer Entwurf</span><span class="workshop-task-heading" data-task-heading="parts">Teile des Entwurfs</span><span class="workshop-task-heading" data-task-heading="edit">Teile bearbeiten</span><span class="workshop-order-heading">Zielteil auswählen <small><span id="workshop-order-source"></span> Blasse Zeilen kennzeichnen ausgewählte Teile.</small></span></h2>
+                <div id="selected-motif-tools" hidden>
+                  <button id="selected-motif-open" class="text-button" type="button">Motiv mit ausgewählten Teilen vorschlagen</button>
+                  <p id="selected-motif-help" class="help-text" role="status" hidden></p>
+                </div>
+                <button id="workshop-size-toggle" type="button" aria-controls="workshop-tools" aria-expanded="false" aria-label="Menü vergrößern" data-i18n-attr="aria-label:shell.menu.expandLabel" data-i18n="shell.menu.expand">Vergrößern</button>
+                <button id="workshop-tools-close" class="text-button" type="button" aria-label="Menü schließen" data-i18n-attr="aria-label:shell.menu.closeLabel" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+              </div>
+              <div class="quick-design-actions workshop-quick-actions" role="group" aria-label="Entwurfsaktionen"><button id="shuffle-design" class="text-button" type="button"><span aria-hidden="true">⤨</span> Mischen</button><button id="restore-design" class="text-button" type="button" aria-haspopup="dialog">Neu beginnen…</button></div>
+              <button id="scene-settings-open" class="text-button" type="button" aria-controls="workshop-settings">Szene und Umgebung</button>
+              <button id="tools-clear-selection" class="text-button" type="button" disabled hidden>Auswahl aufheben</button>
+              <a id="parts-nav" href="#parts-details" data-workspace-target hidden>Auswahlwerkzeuge / Liste</a>
+            <details class="design-start" id="design-start">
+              <summary id="design-start-title"><span class="workshop-group-heading">Neuer Entwurf<small>Mit einem Armband oder einer Halskette neu beginnen</small></span><span class="design-current">Jetzt: <strong id="current-design-kind">Armband</strong></span></summary>
+              <button id="selected-motif-back" class="text-button" type="button" hidden>Zurück zu den Teilen</button>
+              <div class="starter-actions" role="group" aria-label="Schmuckart">
+                <button id="bracelet-plan-open" type="button" aria-expanded="false" aria-controls="bracelet-plan">Armband</button>
+                <button id="necklace-plan-open" type="button" aria-expanded="false" aria-controls="bracelet-plan">Halskette</button>
+              </div>
+              <section id="bracelet-plan" class="bracelet-plan" aria-label="Ausgangspunkt für Armband" hidden>
+                <div class="plan-fields">
+                  <fieldset id="plan-mode">
+                    <legend id="plan-heading" tabindex="-1">Armbandmodell</legend>
+                    <div class="plan-mode-options">
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="ready" checked /><span><strong>Fertiges Beispiel</strong><small>Bereit zur Bearbeitung</small></span></label>
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="simple" /><span><strong>Schlicht</strong><small>Eine Steinart</small></span></label>
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="mixed" /><span><strong>Gemischt</strong><small>Drei Steine im Wechsel</small></span></label>
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="free" /><span><strong>Leerer Entwurf</strong><small>Teile selbst hinzufügen</small></span></label>
+                      <label class="plan-mode-choice"><input id="plan-mode-symmetric" type="radio" name="plan-mode" value="symmetric" /><span><strong>Symmetrisches Motiv</strong><small>Motiv vorschlagen · mindestens 3 Materialien</small></span></label>
+                    </div>
+                  </fieldset>
+                  <label id="plan-cm-label"><span id="plan-cm-text">Gewünschter Handgelenkumfang (cm)</span><input id="plan-cm" type="number" min="10" max="25" step="any" value="17" inputmode="decimal" /></label>
+                  <label id="plan-mm-label">Nenndurchmesser <select id="plan-mm" aria-describedby="plan-estimate"><option value="" disabled hidden>Durchmesser wählen</option><option value="4">4 mm</option><option value="6">6 mm</option><option value="8" selected>8 mm</option></select></label>
+                  <p id="selected-motif-size-note" class="help-text" hidden>Wählen Sie einen einheitlichen Nenndurchmesser für das neue Motiv.</p>
+                  <label id="plan-stone-label">Stein <select id="plan-stone"><option value="realism-pearl-v1">Perle</option><option value="premium-tiger-eye">Tigerauge</option><option value="premium-onyx">Onyx</option></select></label>
+                  <fieldset id="plan-motif-palette" hidden>
+                    <legend>Vorgegebene Palette</legend>
+                    <label>Visuelles Thema <select id="plan-design-theme"><option value="">Frei</option></select></label>
+                    <p id="plan-theme-note" class="help-text" role="status" hidden></p>
+                    <button id="plan-preference-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="design-preferences-dialog" aria-describedby="plan-preference-summary">Sternzeichen- und Farbpräferenzen</button>
+                    <p id="plan-preference-summary" class="help-text" hidden></p>
+                    <p id="plan-motif-selected">Wählen Sie mindestens drei Materialien, die in jedem Vorschlag vorkommen sollen.</p>
+                    <div class="plan-motif-choices">
+                      <div>
+                        <label>Vordere Mitte <select id="plan-motif-center" aria-describedby="plan-motif-center-help" disabled><option value="">Automatisch</option></select></label>
+                        <small id="plan-motif-center-help" class="help-text">Wählen Sie für eine feste Mitte einen Stein aus der vorgegebenen Palette.</small>
+                      </div>
+                      <div>
+                        <label>Akzentperle (optional) <select id="plan-motif-support" aria-describedby="plan-motif-support-help"><option value="">Keine</option></select></label>
+                        <small id="plan-motif-support-help" class="help-text">Zusätzlich zu den vorgegebenen Steinen können Sie eine Perle mit demselben Durchmesser wählen.</small>
+                      </div>
+                      <div>
+                        <label>Abstand der Akzentperlen <select id="plan-motif-support-cadence" aria-describedby="plan-motif-support-cadence-help" disabled><option value="rear">Paar hinten</option><option value="every-four">Alle 4 Positionen</option><option value="every-three">Alle 3 Positionen</option></select></label>
+                        <small id="plan-motif-support-cadence-help" class="help-text">Die erste Perle nach der vorderen Mitte steht an Position 1. Die ersten für die vorgegebenen Steine reservierten Positionen bleiben erhalten. Ist kein Platz vorhanden, werden nur Vorschläge ohne Akzentperle angezeigt.</small>
+                      </div>
+                    </div>
+                    <label>Vorgegebene Materialien suchen <input id="plan-motif-search" type="search" /></label>
+                    <div id="plan-motif-materials"></div>
+                    <p id="plan-motif-empty" hidden>Keine Materialien entsprechen Ihrer Suche.</p>
+                  </fieldset>
+                  <p id="plan-sizing-help">Die Schätzung basiert auf den Perlendurchmessern. Verschlüsse und Zwischenteile werden separat hinzugefügt.</p>
+                </div>
+                <div class="plan-actions">
+                  <p id="plan-estimate" role="status"></p>
+                  <button id="plan-create" type="button">Vorschau in der Szene</button>
+                </div>
+              </section>
+              <p class="design-start-help">Aktueller Entwurf · <strong id="current-design-name"></strong></p>
+            </details>
+
+            <details class="parts-details" id="parts-details">
+              <summary><span class="workshop-group-heading">Teile<small>Reihenfolge, Auswahl, Farbe und ähnliches Motiv</small></span><span id="part-count">0 Teile</span></summary>
+              <div class="part-selection-tools"><label class="multi-select"><input type="checkbox" id="multi-select" /> Mehrfachauswahl</label><button id="select-all" class="text-button" type="button" aria-label="Alles auswählen">Alles auswählen</button></div>
+              <div class="selection-helpers" role="group" aria-label="Auswahl erweitern">
+                <button id="select-material" class="text-button" type="button">Gleiche Teile auswählen</button>
+                <button id="select-size" class="text-button" type="button">Gleiche Nenngröße</button>
+                <button id="range-start" class="text-button" type="button" aria-pressed="false">Bereichsanfang</button>
+                <button id="range-end" class="text-button" type="button" disabled>Bis hierhin auswählen</button>
+              </div>
+              <p id="selection-helper-status" class="help-text" role="status">Diese Werkzeuge ändern nur die Auswahl im Entwurf; die Katalogfilter sind davon unabhängig.</p>
+              <div class="bead-sizing selected-bead-sizing" id="selected-bead-sizing" role="group" aria-labelledby="selected-bead-label" tabindex="-1">
+                <label id="selected-bead-label" for="selected-bead-size">Ausgewählte Perle <span>Entwurfsdurchmesser</span></label>
+                <select id="selected-bead-size" aria-describedby="selected-bead-help" disabled>
+                  <option id="selected-bead-current" value="">—</option>
+                  <option value="4">4 mm</option><option value="6">6 mm</option><option value="8">8 mm</option>
+                </select>
+                <p id="selected-bead-help">Wählen Sie eine runde Perle, um ihre Größe zu ändern.</p>
+              </div>
+              <div class="edit-controls" id="edit-controls" role="group" aria-label="Aktionen für ausgewählte Teile" tabindex="-1" hidden>
+                <button id="nudge-toggle" class="tool-button" type="button" aria-expanded="false" aria-controls="nudge-controls">Reihenfolge</button>
+                <div id="nudge-controls" class="move-pad" role="group" aria-label="Reihenfolge entlang des Bands" hidden><button data-nudge="-1" class="nudge-button" type="button" aria-label="Ausgewähltes Teil um eine Position nach vorn verschieben">← Nach vorn</button><button data-nudge="1" class="nudge-button" type="button" aria-label="Ausgewähltes Teil um eine Position nach hinten verschieben">Nach hinten →</button><button id="stage-move" class="nudge-button" type="button" aria-controls="stage-swap" aria-label="Ausgewählte Teile vor ein Zielteil verschieben">Vor das Zielteil verschieben</button><button id="swap" class="nudge-button" type="button" aria-pressed="false" aria-label="Ausgewähltes Teil mit einem anderen Teil tauschen">Tauschen</button></div>
+                <button id="rotate" class="tool-button" type="button">Drehen</button><button id="duplicate" class="tool-button" type="button">Duplizieren</button>
+              </div>
+              <div class="precise-controls"><label>Angezeigte Farbe <input id="part-color" type="color" value="#b78a66" /></label><button id="reset-color" class="text-button" type="button">Originalfarbe</button></div>
+              <button id="refresh-selected-stone-appearance" class="button" type="button" hidden>Aussehen der ausgewählten Steine erneuern</button>
+              <details class="info-disclosure selected-source-info"><summary>Teil- und Vorschauinformationen</summary><p id="source-detail" class="help-text"></p><p id="selected-preview-detail" class="help-text">Die Katalogvorschau bildet Farbe und natürliche Maserung im Entwurf nicht exakt ab.</p></details>
+              <p id="part-list-help" class="help-text">Die Liste folgt der Reihenfolge auf dem Band. Navigieren Sie mit ↑/↓ (Pos1/Ende) und wählen Sie mit Eingabe oder Leertaste aus. Verschieben Sie das ausgewählte Teil mit Alt+↑/Alt+↓ oder “Reihenfolge”; mit Entf entfernen Sie es. Aktivieren Sie “Mehrfach”, um mehrere Teile gemeinsam zu bearbeiten; auch Umschalt+Klick ist möglich.</p>
+              <details id="design-axis" class="info-disclosure">
+                <summary>Start, Richtung, Spiegelung und ähnliches Motiv</summary>
+                <p class="help-text">● Von der hinteren Verbindungsstelle rechts entlang zur vorderen Mitte, dann links zurück. Durch Drehen des Schmuckstücks ändert sich diese Richtung nicht.</p>
+                <div class="selection-helpers" role="group" aria-label="Spiegelrichtung">
+                  <button id="mirror-left-to-right" class="text-button" type="button">Links nach rechts kopieren</button>
+                  <button id="mirror-right-to-left" class="text-button" type="button">Rechts nach links kopieren</button>
+                </div>
+                <label class="mirror-selection-protection"><input id="mirror-protect-selection" type="checkbox" aria-describedby="mirror-protect-help" /> Ausgewählte Teile beim Spiegeln erhalten</label>
+                <p id="mirror-protect-help" class="help-text">Der Vorgang stoppt, wenn auf der Zielseite ein ausgewähltes Teil liegt.</p>
+                <label class="setting-field">Visuelles Thema <select id="controlled-theme"><option value="">Frei</option></select></label>
+                <label class="setting-field">Symbolisches Element <select id="controlled-element"><option value="">Frei</option><option value="earth">Erde</option><option value="water">Wasser</option><option value="air">Luft</option><option value="fire">Feuer</option></select></label>
+                <label class="setting-field">Symbolisches Sternzeichen (optional)
+                  <select id="controlled-zodiac">
+                    <option value="">Keine Präferenz</option><option value="aries">Widder</option><option value="taurus">Stier</option>
+                    <option value="gemini">Zwillinge</option><option value="cancer">Krebs</option><option value="leo">Löwe</option>
+                    <option value="virgo">Jungfrau</option><option value="libra">Waage</option><option value="scorpius">Skorpion</option>
+                    <option value="sagittarius">Schütze</option><option value="capricorn">Steinbock</option>
+                    <option value="aquarius">Wassermann</option><option value="pisces">Fische</option>
+                  </select>
+                </label>
+                <button id="controlled-preference-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="design-preferences-dialog" aria-describedby="controlled-preference-summary">Sternzeichen- und Farbpräferenzen</button>
+                <p id="controlled-preference-summary" class="help-text" hidden></p>
+                <button id="controlled-motif" class="text-button" type="button">Ähnliches Motiv vorschlagen</button>
+                <p class="help-text">Thema, Element, Sternzeichen und Farbe beeinflussen die Reihenfolge der Vorschläge. Palette, Größe, ausgewählte Teile und ihre gespiegelten Gegenstücke bleiben erhalten.</p>
+                <details id="controlled-stock-options" class="info-disclosure" data-owner-gate hidden lang="tr">
+                  <summary>Lot ve ölçü ile aday ara</summary>
+                  <p class="help-text">Aynı uyumluluk grubundaki kullanılabilir lotlar okunur. İsteğe bağlı aralık yalnızca boncukların kayıtlı Y ölçülerinin toplamı içindir. Ayırma üretim föyünde yapılır.</p>
+                  <label class="setting-field">Uyumluluk grubu <input id="controlled-stock-group" maxlength="100" autocomplete="off" /></label>
+                  <div class="controlled-stock-range" role="group" aria-label="Kayıtlı boncuk Y toplamı aralığı">
+                    <label class="setting-field">En az (mm) <input id="controlled-stock-min" type="number" min="0.001" step="0.001" inputmode="decimal" /></label>
+                    <label class="setting-field">En çok (mm) <input id="controlled-stock-max" type="number" min="0.001" step="0.001" inputmode="decimal" /></label>
+                  </div>
+                  <label class="setting-field">Yerel stok operatörü anahtarı <input id="controlled-stock-key" type="password" maxlength="43" autocomplete="off" spellcheck="false" /></label>
+                  <button id="controlled-stock-start" class="text-button" type="button" disabled>Lotları oku ve aday ara</button>
+                  <p id="controlled-stock-status" class="help-text" role="status"></p>
+                </details>
+              </details>
+              <div id="part-list" class="part-list" role="group" aria-label="Teile entlang des Bands" aria-describedby="part-list-help" tabindex="-1"></div>
+            </details>
+
+            <details class="workshop-group" id="workshop-settings"><summary><span class="workshop-group-heading">Szene und Umgebung<small>Länge, Band, Hintergrund und Kamera</small></span></summary>
+            <section class="carrier-bar" id="carrier-settings" aria-label="Größe, Band und Szene" tabindex="-1">
+              <div id="legacy-notice" class="legacy-notice" role="status" hidden><p>Ihr vorheriger Entwurf wurde auf das Band übertragen. Die ursprünglichen Positionen bleiben im JSON-Archiv erhalten.</p><button id="export-legacy" class="text-button" type="button">Ursprünglichen Entwurf herunterladen ↗</button></div>
+              <p class="help-text"><strong id="nominal-length-heading">Reihenlänge · Summe der Nennmaße</strong><br />
+                <output id="nominal-length-value" aria-live="polite" aria-labelledby="nominal-length-heading" aria-describedby="nominal-length-help"></output><br />
+                <span id="nominal-length-help">Dies ist die Summe der Entwurfsdurchmesser bekannter runder Perlen. Band, Abstände und Verschluss sind nicht enthalten; es handelt sich nicht um den Handgelenkumfang.</span>
+              </p>
+              <div class="carrier-size-group"><label id="carrier-size-label" for="carrier-size">Armbanddurchmesser</label><div class="carrier-stepper"><button data-resize="-0.5" type="button" aria-label="Band verkleinern">−</button><input id="carrier-size" type="number" min="0.1" max="100" step="0.1" value="6.5" inputmode="decimal" aria-describedby="carrier-units" /><button data-resize="0.5" type="button" aria-label="Band vergrößern">＋</button></div><span id="carrier-units">Visuelle Größe</span><label><input id="carrier-size-lock" type="checkbox" /> Größe sperren</label></div>
+              <label class="setting-field carrier-style-label" for="carrier-style">Band<select id="carrier-style"><option value="cord">Band</option><option value="chain">Kette</option><option value="macrame">Makrameeverschluss</option></select></label>
+              <section id="macrame-choice" class="macrame-choice" aria-labelledby="macrame-choice-title" hidden>
+                <h3 id="macrame-choice-title" tabindex="-1">Der Verschluss bleibt ebenfalls in Ihrem Entwurf</h3>
+                <p>Wie möchten Sie Ihre vorhandenen Verschlüsse beim Hinzufügen eines Makrameeverschlusses verwenden?</p>
+                <div id="macrame-clasp-list" class="macrame-clasp-list"></div>
+                <div class="macrame-choice-actions">
+                  <button id="macrame-remove" class="button button-dark" type="button">Verschluss entfernen &amp; fortfahren</button>
+                  <button id="macrame-keep" class="button" type="button">Verschluss behalten</button>
+                  <button id="macrame-cancel" class="text-button" type="button">Abbrechen</button>
+                </div>
+                <p class="help-text">Mit Rückgängig können Sie die Änderung zurücknehmen.</p>
+              </section>
+              <p id="macrame-choice-status" role="status" aria-live="polite" class="help-text"></p>
+              <p id="carrier-tight" role="status" hidden>Die Teile liegen zu dicht; Sie können die Größe erhöhen.</p>
+              <fieldset class="view-settings" id="view-controls" tabindex="-1">
+                <legend>Szene und Erscheinungsbild</legend>
+                <label class="setting-field" for="scene-lighting">Szene<select id="scene-lighting" disabled><option value="photo-c1" selected>Atmosphäre · Opalpavillon</option><option value="photo-s1">Studio</option><option value="photo-s2">Abend</option><option value="neutral">Neutral</option><option value="studio">Kalkstein</option><option value="dark">Kobalt</option><option value="editorial">Bernstein</option><option value="gallery">Nachtgalerie</option><option value="acrylic">Acryl-Lichtraum</option><option value="terrace">Steinterrasse</option></select></label>
+                <fieldset id="main-atmosphere-settings" class="main-atmosphere-settings" tabindex="-1" aria-describedby="main-atmosphere-help" hidden>
+                  <legend>Atmosphäre</legend>
+                  <p id="main-atmosphere-help">Die Einstellungen bleiben für diese Sitzung erhalten. Ihr Entwurf und der Rückgängig-Verlauf bleiben unverändert. Sie können die Kamera selbst drehen.</p>
+                  <fieldset class="main-atmosphere-themes"><legend>Themen</legend>
+                    <label><input type="checkbox" value="astrology" data-atmosphere-theme />Himmel</label>
+                    <label><input type="checkbox" value="chakra" data-atmosphere-theme />Chakra</label>
+                    <label><input type="checkbox" value="elements" data-atmosphere-theme />Elemente</label>
+                    <label><input type="checkbox" value="energy" data-atmosphere-theme />Energie</label>
+                    <label><input type="checkbox" value="spectrum" data-atmosphere-theme />Licht</label>
+                    <label><input type="checkbox" value="geometry" data-atmosphere-theme />Geometrie</label>
+                  </fieldset>
+                  <label class="setting-field" for="main-atmosphere-presentation">Charakter<select id="main-atmosphere-presentation" data-atmosphere-field="presentation"><option value="calm">Ruhig</option><option value="balanced">Ausgewogen</option><option value="show">Lebendig</option></select></label>
+                  <label class="setting-field" for="main-atmosphere-art-direction">Visueller Stil<select id="main-atmosphere-art-direction" data-atmosphere-field="artDirection"><option value="celestial">Himmlisch</option><option value="organic">Organisch</option><option value="fusion">Kombiniert</option></select></label>
+                  <label class="setting-field" for="main-atmosphere-intensity">Intensität<input id="main-atmosphere-intensity" data-atmosphere-field="intensity" type="range" min="0" max="1" step="0.05" value="0.5" /></label>
+                  <label class="setting-field" for="main-atmosphere-speed">Animationsgeschwindigkeit<input id="main-atmosphere-speed" data-atmosphere-field="motionSpeed" type="range" min="0" max="2" step="0.1" value="1" /></label>
+                  <p id="main-atmosphere-detail" role="status" aria-live="polite"></p>
+                  <button id="main-atmosphere-gallery" type="button" hidden>Zurück zur Galerie</button>
+                </fieldset>
+                <label class="setting-field" for="scene-quality">Bildqualität<select id="scene-quality" disabled><option value="auto" selected>Automatisch</option><option value="balanced">Ausgewogen</option><option value="high">Hoch</option></select></label>
+                <label class="setting-field" for="scene-depth">Schärfentiefe<select id="scene-depth" aria-describedby="scene-depth-status" disabled><option value="auto">Automatisch</option><option value="off">Scharf</option><option value="on">Filmisch</option></select></label>
+                <p id="scene-depth-status" class="scene-depth-status" role="status" aria-live="polite" aria-atomic="true">Scharfe Ansicht · 3D wird vorbereitet.</p>
+                <button id="refresh-stone-appearance" class="button" type="button" hidden>Aussehen aller Steine erneuern</button>
+                <div class="camera-controls" role="group" aria-label="Kamera"><button id="top-view" class="icon-button" type="button" title="Draufsicht" aria-label="Draufsicht" aria-pressed="false" data-scene-control disabled>⊞</button><button id="zoom-in" class="icon-button" type="button" title="Vergrößern" aria-label="Vergrößern" data-scene-control disabled>＋</button><button id="zoom-out" class="icon-button" type="button" title="Verkleinern" aria-label="Verkleinern" data-scene-control disabled>−</button></div>
+                <div class="mode-control segmented" role="group" aria-label="Szenensteuerung"><button id="select-mode" type="button" aria-pressed="false" data-scene-control disabled>↖ Auswählen</button><button id="move-mode" type="button" aria-pressed="true" data-scene-control disabled>⇄ Anordnen</button></div>
+                <p id="stage-hint">Halten Sie auf einem Touchscreen gedrückt, um Teile anzuordnen; mit der Maus ziehen.</p>
+                <p id="scene-status" class="scene-status" role="status" aria-live="polite" data-i18n="atmosphere.scene.preparingDot">3D-Szene wird vorbereitet.</p>
+              </fieldset>
+            </section></details>
+            <details class="workshop-group" id="workshop-files">
+              <summary><span class="workshop-group-heading">Meine Entwürfe<small>Ihre gespeicherten Entwürfe und Dateien auf diesem Gerät</small></span></summary>
+              <div class="quick-design-actions">
+                <button id="library-save" class="text-button" type="button">Diesen Entwurf speichern</button>
+                <button id="import" class="text-button" type="button">Datei öffnen</button>
+                <button id="files-export" class="text-button" type="button">Als Datei speichern</button>
+              </div>
+              <div class="library-filters">
+                <label class="setting-field" for="library-collection">Kollektion
+                  <select id="library-collection"><option value="">Alle</option></select>
+                </label>
+                <label><input id="library-favorites" type="checkbox" /> Nur Favoriten</label>
+                <button id="library-filters-clear" class="text-button" type="button" aria-label="Filter zurücksetzen · Dieses Gerät" hidden>Filter zurücksetzen</button>
+              </div>
+              <p id="library-status" class="help-text" role="status"></p>
+              <ul id="design-library-list" class="design-library-list"></ul>
+              <details id="owner-library" data-owner-gate hidden lang="tr">
+                <summary>Yerel hesap kitaplığı</summary>
+                <p class="help-text">Bu sunucuda, oturumuna bağlı kitaplık. Cihaz kitaplığındaki kayıtlar ayrı saklanır.</p>
+                <p id="owner-library-status" class="help-text" role="status"></p>
+                <fieldset id="owner-library-controls">
+                  <legend>MORYUNA kitaplık oturumu</legend>
+                  <div id="owner-recovery-card" hidden>
+                    <p>Kitaplığı yeniden açmak için bu anahtarı şimdi sakla.</p>
+                    <label class="owner-recovery-field">Yeni kurtarma anahtarı
+                      <textarea id="owner-issued-key" rows="2" readonly spellcheck="false"></textarea>
+                    </label>
+                    <div class="quick-design-actions">
+                      <button id="owner-key-copy" type="button">Anahtarı kopyala</button>
+                      <button id="owner-key-hide" type="button">Anahtarı gizle</button>
+                    </div>
+                  </div>
+                  <div id="owner-library-guest">
+                    <button id="owner-guest-create" type="button">Misafir kitaplığı aç</button>
+                    <label class="owner-recovery-field">Kurtarma anahtarı
+                      <input id="owner-recover-key" type="password" maxlength="48" autocomplete="off" spellcheck="false" />
+                    </label>
+                    <button id="owner-guest-recover" type="button">Kitaplığı kurtar</button>
+                  </div>
+                  <div id="owner-library-account" hidden>
+                    <div class="quick-design-actions">
+                      <button id="owner-design-save" type="button">Tasarımı hesaba kaydet</button>
+                      <button id="owner-session-logout" type="button">Oturumu kapat</button>
+                    </div>
+                    <p class="help-text">Cihazda düzenlemeye açtığın tasarımın düzenleme kopyası bu cihazda otomatik kaydedilir.</p>
+                    <div class="library-filters">
+                      <label class="setting-field" for="owner-collection">Hesap koleksiyonu
+                        <select id="owner-collection"><option value="">Tümü</option></select>
+                      </label>
+                      <label><input id="owner-favorites" type="checkbox" /> Hesapta yalnız favoriler</label>
+                      <button id="owner-filters-clear" class="text-button" type="button" aria-label="Filtreleri temizle · Yerel hesap" hidden>Filtreleri temizle</button>
+                    </div>
+                    <p id="owner-designs-count" class="help-text" role="status"></p>
+                    <ul id="owner-designs" class="design-library-list"></ul>
+                    <details id="owner-archives">
+                      <summary>Hesapta kayıtlı üretim föyleri</summary>
+                      <ul id="owner-revisions" class="design-library-list"></ul>
+                    </details>
+                  </div>
+                </fieldset>
+              </details>
+            </details>
+            <details class="workshop-group" id="workshop-production" data-owner-gate="hidden" hidden lang="tr">
+              <summary><span class="workshop-group-heading">Üretim ve sipariş<small>Atölye modu · özet ve üretim araçları</small></span></summary>
+              <div class="quick-design-actions">
+                <button id="order-summary-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="order-summary-dialog">Sipariş özeti</button>
+              </div>
+              <p class="help-text">Tasarımının parça ve malzeme özetini gör. Çevrim içi sipariş ve ödeme henüz açık değil.</p>
+              <details id="workshop-operator-tools" class="info-disclosure workshop-operator-tools" data-owner-gate>
+                <summary>Atölye araçları</summary>
+                <p class="help-text">Atölye ekibi için üretim föyü, föy revizyonu ve malzeme girişi.</p>
+                <div class="quick-design-actions">
+                  <button id="production-open" class="text-button" type="button">Üretim taslağını aç</button>
+                  <button id="production-revision-open" class="text-button" type="button">Föy revizyonu aç · JSON</button>
+                  <input id="production-revision-file" type="file" accept=".json,application/json" hidden />
+                  <button id="material-intake-open" class="text-button" type="button">Malzeme giriş taslağı</button>
+                </div>
+              </details>
+            </details>
+
+      <footer class="page-footer"><span>Ein Stück Natur. Ein Stück von Ihnen.</span><p>Ein visueller Gestaltungsraum. Maße, Bohrungen und Fertigungseignung wurden nicht geprüft.</p><span class="footer-brand">MORYUNA · 2026</span></footer>
+            </dialog>
+          </div>
+          <section id="kesfet-bar" class="kesfet-bar" aria-labelledby="kesfet-bar-title" data-empty="false" hidden>
+            <h2 id="kesfet-bar-title" class="sr-only">Modelle: fertige Modelle entdecken</h2>
+            <div class="kesfet-row kesfet-row-top"><p id="kesfet-headline" class="kesfet-headline" hidden>Modell wählen, gestalten, fertigstellen.</p><button id="kesfet-exit" class="kesfet-back" type="button" title="Modelle verlassen (Esc)"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span>Zurück zu Ihrem Entwurf</span></button><div class="kesfet-lines"><p id="kesfet-lede" class="kesfet-lede">Sie wählen die Steine, die Größe und die Anordnung</p><p id="kesfet-open-line" class="kesfet-open-line">Jetzt gestalten · Bestellungen in Kürze</p></div></div>
+            <div class="kesfet-row kesfet-row-theme">
+              <div class="kesfet-kind" role="group" aria-label="Schmuckart"><button id="kesfet-kind-bracelet" type="button" aria-pressed="true">Armband</button><button id="kesfet-kind-necklace" type="button" aria-pressed="false">Halskette</button></div>
+            </div>
+            <p class="kesfet-showing"><span class="sr-only">Anzeige:</span><span id="kesfet-category-label" class="kesfet-showing-label">Ausgewählte Modelle</span></p>
+            <p class="kesfet-title"><span id="kesfet-name" class="kesfet-name"></span></p>
+            <p id="kesfet-caption" class="kesfet-caption"></p>
+            <p id="kesfet-empty" class="kesfet-empty" hidden>Keine Modelle passen zu dieser Auswahl. Wählen Sie ein anderes Thema.</p>
+            <div class="kesfet-dots-row"><div id="kesfet-dots" class="kesfet-dots" role="group" aria-label="Fertige Modelle"></div><span id="kesfet-counter" class="kesfet-counter" aria-hidden="true"></span></div>
+            <div class="kesfet-row kesfet-row-nav" role="group" aria-label="Modelle durchsehen">
+              <button id="kesfet-prev" class="kesfet-icon-button kesfet-step" type="button" aria-label="Vorheriges Modell" title="Vorheriges Modell (←)"><span aria-hidden="true">‹</span></button>
+              <button id="kesfet-apply" class="kesfet-primary" type="button" disabled aria-describedby="kesfet-apply-help"><span class="kesfet-primary-label">Dieses Modell bearbeiten</span></button>
+              <button id="kesfet-next" class="kesfet-icon-button kesfet-step" type="button" aria-label="Nächstes Modell" title="Nächstes Modell (→)"><span aria-hidden="true">›</span></button>
+            </div>
+            <p id="kesfet-apply-help" class="kesfet-help">Ersetzt Ihren aktuellen Entwurf · Mit Rückgängig zurück</p>
+            <div id="kesfet-start" class="kesfet-start"><button id="kesfet-category" class="kesfet-start-door" type="button" aria-haspopup="dialog" aria-controls="kesfet-picker"><span class="kesfet-start-title">Anders beginnen</span><span class="kesfet-start-note">Sternzeichen · Farbe · Stein · von Grund auf</span></button></div>
+            <p id="kesfet-status" class="kesfet-status" aria-live="off"></p>
+            <section id="kesfet-series" class="kesfet-series" aria-labelledby="kesfet-series-title" hidden><h3 id="kesfet-series-title">Ausgewählte Modelle</h3><ol id="kesfet-series-list" class="kesfet-series-list"></ol></section><section id="kesfet-details" class="kesfet-details" aria-labelledby="kesfet-details-title" hidden><h3 id="kesfet-details-title">In diesem Modell</h3><ul id="kesfet-materials" class="kesfet-materials"></ul><p id="kesfet-meta" class="kesfet-meta"></p></section>
+          </section><script id="kesfet-boot">window.__jewStagePoster&&window.__jewStagePoster.modeller()</script>
+        </div>
+      </section>
+    </main>
+    <dialog id="design-preferences-dialog" class="workshop-dialog" aria-labelledby="design-preferences-title" aria-describedby="design-preferences-help">
+      <h2 id="design-preferences-title">Sternzeichen- und Farbpräferenzen</h2>
+      <p id="design-preferences-help" class="help-text">Optional. Ihre Auswahl beeinflusst in dieser Sitzung die Reihenfolge der Vorschläge in beiden Planern.</p>
+      <form id="design-preferences-form" autocomplete="off">
+        <label class="setting-field">Symbolisches Sternzeichen
+          <select id="design-preference-zodiac"><option value="">Keine Präferenz</option></select>
+        </label>
+        <label class="setting-field">Katalogfarbe
+          <select id="design-preference-color"><option value="">Keine Präferenz</option></select>
+        </label>
+        <details id="design-preference-date" class="info-disclosure">
+          <summary>Symbol nach Tag und Monat vorschlagen</summary>
+          <p class="help-text">Es gelten ungefähre traditionelle Zeiträume. Tag und Monat werden beim Schließen des Fensters gelöscht.</p>
+          <div class="design-preference-date-fields">
+            <label class="setting-field">Monat <select id="design-preference-month"><option value="">Wählen</option></select></label>
+            <label class="setting-field">Tag <select id="design-preference-day"><option value="">Wählen</option></select></label>
+          </div>
+          <p id="design-preference-date-status" class="help-text" role="status"></p>
+          <div id="design-preference-date-choices" class="selection-helpers"></div>
+        </details>
+        <label class="design-preference-remember"><input id="design-preference-remember" type="checkbox" /> Nur Sternzeichen und Farbe auf diesem Gerät merken</label>
+        <section id="design-preference-saved" hidden aria-label="Gespeicherte Präferenzen auf diesem Gerät">
+          <p id="design-preference-saved-label" class="help-text"></p>
+          <div class="selection-helpers">
+            <button id="design-preference-load" class="text-button" type="button">Gespeicherte Präferenzen laden</button>
+            <button id="design-preference-forget" class="text-button" type="button">Gespeicherte Präferenzen löschen</button>
+          </div>
+        </section>
+        <p id="design-preference-status" class="help-text" role="status"></p>
+        <div class="dialog-actions">
+          <button id="design-preference-cancel" class="button" type="button">Abbrechen</button>
+          <button class="button button-dark" type="submit">Präferenzen anwenden</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="library-organization-dialog" class="workshop-dialog" aria-labelledby="library-organization-title" aria-describedby="library-organization-scope library-organization-help">
+      <h2 id="library-organization-title">Umbenennen</h2>
+      <p id="library-organization-scope" class="help-text"></p>
+      <p id="library-organization-help" class="help-text">Wenn Sie den Namen leer lassen, wird der gespeicherte Name des Entwurfs verwendet. Die Kollektion können Sie leer lassen.</p>
+      <form id="library-organization-form">
+        <fieldset id="library-organization-fields">
+          <label class="setting-field" for="library-organization-label">Bibliotheksname
+            <input id="library-organization-label" type="text" autocomplete="off" autofocus />
+          </label>
+          <label class="setting-field" for="library-organization-collection">Kollektionsname
+            <input id="library-organization-collection" type="text" list="library-organization-collections" autocomplete="off" />
+          </label>
+          <datalist id="library-organization-collections"></datalist>
+          <p id="library-organization-status" class="help-text" role="status"></p>
+          <button id="library-organization-reload" class="button" type="button" hidden>Aktuellen Eintrag laden</button>
+          <div class="dialog-actions">
+            <button id="library-organization-cancel" class="button" type="button">Abbrechen</button>
+            <button id="library-organization-save" class="button button-dark" type="submit">Speichern</button>
+          </div>
+        </fieldset>
+      </form>
+    </dialog>
+    <dialog id="restore-design-dialog" class="workshop-dialog restore-dialog" aria-labelledby="restore-design-title" aria-describedby="restore-design-description">
+      <h2 id="restore-design-title">Neu beginnen?</h2>
+      <p id="restore-design-description">Ihre aktuellen Teile werden durch den Ausgangsentwurf für diese Schmuckart ersetzt. Mit Rückgängig gelangen Sie zu Ihrem vorherigen Entwurf zurück.</p>
+      <div class="dialog-actions"><button id="restore-cancel" class="button" type="button" autofocus>Abbrechen</button><button id="restore-confirm" class="button button-dark" type="button">Neu beginnen</button></div>
+    </dialog>
+    <dialog id="bracelet-plan-confirm-dialog" class="workshop-dialog restore-dialog" aria-labelledby="bracelet-plan-confirm-title" aria-describedby="bracelet-plan-confirm-description">
+      <h2 id="bracelet-plan-confirm-title" tabindex="-1">Entwurfsvorschau</h2>
+      <p id="bracelet-plan-confirm-description">Mit Rückgängig gelangen Sie zu Ihrem vorherigen Entwurf zurück.</p>
+      <section id="plan-candidate-preview" aria-label="Vorschläge vergleichen">
+        <div class="candidate-controls">
+          <div class="candidate-views" role="group" aria-label="In der Szene anzeigen">
+            <button id="plan-compare-original" type="button" aria-label="Aktueller Entwurf" aria-pressed="false" disabled>Aktuell</button>
+            <button id="plan-compare-candidate" type="button" aria-pressed="false" disabled>Vorschlag</button>
+          </div>
+          <div class="candidate-navigation" role="group" aria-label="Vorschläge durchsehen">
+            <button id="plan-candidate-prev" type="button" aria-label="Vorheriger Vorschlag" title="Vorheriger Vorschlag"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+            <button id="plan-candidate-next" type="button" aria-label="Nächster Vorschlag" title="Nächster Vorschlag"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="candidate-preview-state">
+          <p id="plan-comparison-status" role="status"></p>
+          <button id="plan-candidate-favorite" class="button" type="button" title="Separate Kopie auf diesem Gerät speichern" disabled>Zu Favoriten hinzufügen</button>
+        </div>
+        <p id="plan-candidate-summary" role="status"></p>
+        <p id="plan-candidate-favorite-status" class="sr-only" role="status"></p>
+        <ol id="plan-candidate-motif" class="candidate-motif" aria-label="Beispielmotiv ab der vorderen Mitte" hidden></ol>
+        <details id="plan-preference-matches" hidden><summary>Materialien passend zu Ihren Präferenzen</summary><ul id="plan-preference-match-list"></ul></details>
+        <details id="controlled-arm-preview" hidden><summary>Gesamte Reihenfolge von der vorderen Mitte nach hinten</summary><p id="controlled-arm-order"></p></details>
+      </section>
+      <div class="dialog-actions"><button id="bracelet-plan-cancel" class="button" type="button" autofocus>Abbrechen</button><button id="bracelet-plan-confirm" class="button button-dark" type="button">Entwurf verwenden</button></div>
+    </dialog>
+    <dialog id="order-summary-dialog" class="workshop-dialog operator-dialog order-summary-dialog finish-dialog" aria-labelledby="order-summary-title" aria-describedby="finish-lede finish-state">
+      <button id="finish-sheet-handle" class="finish-sheet-handle" type="button" aria-label="Zum Schließen nach unten wischen" title="Zum Schließen nach unten wischen" data-i18n-attr="aria-label:export.sheet.handle;title:export.sheet.handle"><span aria-hidden="true"></span></button>
+      <header class="operator-dialog-header">
+        <div class="finish-title"><h2 id="order-summary-title" data-i18n="export.sheet.titleReady">Ihr Entwurf ist fertig</h2><p id="finish-hero" class="finish-hero" hidden><b id="finish-hero-total" class="finish-hero-total"></b><span id="finish-hero-note" class="finish-hero-note"></span></p><p id="finish-lede" class="finish-lede"></p></div>
+        <button id="order-summary-close" class="dialog-close" type="button" aria-label="Schließen" data-i18n-attr="aria-label:common.action.close" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </header>
+      <div class="finish-body">
+        <!-- R3: two columns on desktop (image and name | parts and quiet actions); one column on the phone. -->
+        <div class="finish-media">
+        <figure class="finish-still">
+          <img id="finish-image" alt="Aktuelle Ansicht Ihres Entwurfs" data-i18n-attr="alt:export.still.alt" hidden />
+          <div id="finish-image-placeholder" class="finish-still-placeholder" data-state="loading"><span class="finish-still-spin" aria-hidden="true"></span><p class="finish-still-line finish-still-wait" role="status" data-i18n="export.still.wait">Bild wird vorbereitet…</p><p class="finish-still-line finish-still-fail" role="alert" data-i18n="export.still.fail">Das Bild konnte nicht vorbereitet werden</p><button id="finish-image-retry" class="finish-still-retry" type="button" data-i18n="export.still.retry">Erneut versuchen</button></div>
+          <span class="finish-still-tag" aria-hidden="true" data-i18n="export.still.tag">Wird vorbereitet</span>
+          <button id="finish-image-open" class="finish-expand" type="button" aria-haspopup="dialog" aria-label="Bild im Vollbild öffnen" data-i18n-attr="aria-label:export.still.open"><span class="finish-expand-chip" aria-hidden="true"></span></button>
+        </figure>
+        <div class="finish-still-actions"><p id="finish-look" class="finish-look" role="group" aria-label="Bildhintergrund" data-i18n-attr="aria-label:export.still.lookGroup" hidden><span class="finish-look-label" aria-hidden="true" data-i18n="export.still.lookLabel">Bild:</span> <button type="button" class="finish-look-option" data-look="studyo" aria-pressed="true" data-i18n="export.still.studio">Studio</button><span class="finish-look-sep" aria-hidden="true">|</span><button type="button" class="finish-look-option" data-look="aksam" aria-pressed="false" data-i18n="export.still.evening">Abend</button><span class="finish-look-sep" aria-hidden="true">|</span><button type="button" class="finish-look-option" data-look="atmosfer" data-fresh="true" data-ahead="false" aria-pressed="false" data-i18n="export.still.atmosphere">Atmosphäre</button></p></div>
+        <!-- Tur 1: the honest state line, right after the picture (text and mode from src/strings/tr.js, set by main.js) -->
+        <div id="finish-state" class="finish-state" role="note" data-mode=""><b id="finish-state-title" class="finish-state-title"></b><p id="finish-state-body" class="finish-state-body"></p></div>
+        <p id="order-summary-design" class="order-summary-design" hidden></p><div class="finish-name-row"><label class="finish-name" for="finish-piece-title"><span class="finish-name-label" data-i18n="export.sheet.nameLabel">Name des Entwurfs</span><textarea id="finish-piece-title" rows="1" maxlength="80" autocomplete="off" autocorrect="off" autocapitalize="sentences" enterkeyhint="done" spellcheck="false" data-lpignore="true" data-1p-ignore="true"></textarea></label><button id="order-summary-save" class="button finish-save" type="button" aria-describedby="finish-save-state" data-i18n="export.sheet.save">Speichern</button></div><p id="finish-save-state" class="finish-save-state" role="status" aria-live="polite"></p>
+        </div>
+        <div class="finish-details">
+        <p class="finish-facts"><span id="finish-meta" class="finish-meta"></span> <span id="order-summary-count" class="order-summary-count"></span></p>
+        <details id="finish-parts" class="finish-parts"><summary><span id="finish-parts-line" class="finish-parts-line"></span><span class="finish-parts-open" data-i18n="export.sheet.partsOpen">Teileliste</span></summary>
+        <table class="order-summary-table">
+          <caption data-i18n="export.sheet.partsCaption">Teile</caption>
+          <thead><tr><th scope="col" data-i18n="export.sheet.colPart">Teil</th><th scope="col" data-i18n="export.sheet.colSize">Größe</th><th scope="col" data-i18n="export.sheet.colCount">Anz.</th></tr></thead>
+          <tbody id="order-summary-materials"></tbody>
+        </table></details>
+        <div class="finish-portre-card"><button id="finish-portre-view" class="finish-portre-view" type="button" aria-haspopup="dialog" aria-label="Karte im Vollbild anzeigen" data-i18n-attr="aria-label:export.card.view"><span id="finish-portre-thumb" class="finish-portre-thumb" data-state="loading" aria-hidden="true"><span class="finish-portre-spin"></span><span class="finish-portre-mark"></span></span></button><button id="finish-portre" class="finish-portre" type="button" aria-haspopup="dialog"><span class="finish-portre-text"><span class="finish-portre-title" data-i18n="export.card.title">Ihre Entwurfskarte</span><span class="finish-portre-line" data-i18n="export.card.line">Einzigartig für diese Anordnung. Ändern Sie einen Stein oder die Reihenfolge, verändert sich auch die Karte.</span><span class="finish-portre-open" data-i18n="export.card.open">Karte öffnen</span></span></button></div>
+        <!-- Tur 1: the price. The shipping sentence directly above the total, the total once, «örnek fiyat» once, the breakdown as a disclosure. -->
+        <section id="finish-price" class="finish-price" aria-labelledby="finish-price-title">
+          <h3 id="finish-price-title" class="finish-price-title"></h3>
+          <p id="finish-price-shipping" class="finish-price-shipping"></p>
+          <p id="finish-price-totalrow" class="finish-price-total"><span id="finish-price-label"></span><b id="finish-price-total"></b></p>
+          <p id="finish-price-tax" class="finish-price-note" hidden></p>
+          <p id="finish-price-note" class="finish-price-note"></p>
+          <p id="finish-design-code" class="finish-design-code" hidden></p>
+          <details id="finish-breakdown" class="finish-breakdown"><summary id="finish-breakdown-summary"></summary><div id="finish-breakdown-body"></div></details>
+        </section>
+        <label id="finish-note-field" class="finish-note-field" for="finish-note" hidden><span id="finish-note-label" class="finish-name-label"></span><textarea id="finish-note" rows="2" maxlength="300"></textarea></label>
+        <div id="finish-actions-slot"></div>
+        <details id="finish-extra" class="finish-extra">
+          <summary data-i18n="export.sheet.more">Mehr</summary>
+          <details id="finish-more" class="finish-more">
+            <summary data-i18n="export.sheet.moreFile">Als Datei speichern</summary>
+            <div class="finish-more-actions">
+              <button id="order-summary-json" class="button" type="button" data-i18n="export.sheet.moreDownloadFile">Als Datei herunterladen</button>
+              <button id="finish-recovered-draft" class="button" type="button" data-i18n="export.sheet.recoveredDraft" hidden>Sicherungskopie herunterladen</button>
+            </div>
+          </details>
+        </details>
+        <p id="order-summary-action-status" class="help-text finish-file-status" role="status" aria-live="polite"></p>
+        <p class="finish-atelier-more"><a id="finish-shop" class="finish-ask" href="https://moryuna.com/de" target="_blank" rel="noopener noreferrer"></a><a id="finish-ask" class="finish-ask" target="_blank" rel="noopener noreferrer"></a><button id="finish-uretim" class="button" type="button" data-owner-gate="hidden" data-i18n="export.sheet.uretim" hidden lang="tr">Fertigungsblatt</button></p>
+        </div>
+      </div>
+      <div class="finish-footer">
+        <div class="finish-actions">
+          <div class="finish-fit-row"><p id="finish-fit" class="finish-fit" hidden></p><button id="finish-fit-apply" class="button finish-fit-apply" type="button" hidden></button></div>
+          <!-- Tur 1: shown only while orders are open (deneme, acik): the consent, the total and «Sipariş ver». Texts come from src/strings/tr.js. -->
+          <div id="finish-order" class="finish-order" hidden>
+            <label class="finish-consent" for="finish-consent"><input id="finish-consent" type="checkbox" required /><span id="finish-consent-text" class="finish-consent-text"></span></label>
+            <p id="finish-order-shipping" class="finish-order-next"></p>
+            <div class="finish-order-row"><span class="finish-order-amount"><b id="finish-order-total" class="finish-order-total"></b><small id="finish-order-note" class="finish-order-note"></small></span><button id="finish-order-go" class="button button-primary finish-order-go" type="button" disabled aria-describedby="finish-order-next finish-order-status"></button></div>
+            <p id="finish-order-next" class="finish-order-next"></p>
+            <p id="finish-order-status" class="finish-order-status" role="status" aria-live="polite" tabindex="-1"></p>
+            <button id="finish-order-back" class="button finish-order-back" type="button" hidden></button>
+          </div>
+          <!-- the keep / share / picture actions: in the footer while orders are closed, in the sheet's body while they are open (main.js moves this block) -->
+          <div id="finish-actions-block" class="finish-actions-block">
+            <button id="finish-save-main" class="button button-primary finish-save-main" type="button"></button>
+            <div class="finish-two">
+              <button id="finish-share" class="button finish-sharebtn" type="button" aria-controls="finish-share-choices" aria-expanded="false"></button>
+              <button id="finish-image-download" class="button" type="button"></button>
+            </div>
+            <div class="finish-pop"><p id="finish-send-status" class="finish-send-status" role="status" aria-live="polite"></p>
+              <div id="finish-share-choices" class="finish-share-choices" role="group" hidden>
+                <p id="finish-copy-note" class="finish-copy-note"></p><button id="finish-share-copy" class="button" type="button" aria-describedby="finish-copy-note"></button><button id="finish-share-system" class="button" type="button" hidden></button><label id="finish-share-field" class="finish-share-field" hidden><span class="sr-only" data-i18n="export.sheet.shareLinkLabel">Link zum Entwurf</span><input id="finish-share-link" type="text" readonly /></label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="finish-viewer" class="finish-viewer" aria-label="Vollbildansicht" data-i18n-attr="aria-label:export.viewer.label">
+      <img id="finish-viewer-image" class="finish-viewer-image" alt="" />
+      <p id="finish-viewer-wait" class="finish-viewer-wait" role="status" data-i18n="export.viewer.wait" hidden>Karte wird vorbereitet…</p>
+      <button id="finish-viewer-close" class="dialog-close finish-viewer-close" type="button" aria-label="Schließen" data-i18n-attr="aria-label:common.action.close" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </dialog>
+    <dialog id="price-dialog" class="workshop-dialog price-dialog" aria-labelledby="price-dialog-title">
+      <header class="price-dialog-head"><h2 id="price-dialog-title"></h2><button id="price-dialog-close" class="dialog-close" type="button" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+      <div id="price-dialog-body" class="price-dialog-body"></div>
+    </dialog>
+    <dialog id="share-open-dialog" class="workshop-dialog share-open-dialog" aria-labelledby="share-open-title" aria-describedby="share-open-detail">
+      <h2 id="share-open-title" data-i18n="export.share.openTitle">Geteilten Entwurf öffnen?</h2>
+      <span id="share-open-strand" class="share-open-strand" aria-hidden="true"></span><p id="share-open-detail" class="share-open-detail"></p>
+      <p class="help-text" data-i18n="export.share.openNote">Er ersetzt Ihren aktuellen Entwurf. Mit Rückgängig können Sie zurückkehren.</p>
+      <div class="dialog-actions"><button id="share-open-cancel" class="button" type="button" data-i18n="export.share.openCancel">Abbrechen</button><button id="share-open-accept" class="button button-primary" type="button" data-i18n="export.share.openAccept" autofocus>Öffnen</button></div>
+    </dialog>
+    <dialog id="production-dialog" class="workshop-dialog operator-dialog" aria-labelledby="production-title" lang="tr">
+      <header class="operator-dialog-header">
+        <h2 id="production-title">Üretim taslağı</h2>
+        <div class="dialog-actions">
+          <button id="production-close" class="button" type="button">Kapat</button>
+          <button id="production-print" class="button button-primary" type="button">Yazdır / PDF</button>
+          <button id="production-revision-export" class="button" type="button">Föy revizyonunu indir</button>
+          <button id="production-revision-save-owner" class="button" type="button" hidden>Föyü hesaba kaydet</button>
+        </div>
+      </header>
+      <p id="production-summary"></p>
+      <section id="production-offers" aria-labelledby="production-offers-title" hidden>
+        <div class="production-offer-heading">
+          <h3 id="production-offers-title">Hesaptaki teklifler</h3>
+          <button id="production-offer-refresh" type="button">Yenile</button>
+        </div>
+        <p id="production-offer-status" role="status"></p>
+        <label id="production-offer-choice" hidden>İncelenecek teklif <select id="production-offer-select"></select></label>
+        <article id="production-offer-card" aria-labelledby="production-offer-name" hidden>
+          <h4 id="production-offer-name"></h4>
+          <p id="production-offer-state" class="production-offer-state"></p>
+          <dl id="production-offer-facts" class="production-offer-facts"></dl>
+          <p class="help-text">Fiyat yalnızca ürün bedelidir. Vergi ve kargo ayrıca belirlenir.</p>
+          <figure class="production-offer-schematic">
+            <div id="production-offer-diagram" aria-hidden="true"></div>
+            <figcaption>Arşivdeki parça sırası · şema. Renkler parça gruplarını ayırır.</figcaption>
+          </figure>
+          <p id="production-offer-assembly"></p>
+          <p id="production-offer-materials"></p>
+          <details id="production-offer-order">
+            <summary>Arşivdeki tam parça sırası</summary>
+            <ol id="production-offer-rows"></ol>
+          </details>
+          <p id="production-offer-receipt" tabindex="-1" hidden></p>
+          <div id="production-offer-confirmation" hidden>
+            <p id="production-offer-accept-help" class="help-text">Kabul kaydı bu teklif ve arşiv sürümüne bağlanır. Ödeme ve üretim ayrı adımlardır.</p>
+            <label class="production-offer-confirm">
+              <input id="production-offer-confirm" type="checkbox" /> Arşivdeki tasarımı, adedi, ölçüyü ve ürün bedelini inceledim.
+            </label>
+            <button id="production-offer-accept" type="button" aria-describedby="production-offer-accept-help" disabled>Bu teklifi kabul et</button>
+          </div>
+          <section id="production-checkout" aria-labelledby="production-checkout-title" hidden>
+            <h5 id="production-checkout-title">Demo ödeme hazırlığı</h5>
+            <p id="production-checkout-help" class="help-text">Demo mağaza bağlantısı, teklifin adedi ve ürün bedeli doğrulanır.</p>
+            <button id="production-checkout-start" type="button" aria-describedby="production-checkout-help" hidden disabled>Demo ödeme taslağını hazırla</button>
+            <p id="production-checkout-status" role="status" tabindex="-1"></p>
+            <dl id="production-checkout-record" class="production-offer-facts" tabindex="-1" hidden></dl>
+            <form id="production-checkout-recovery" aria-labelledby="production-checkout-recovery-title" aria-describedby="production-checkout-recovery-help" hidden>
+              <h6 id="production-checkout-recovery-title">Mevcut demo taslağını doğrula</h6>
+              <p id="production-checkout-recovery-help" class="help-text">Özgün demo mağazasının okuma kaydındaki tam taslak kimliğini gir. Eşleşen taslak bu hazırlığa bağlanır ve inceleme sürer.</p>
+              <div id="production-checkout-recovery-delivery" hidden>
+                <p class="help-text">Seçilen demo siparişi <strong id="production-checkout-recovery-order"></strong></p>
+                <button id="production-checkout-recovery-clear" type="button">Sipariş seçimini kaldır</button>
+              </div>
+              <label class="setting-field" for="production-checkout-recovery-draft">Shopify taslak kimliği (GID)
+                <input id="production-checkout-recovery-draft" maxlength="1024" pattern="gid:\/\/shopify\/DraftOrder\/[1-9][0-9]*" placeholder="gid://shopify/DraftOrder/123" autocomplete="off" spellcheck="false" autocapitalize="off" required />
+              </label>
+              <label class="setting-field" for="production-checkout-recovery-key">Yerel stok operatörü anahtarı
+                <input id="production-checkout-recovery-key" type="password" maxlength="43" pattern="[A-Za-z0-9_\-]{43}" autocomplete="off" spellcheck="false" autocapitalize="off" required />
+              </label>
+              <button id="production-checkout-recovery-submit" type="submit">Taslağı doğrula ve bağla</button>
+            </form>
+            <section id="production-demo-order" aria-labelledby="production-demo-order-title" hidden>
+              <h6 id="production-demo-order-title">Demo sipariş kaydı</h6>
+              <p id="production-demo-order-status" role="status"></p>
+              <dl id="production-demo-order-record" class="production-offer-facts" hidden></dl>
+              <button id="production-order-worksheet-open" type="button" aria-haspopup="dialog" aria-controls="production-order-worksheet-dialog" hidden>Operatör prova föyünü aç</button>
+              <button id="production-order-inbox-toggle" type="button" aria-expanded="false" aria-controls="production-order-inbox" hidden>Operatör bildirimleri</button>
+              <section id="production-order-inbox" aria-label="Operatör bildirimleri" hidden>
+                <p class="help-text" id="production-order-inbox-help">Yalnız bu teklifin demo mağazasından gelen bildirimler gösterilir. Bir bildirimi seçtiğinde sağlayıcı kaydı yeniden okunur.</p>
+                <form id="production-order-inbox-form" aria-describedby="production-order-inbox-help">
+                  <label for="production-order-inbox-key">Yerel stok operatörü anahtarı</label>
+                  <input id="production-order-inbox-key" type="password" maxlength="43" pattern="[A-Za-z0-9_\-]{43}" autocomplete="off" spellcheck="false" autocapitalize="off" required />
+                  <button id="production-order-inbox-load" type="submit">Bildirimleri getir</button>
+                </form>
+                <p id="production-order-inbox-status" role="status" tabindex="-1"></p>
+                <ul id="production-order-inbox-deliveries" role="list" aria-label="Demo sipariş bildirimleri" hidden></ul>
+                <button id="production-order-inbox-next" type="button" hidden>Daha eski bildirimler</button>
+              </section>
+            </section>
+          </section>
+        </article>
+      </section>
+      <ul id="production-holds"></ul>
+      <p id="production-revision-status" role="status"></p>
+      <div class="production-binding-input" id="production-binding-input">
+        <div class="file-picker">
+          <span id="production-bindings-label" class="file-picker-title">Ölçüm eşleştirme taslakları</span>
+          <input id="production-bindings" class="file-picker-input" type="file" accept=".json,application/json" multiple aria-labelledby="production-bindings-label production-bindings-button" aria-describedby="production-bindings-name" data-file-name="production-bindings-name" />
+          <label id="production-bindings-button" class="button file-picker-button" for="production-bindings">Dosya seç</label>
+          <span id="production-bindings-name" class="file-picker-name">Dosya seçilmedi</span>
+        </div>
+        <p id="production-binding-status" role="status"></p>
+        <p class="production-binding-lock help-text">Montaj formu bu föy revizyonuna bağlı. Eşleştirmeyi değiştirmek için taslağı indirip föyü yeniden aç.</p>
+      </div>
+      <details id="production-intent-panel">
+        <summary>Montaj prova formu</summary>
+        <p>Fiziksel ölçü hedefini ve parça bağlantılarını gir. Montaj taslağını föy revizyonuyla birlikte sakla.</p>
+        <p id="production-intent-status" role="status"></p>
+        <fieldset id="production-intent-form" hidden>
+          <legend>Fiziksel montaj girdileri</legend>
+          <div class="dialog-actions">
+            <button id="production-intent-export" type="button">Montaj taslağını indir</button>
+            <button id="production-intent-import" type="button">Montaj taslağı aç</button>
+            <input id="production-intent-file" type="file" accept=".json,application/json" hidden />
+          </div>
+          <p id="production-intent-measurement"></p>
+          <div id="production-intent-target" class="production-intent-fields" role="group" aria-label="Bitmiş ölçü hedefi"></div>
+          <details>
+            <summary>İp, uçlar ve kapama</summary>
+            <div id="production-intent-assembly" class="production-intent-fields"></div>
+          </details>
+          <details id="production-intent-parts">
+            <summary>Parça lotları ve bağlantılar</summary>
+            <label class="production-intent-slot">Föydeki parça <select id="production-intent-slot"></select></label>
+            <div id="production-intent-placement" class="production-intent-fields"></div>
+          </details>
+          <div id="production-stock" hidden>
+            <label>Yerel stok operatörü anahtarı <input id="production-stock-key" type="password" maxlength="43" autocomplete="off" spellcheck="false" /></label>
+            <button id="production-stock-check" type="button" aria-controls="production-stock-details">Stok kayıtlarıyla karşılaştır</button>
+            <p id="production-stock-status" role="status"></p>
+            <details id="production-stock-details" hidden>
+              <summary>Stok karşılaştırma ayrıntıları</summary>
+              <ul id="production-stock-results"></ul>
+            </details>
+            <details id="production-reservation-panel">
+              <summary>Montaj provası için stok ayırma</summary>
+              <p>Ayırma sürelidir. Üretim föyü fiziksel onayı bekler.</p>
+              <label>Prova için ürün adedi <input id="production-reservation-copies" type="number" min="1" max="100" step="1" value="1" inputmode="numeric" /></label>
+              <div class="dialog-actions">
+                <button id="production-reservation-create" type="button">Prova için ayır</button>
+                <button id="production-reservation-refresh" type="button">Aktif ayırmaları göster</button>
+              </div>
+              <p id="production-reservation-status" role="status"></p>
+              <ul id="production-reservations" aria-label="Bu arşivdeki aktif ayırmalar"></ul>
+            </details>
+            <details id="production-pilots-panel" hidden>
+              <summary>Fiziksel numune föyleri</summary>
+              <p>Yeni numune için tek ürünlük aktif ayırmayı aç. Kaydedilmiş numuneyi ayırma bitince de okuyabilirsin.</p>
+              <button id="production-pilots-refresh" type="button">Kaydedilmiş numuneleri göster</button>
+              <p id="production-pilots-status" role="status"></p>
+              <ul id="production-pilots" aria-label="Bu arşivdeki numuneler"></ul>
+            </details>
+            <details id="production-quotes-panel">
+              <summary>Satış teklifi taslakları</summary>
+              <p id="production-quote-guidance">Teklif, bir aktif ayırmanın fiziksel prova kaydıyla hazırlanır.</p>
+              <fieldset id="production-quote-review" hidden>
+                <legend>Fiziksel prova kaydı</legend>
+                <p id="production-quote-reservation"></p>
+                <div class="production-intent-fields">
+                  <label>Operatör referansı <input id="production-quote-operator" maxlength="200" /></label>
+                  <label>Prova kanıtı referansı <input id="production-quote-evidence" maxlength="200" /></label>
+                  <label>Ölçülen bitmiş uzunluk (mm) <input id="production-quote-measured" inputmode="decimal" maxlength="12" /></label>
+                  <label>Föydeki ölçüm yöntemi <input id="production-quote-method" maxlength="200" /></label>
+                  <label>Doğrulanan kesim adedi <input id="production-quote-cut-count" type="number" min="1" max="100" step="1" inputmode="numeric" /></label>
+                  <label>Tek parça kesim uzunluğu (mm) <input id="production-quote-cut-length" inputmode="decimal" maxlength="12" /></label>
+                </div>
+                <div class="production-quote-checks" role="group" aria-label="Fiziksel prova kontrolleri">
+                  <label><input id="production-quote-lot" type="checkbox" /> Prova, ayırmadaki lotlarla eşleşiyor</label>
+                  <label><input id="production-quote-ports" type="checkbox" /> Parça yönleri ve bağlantıları denendi</label>
+                  <label><input id="production-quote-closure" type="checkbox" /> Kapama veya düğüm denendi</label>
+                  <label><input id="production-quote-cut" type="checkbox" /> Tüm kesimler aynı lottan ve tek parça</label>
+                </div>
+                <button id="production-quote-save" type="button">Teklifi kaydet</button>
+              </fieldset>
+              <button id="production-quote-refresh" type="button">Kaydedilmiş teklifleri göster</button>
+              <p id="production-quote-status" role="status"></p>
+              <ul id="production-quotes" aria-label="Bu arşivdeki teklifler"></ul>
+            </details>
+          </div>
+        </fieldset>
+      </details>
+      <table class="production-rows-table"><caption>Parça sırası</caption><thead><tr><th scope="col">Sıra</th><th scope="col">Parça</th><th scope="col">Konum</th><th scope="col">Nominal</th><th scope="col">Kaynak kodu</th></tr></thead><tbody id="production-rows"></tbody></table>
+      <h3>Görsel parça adetleri</h3>
+      <ul id="production-bom"></ul>
+      <h3>Montaj adımları</h3>
+      <ol id="production-operations"></ol>
+    </dialog>
+    <dialog id="production-order-worksheet-dialog" class="operator-dialog" aria-labelledby="production-order-worksheet-title" aria-describedby="production-order-worksheet-warning" lang="tr">
+      <header class="demo-worksheet-toolbar">
+        <h2 id="production-order-worksheet-title">Operatör prova föyü</h2>
+        <button id="production-order-worksheet-print" class="button button-primary" type="button" hidden>Yazdır / PDF</button>
+        <button id="production-order-worksheet-close" class="button" type="button">Kapat</button>
+      </header>
+      <div class="demo-worksheet-body">
+        <p class="demo-worksheet-warning" id="production-order-worksheet-warning">DEMO · ÜRETİME VERİLMEZ <span>HOLD · Üretim beklemede</span></p>
+        <form id="production-order-worksheet-form">
+          <label for="production-order-worksheet-key">Yerel stok operatörü anahtarı</label>
+          <p id="production-order-worksheet-help">Arşivdeki sipariş föyünü açmak için anahtarı gir.</p>
+          <input id="production-order-worksheet-key" type="password" maxlength="43" autocomplete="off" spellcheck="false" autocapitalize="off" aria-describedby="production-order-worksheet-help" required autofocus />
+          <button id="production-order-worksheet-load" class="button button-primary" type="submit">Föyü doğrula</button>
+        </form>
+        <p id="production-order-worksheet-status" role="status"></p>
+        <article id="production-order-worksheet-content" aria-labelledby="production-order-worksheet-name" hidden></article>
+      </div>
+    </dialog>
+    <div id="production-order-worksheet-print-root" hidden></div>
+
+    <dialog id="physical-pilot-dialog" class="operator-dialog" aria-labelledby="physical-pilot-title" aria-describedby="physical-pilot-warning" lang="tr">
+      <header class="demo-worksheet-toolbar">
+        <h2 id="physical-pilot-title">Fiziksel prova</h2>
+        <button id="physical-pilot-print" class="button button-primary" type="button" hidden>Föyü yazdır / PDF</button>
+        <button id="physical-pilot-close" class="button" type="button">Kapat</button>
+      </header>
+      <div class="demo-worksheet-body">
+        <p class="demo-worksheet-warning" id="physical-pilot-warning">HOLD · Üretim beklemede</p>
+        <p id="physical-pilot-status" role="status" aria-atomic="true"></p>
+        <div id="physical-pilot-workspace"></div>
+      </div>
+    </dialog>
+    <div id="physical-pilot-print-root" hidden></div>
+    <dialog id="kesfet-picker" class="kesfet-picker" data-view="home" aria-labelledby="kesfet-picker-title" aria-describedby="kesfet-picker-hint kesfet-picker-note">
+      <button id="kesfet-picker-handle" class="kesfet-picker-handle" type="button" aria-label="Zum Schließen nach unten wischen" title="Zum Schließen nach unten wischen"><span aria-hidden="true"></span></button><div id="kesfet-picker-header" class="kesfet-picker-header sheet-head" data-depth="0"><button id="kesfet-picker-back" class="kesfet-icon-button kesfet-picker-back sh-back" type="button" aria-label="Zurück" title="Zurück" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span id="kesfet-picker-back-label" class="sh-back-label"></span></button><h2 id="kesfet-picker-title" class="sh-title">Wie möchten Sie beginnen?</h2><p id="kesfet-picker-sub" class="sh-sub" hidden></p><p id="kesfet-picker-hint" class="sr-only">Einzelauswahl: Tippen Sie auf eine Modellgruppe, um die Modelle dieser Gruppe anzuzeigen; die gewählte Gruppe erscheint gedrückt.</p><button id="kesfet-picker-close" class="kesfet-icon-button sh-close" type="button" aria-label="Auswahl schließen" title="Schließen (Esc)"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div class="kesfet-kind kesfet-picker-kind" role="group" aria-label="Schmuckart"><button id="kesfet-picker-kind-bracelet" type="button" aria-pressed="true">Armband</button><button id="kesfet-picker-kind-necklace" type="button" aria-pressed="false">Halskette</button></div>
+      <nav id="kesfet-picker-home" class="kesfet-picker-home" aria-label="Einstiegsmöglichkeiten">
+        <button id="kesfet-row-featured" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Fertige Modelle</span><span class="kesfet-door-note">Ausgewählte fertige Entwürfe</span></button>
+        <button id="kesfet-row-zodiac" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Nach Sternzeichen</span><span class="kesfet-door-note">Modelle mit Steinen, die traditionell Ihrem Sternzeichen zugeordnet werden</span></button>
+        <button id="kesfet-row-color" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Nach Farbe</span><span class="kesfet-door-note">Wählen Sie eine Farbe, um passende Modelle zu sehen</span></button>
+        <button id="kesfet-door-planner" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Nach Stein</span><span class="kesfet-door-note">Wählen Sie 2–4 Steine für unsere Modellvorschläge</span></button>
+        <button id="kesfet-row-more" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Element, Energie, Intention</span><span class="kesfet-door-note">Nach traditioneller Bedeutung</span></button>
+        <button id="kesfet-door-blank" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Von Grund auf beginnen</span><span class="kesfet-door-note">Wählen Sie jeden Stein selbst</span></button>
+      </nav>
+      <div class="kesfet-picker-top">
+      <section id="kesfet-group-selection" class="kesfet-group" aria-labelledby="kesfet-group-selection-title" hidden><h3 id="kesfet-group-selection-title" aria-hidden="true">Mit Ihren gewählten Steinen</h3><div id="kesfet-options-selection" role="group" aria-labelledby="kesfet-group-selection-title" class="kesfet-options"></div></section>
+      </div>
+      <section id="kesfet-group-featured" class="kesfet-group" aria-labelledby="kesfet-group-featured-title"><h3 id="kesfet-group-featured-title" class="sr-only">Ausgewählte Modelle</h3><div id="kesfet-options-featured" role="group" aria-labelledby="kesfet-group-featured-title" class="kesfet-options"></div></section>
+      <section id="kesfet-group-color" class="kesfet-group" aria-labelledby="kesfet-group-color-title"><h3 id="kesfet-group-color-title">Nach Farbe</h3><div id="kesfet-options-color" role="group" aria-labelledby="kesfet-group-color-title" class="kesfet-swatches"></div></section>
+      <section id="kesfet-group-zodiac" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-zodiac-title"><details id="kesfet-zodiac-more" class="kesfet-more"><summary><h3 id="kesfet-group-zodiac-title">Sternzeichen</h3></summary><div id="kesfet-options-zodiac" role="group" aria-labelledby="kesfet-group-zodiac-title" class="kesfet-options kesfet-options-3"></div><p id="kesfet-zodiac-soon" class="kesfet-zodiac-soon" hidden></p></details></section>
+      <section id="kesfet-group-element" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-element-title"><details id="kesfet-element-more" class="kesfet-more"><summary><h3 id="kesfet-group-element-title">Elemente</h3></summary><div id="kesfet-options-element" role="group" aria-labelledby="kesfet-group-element-title" class="kesfet-options kesfet-options-2"></div></details></section>
+      <section id="kesfet-group-elements" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-elements-title"><details id="kesfet-more" class="kesfet-more"><summary><h3 id="kesfet-group-elements-title">Elementpaare</h3></summary><div id="kesfet-options-elements" role="group" aria-labelledby="kesfet-group-elements-title" class="kesfet-options kesfet-options-2"></div></details></section>
+      <p id="kesfet-picker-note" class="kesfet-picker-note">Die Themen dienen nur der visuellen Zuordnung; es werden keine körperlichen, wissenschaftlichen oder gesundheitlichen Wirkungen behauptet.</p>
+    </dialog>
+    <div id="toast" class="toast" aria-hidden="true" hidden></div>
+    <p id="toast-live" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+    <dialog id="material-intake-dialog" class="workshop-dialog operator-dialog" aria-labelledby="material-intake-title" lang="tr">
+      <header class="operator-dialog-header">
+        <h2 id="material-intake-title">Malzeme giriş taslağı</h2>
+      </header>
+      <p>Fotoğraf, AI JSON ve GLB dosyalarını bu cihazda incele. Dosya adları JSON’daki adlarla eşleşmeli.</p>
+      <details><summary>AI için sabit talimat</summary><textarea id="material-intake-prompt" rows="7" readonly aria-label="Kopyalanabilir AI talimatı"></textarea></details>
+      <div class="intake-inputs">
+        <div class="file-picker">
+          <span id="material-intake-json-label" class="file-picker-title">AI JSON</span>
+          <input id="material-intake-json" class="file-picker-input" type="file" accept=".json,application/json" aria-labelledby="material-intake-json-label material-intake-json-button" aria-describedby="material-intake-json-name" data-file-name="material-intake-json-name" />
+          <label id="material-intake-json-button" class="button file-picker-button" for="material-intake-json">Dosya seç</label>
+          <span id="material-intake-json-name" class="file-picker-name">Dosya seçilmedi</span>
+        </div>
+        <div class="file-picker">
+          <span id="material-intake-photos-label" class="file-picker-title">Fotoğraflar</span>
+          <input id="material-intake-photos" class="file-picker-input" type="file" accept="image/jpeg,image/png,image/webp" multiple aria-labelledby="material-intake-photos-label material-intake-photos-button" aria-describedby="material-intake-photos-name" data-file-name="material-intake-photos-name" />
+          <label id="material-intake-photos-button" class="button file-picker-button" for="material-intake-photos">Dosya seç</label>
+          <span id="material-intake-photos-name" class="file-picker-name">Dosya seçilmedi</span>
+        </div>
+        <div class="file-picker">
+          <span id="material-intake-model-label" class="file-picker-title">GLB</span>
+          <input id="material-intake-model" class="file-picker-input" type="file" accept=".glb,model/gltf-binary" aria-labelledby="material-intake-model-label material-intake-model-button" aria-describedby="material-intake-model-name" data-file-name="material-intake-model-name" />
+          <label id="material-intake-model-button" class="button file-picker-button" for="material-intake-model">Dosya seç</label>
+          <span id="material-intake-model-name" class="file-picker-name">Dosya seçilmedi</span>
+        </div>
+      </div>
+      <p id="material-intake-status" role="status"></p>
+      <ul id="material-intake-results"></ul>
+      <label class="intake-review"><input id="material-intake-reviewed" type="checkbox" disabled /> Dosyaları inceledim. Ölçü, stok ve satış onayı bekliyor.</label>
+      <details id="material-measurement" hidden>
+        <summary>Fiziksel ölçüm kaydı</summary>
+        <p>Ölçüleri fiziksel örnekten gir. AI önerileri bu alanlara aktarılmaz. Delik yoksa adet 0, çap boş olmalı.</p>
+        <div class="intake-inputs">
+          <label>Varyant <select id="material-measurement-variant"></select></label>
+          <div class="intake-dimensions">
+            <label>X (mm) <input id="material-measurement-x" type="number" min="0.001" step="any" inputmode="decimal" /></label>
+            <label>Y (mm) <input id="material-measurement-y" type="number" min="0.001" step="any" inputmode="decimal" /></label>
+            <label>Z (mm) <input id="material-measurement-z" type="number" min="0.001" step="any" inputmode="decimal" /></label>
+            <label>Delik adedi <input id="material-measurement-hole-count" type="number" min="0" step="1" inputmode="numeric" /></label>
+            <label>Delik çapı (mm) <input id="material-measurement-hole-diameter" type="number" min="0.001" step="any" inputmode="decimal" /></label>
+          </div>
+          <label>Ölçüm yöntemi <input id="material-measurement-method" maxlength="120" /></label>
+          <label>Ölçüm kaydı veya örnek kodu <input id="material-measurement-reference" maxlength="160" /></label>
+        </div>
+        <label><input id="material-measurement-confirm" type="checkbox" /> Bu değerleri fiziksel örnekten ölçtüm.</label>
+        <button id="material-measurement-export" type="button" disabled>Ölçüm revizyonunu indir</button>
+        <p id="material-measurement-status" role="status"></p>
+        <fieldset id="material-binding" class="intake-inputs" hidden>
+          <legend>Katalog eşleştirme taslağı</legend>
+          <label>Katalog parçası <select id="material-binding-component"></select></label>
+          <p>Aynı GLB birden çok malzemede kullanılabilir. Fiziksel örneğe karşılık gelen parçayı seç.</p>
+          <label>Önerilen SKU <input id="material-binding-sku" maxlength="64" /></label>
+          <button id="material-binding-export" type="button">Eşleştirme taslağını indir</button>
+          <p id="material-binding-status" role="status"></p>
+        </fieldset>
+        <fieldset id="material-admission" class="intake-inputs" hidden>
+          <legend>Yeni parça için görsel katalog onayı</legend>
+          <p>Her kaynak fotoğrafı aç. Dijital kontrol, seçilen formun delik eksenini ve GLB’nin model ölçülerini gösterir. Fiziksel ölçüm ayrı kayıttadır.</p>
+          <label>Kaynak fotoğrafı <select id="material-admission-photo" aria-describedby="material-admission-photo-status"></select></label>
+          <img id="material-admission-photo-preview" alt="" hidden />
+          <p id="material-admission-photo-status" role="status"></p>
+          <label>Görsel form
+            <select id="material-admission-form" aria-describedby="material-admission-form-help">
+              <option value="" disabled selected>Formu seç</option>
+              <option value="round">Yuvarlak · 4/6/8 mm</option>
+              <option value="irregular-threaded">Düzensiz delikli · kaynak boyutu</option>
+              <option value="inclusion-threaded">İç kapanımlı delikli · kaynak boyutu</option>
+              <option value="offset-pendant">Kolye ucu · +Z delikli</option>
+            </select>
+          </label>
+          <p id="material-admission-form-help">Düzensiz ve iç kapanımlı parçalar ile kolye uçları kaynak GLB’nin biçimi ve ölçüsüyle dizilir.</p>
+          <div id="material-admission-bore-fields" class="intake-inputs" hidden>
+            <p id="material-admission-bore-help">+Z deliğinin merkezini, GLB’nin kaynak orijinine göre X ve Y yönünde milimetre olarak gir.</p>
+            <label>Delik merkezi X (mm) <input id="material-admission-bore-x" type="number" step="any" min="-20" max="20" aria-describedby="material-admission-bore-help" autocomplete="off" required disabled /></label>
+            <label>Delik merkezi Y (mm) <input id="material-admission-bore-y" type="number" step="any" min="-20" max="20" aria-describedby="material-admission-bore-help" autocomplete="off" required disabled /></label>
+          </div>
+          <p id="material-admission-geometry" role="status"></p>
+          <div id="material-admission-preparation" class="intake-inputs" hidden>
+            <p id="material-admission-preparation-help">Yayın kopyası, GLB’nin ek JSON bilgilerini ve sıfır hizalama kaydını düzenler. Özgün GLB’yi sakla. Özel 3B efektler varsa kopyanın gömülü görünümünü özgün görsel hedefle karşılaştır.</p>
+            <button id="material-admission-prepare" type="button" aria-describedby="material-admission-preparation-help">GLB yayın kopyasını hazırla</button>
+          </div>
+          <div class="intake-model-review">
+            <button id="material-admission-model-preview" type="button" aria-controls="material-admission-model-views" disabled>GLB’yi üç açıdan göster</button>
+            <p id="material-admission-model-status" role="status"></p>
+            <div id="material-admission-model-views" hidden>
+              <div class="intake-model-angles" role="group" aria-label="GLB inceleme açısı">
+                <button type="button" data-material-review-view="oblique" aria-pressed="true">Çapraz</button>
+                <button type="button" data-material-review-view="side" aria-pressed="false">Yandan</button>
+                <button type="button" data-material-review-view="bore" aria-pressed="false">Delik (+Y)</button>
+              </div>
+              <img id="material-admission-model-image" alt="" width="288" height="288" />
+              <p id="material-admission-model-source"></p>
+            </div>
+          </div>
+          <p id="material-admission-instructions">Aynı GLB’nin görünümünü ve yönünü buradaki açılardan veya yerel bir 3B görüntüleyiciden incele. Kullanım hakkı, GLB’nin gömülü dokularını da kapsamalı.</p>
+          <label>Katalogda görünen ad <input id="material-admission-name" maxlength="160" required /></label>
+          <label>Operatör referansı <input id="material-admission-operator" maxlength="200" required /></label>
+          <label>Kullanım hakkı kaydı <input id="material-admission-rights" maxlength="200" required /></label>
+          <label>3B görsel inceleme kaydı <input id="material-admission-review" maxlength="200" required /></label>
+          <label>Katalogdaki parça rolü
+            <select id="material-admission-role" required><option value="">Seç</option><option value="stone">Taş</option><option value="bead">Boncuk</option><option value="pendant" disabled>Kolye ucu</option></select>
+          </label>
+          <label>Malzeme türü (isteğe bağlı)
+            <select id="material-admission-class" aria-describedby="material-admission-class-help"><option value="">Beyan yok</option></select>
+          </label>
+          <p id="material-admission-class-help">Türü bir malzeme kaydına dayandır. Katalogda tür etiketi görünür. Belge referansı özel onay dosyasında kalır.</p>
+          <div id="material-admission-class-fields" class="intake-inputs" hidden>
+            <label>Malzeme türü kanıt referansı <input id="material-admission-class-evidence" maxlength="200" autocomplete="off" /></label>
+            <label class="intake-admission-confirm"><input id="material-admission-class-confirm" type="checkbox" autocomplete="off" disabled /> <span id="material-admission-class-confirm-label">Seçtiğim türü bu malzeme kaydına dayanarak onaylıyorum.</span></label>
+          </div>
+          <label class="intake-admission-confirm"><input id="material-admission-confirm" type="checkbox" autocomplete="off" aria-describedby="material-admission-instructions" disabled /> <span id="material-admission-confirm-label">Bu GLB’nin görünümünü ve yönünü inceledim, görsel katalog için onaylıyorum.</span></label>
+          <button id="material-admission-export" type="button" disabled>Özel katalog onay dosyasını indir</button>
+          <p id="material-admission-status" role="status"></p>
+        </fieldset>
+      </details>
+      <div class="dialog-actions">
+        <button id="material-intake-close" class="button" type="button">Kapat</button>
+        <button id="material-intake-inspect" class="button button-primary" type="button">Dosyaları incele</button>
+        <button id="material-intake-export" class="button" type="button" disabled>Taslak kaydını indir</button>
+      </div>
+    </dialog>
+    <input type="file" id="import-file" accept=".json,application/json" hidden />
+  </body>
+</html>
