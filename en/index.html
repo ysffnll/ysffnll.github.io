@@ -36,7 +36,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <!--seo:head-->
     <title>Design Your Own Gemstone Bracelet &amp; Necklace | MORYUNA</title>
-    <meta name="description" content="Design your own gemstone bracelet or necklace in 3D. Choose stones, bead sizes and length with MORYUNA Studio. Prices shown are illustrative." />
+    <meta name="description" content="Design a custom gemstone bracelet or necklace in 3D: pick natural stones, bead sizes and arrangement, then adjust the fit. Prices are illustrative." />
     <link rel="canonical" href="https://tasarla.moryuna.com/en/" />
     <link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/tr/" />
     <link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
@@ -111,7 +111,7 @@
     <!-- Fit and finish: the one place focus rings are placed, and hidden for touch (src/input-modality.js). Loaded last. -->
     <!-- Fit and finish round 2: the shared rules (stage control row, sheet header, one primary, text fields). Loaded after the rings. -->
     <!-- Görünüm: the night palette (html[data-theme="dark"]) over the tokens above, and the Menü's Görünüm row. Loaded after every sheet that declares a token (src/theme.js, docs/guides/gorunum.md). -->
-    <script type="module" fetchpriority="low" crossorigin src="/assets/workshop-CCxtKu5c.js"></script>
+    <script type="module" fetchpriority="low" crossorigin src="/assets/workshop-DSpXUJFz.js"></script>
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/i18n-C_vyh_fo.js">
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/entry-notice-C5ww2MtH.js">
@@ -144,218 +144,218 @@
     <link rel="stylesheet" crossorigin href="/assets/shell-nav-C0hghgKl.css">
   </head>
   <body>
-    <a class="skip-link" href="#studio" data-i18n="shell.header.skip">Atölyeye geç</a>
+    <a class="skip-link" href="#studio" data-i18n="shell.header.skip">Skip to the studio</a>
     <header class="site-header">
-      <a class="brand" href="/en/" aria-label="MORYUNA ana sayfa" data-i18n-attr="aria-label:shell.header.homeLabel"><svg class="brand-monogram" viewBox="40 50 176 160" aria-hidden="true"><g transform="translate(18 18)"><path d="m 193.60257,178.397 h -19.809 V 44.846 h 19.809 v -6.603 h -40.683 l -44.73,110.76 -39.191995,-110.76 h -41.961 v 6.603 h 11.928 c 3.834,0 5.964,1.704 6.39,4.899 v 110.334 c 0,7.455 -1.917,12.993 -5.964,16.401 -1.491,1.278 -6.177,1.917 -14.058,1.917 V 185 h 46.86 v -6.603 c -8.307,0 -12.993,-0.639 -14.484,-2.13 -3.621,-3.621 -5.325,-8.946 -5.325,-16.188 v -106.5 l 47.073,129.291 3.194995,-0.213 51.546,-129.717 v 125.457 h -19.809 V 185 h 59.214 z" fill="currentColor" stroke="none" /><circle cx="110" cy="102" r="7.6" fill="#AF8264" stroke="none" /></g></svg><span>MORYUNA</span></a>
-      <div class="header-note header-save"><span class="save-dot" aria-hidden="true"></span><span id="save-status" role="status" data-i18n="shell.save.idle">Bu cihazda otomatik kayıt</span></div>
+      <a class="brand" href="/en/" aria-label="MORYUNA home" data-i18n-attr="aria-label:shell.header.homeLabel"><svg class="brand-monogram" viewBox="40 50 176 160" aria-hidden="true"><g transform="translate(18 18)"><path d="m 193.60257,178.397 h -19.809 V 44.846 h 19.809 v -6.603 h -40.683 l -44.73,110.76 -39.191995,-110.76 h -41.961 v 6.603 h 11.928 c 3.834,0 5.964,1.704 6.39,4.899 v 110.334 c 0,7.455 -1.917,12.993 -5.964,16.401 -1.491,1.278 -6.177,1.917 -14.058,1.917 V 185 h 46.86 v -6.603 c -8.307,0 -12.993,-0.639 -14.484,-2.13 -3.621,-3.621 -5.325,-8.946 -5.325,-16.188 v -106.5 l 47.073,129.291 3.194995,-0.213 51.546,-129.717 v 125.457 h -19.809 V 185 h 59.214 z" fill="currentColor" stroke="none" /><circle cx="110" cy="102" r="7.6" fill="#AF8264" stroke="none" /></g></svg><span>MORYUNA</span></a>
+      <div class="header-note header-save"><span class="save-dot" aria-hidden="true"></span><span id="save-status" role="status" data-i18n="shell.save.idle">Saved automatically on this device</span></div>
       <div class="header-actions">
-        <div class="history"><button id="undo" class="icon-button" type="button" title="Geri al (Ctrl+Z)" aria-label="Geri al" data-i18n-attr="title:shell.header.undoTitle;aria-label:common.action.undo" disabled><svg class="ui-icon history-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button><button id="redo" class="icon-button" type="button" title="Yinele (Ctrl+Shift+Z)" aria-label="Yinele" data-i18n-attr="title:shell.header.redoTitle;aria-label:common.action.redo" disabled><svg class="ui-icon history-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button></div>
-        <a class="header-new text-button" href="#design-start" role="button" aria-haspopup="dialog" aria-controls="workshop-tools" data-workspace-target data-workshop-task="new" data-i18n-attr="aria-label:shell.header.newLabel" hidden aria-label="Yeni tasarım"><span aria-hidden="true">＋</span> <span data-i18n="shell.header.newShort">Yeni</span></a>
-        <button id="kesfet-open" class="text-button header-kesfet" type="button" aria-controls="kesfet-bar" title="Temaya göre hazır modellere göz at" data-i18n="shell.header.models" data-i18n-attr="title:shell.header.modelsTitle">Modeller</button>
-        <button id="workshop-tools-trigger" class="text-button header-tools" type="button" aria-haspopup="dialog" aria-controls="workshop-tools" title="Atölye menüsü" data-i18n="shell.header.menu" data-i18n-attr="title:shell.header.menuTitle">Menü</button>
+        <div class="history"><button id="undo" class="icon-button" type="button" title="Undo (Ctrl+Z)" aria-label="Undo" data-i18n-attr="title:shell.header.undoTitle;aria-label:common.action.undo" disabled><svg class="ui-icon history-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button><button id="redo" class="icon-button" type="button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo" data-i18n-attr="title:shell.header.redoTitle;aria-label:common.action.redo" disabled><svg class="ui-icon history-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button></div>
+        <a class="header-new text-button" href="#design-start" role="button" aria-haspopup="dialog" aria-controls="workshop-tools" data-workspace-target data-workshop-task="new" data-i18n-attr="aria-label:shell.header.newLabel" hidden aria-label="New design"><span aria-hidden="true">＋</span> <span data-i18n="shell.header.newShort">New</span></a>
+        <button id="kesfet-open" class="text-button header-kesfet" type="button" aria-controls="kesfet-bar" title="Browse ready-made models by theme" data-i18n="shell.header.models" data-i18n-attr="title:shell.header.modelsTitle">Models</button>
+        <button id="workshop-tools-trigger" class="text-button header-tools" type="button" aria-haspopup="dialog" aria-controls="workshop-tools" title="Studio menu" data-i18n="shell.header.menu" data-i18n-attr="title:shell.header.menuTitle">Menu</button>
         <details id="download-menu" class="download-menu">
-          <summary id="download-trigger" class="button button-dark"><span data-i18n="shell.header.download">İndir</span> <span class="download-chevron" aria-hidden="true">▾</span></summary>
+          <summary id="download-trigger" class="button button-dark"><span data-i18n="shell.header.download">Download</span> <span class="download-chevron" aria-hidden="true">▾</span></summary>
           <div class="download-options">
             <button id="export" class="download-option" type="button" aria-labelledby="export-label" aria-describedby="export-note">
-              <span id="export-label" class="download-label">Tasarım yedeği <span class="download-format">JSON</span></span>
-              <span id="export-note" class="download-note">Yeniden açıp düzenlemek için.</span>
+              <span id="export-label" class="download-label">Design backup <span class="download-format">JSON</span></span>
+              <span id="export-note" class="download-note">To reopen and edit.</span>
             </button>
             <button id="export-recovered-draft" class="download-option" type="button" aria-labelledby="export-recovered-draft-label" aria-describedby="export-recovered-draft-note" hidden>
-              <span id="export-recovered-draft-label" class="download-label">Yedek taslak <span class="download-format">JSON</span></span>
-              <span id="export-recovered-draft-note" class="download-note">Ayrı cihaz kaydının özgün kopyası.</span>
+              <span id="export-recovered-draft-label" class="download-label">Backup draft <span class="download-format">JSON</span></span>
+              <span id="export-recovered-draft-note" class="download-note">Original copy of a separate save on the device.</span>
             </button>
             <!-- Root enables capture only after a useful live frame; never export the poster. -->
             <button id="export-image" class="download-option" type="button" aria-labelledby="export-image-label" aria-describedby="export-image-note" disabled>
-              <span id="export-image-label" class="download-label">Sahne görseli <span class="download-format">PNG</span></span>
-              <span id="export-image-note" class="download-note">3D sahne hazır olduğunda.</span>
+              <span id="export-image-label" class="download-label">Stage picture <span class="download-format">PNG</span></span>
+              <span id="export-image-note" class="download-note">When the 3D stage is ready.</span>
             </button>
           </div>
         </details>
-        <button id="finish-open" class="button header-finish" type="button" aria-haspopup="dialog" aria-controls="order-summary-dialog" data-i18n="common.word.finish">Bitir</button>
+        <button id="finish-open" class="button header-finish" type="button" aria-haspopup="dialog" aria-controls="order-summary-dialog" data-i18n="common.word.finish">Finish</button>
       </div>
     </header>
     <main>
-      <div class="intro"><div><p class="eyebrow">KİŞİSEL TAKI ATÖLYEN</p><h2 class="intro-title">Biraz hayal, <em>biraz sen.</em></h2></div><p class="intro-copy">Bir tasarımla başla, parçalarını seç.</p></div>
+      <!--seo:body--><section class="seo-intro" id="seo-intro" lang="en" aria-labelledby="seo-h1"><h1 id="seo-h1">Design your own natural stone jewellery in 3D</h1><p>MORYUNA is a jewellery brand based in Turkey, focused on handmade natural stone bracelets and necklaces. MORYUNA Studio is an online 3D jewellery designer that lets you explore how a piece might look before it is made. Whether you prefer understated everyday jewellery or want to put together a personal gift, you can experiment with gemstone colours, bead sizes and patterns at your own pace.</p><p>Designing a piece takes three steps. First, choose a bracelet or necklace model. You can start with a design inspired by a colour palette, a zodiac sign or the four elements. Next, arrange your natural stone beads one by one, changing their sizes and order to explore different combinations. Finally, adjust the bracelet to your wrist measurement or set your preferred necklace length, and view the design from different angles.</p><p>Any symbolic meanings associated with gemstones are presented as cultural traditions, not as claims about their effects. The prices displayed in the studio are illustrative.</p><nav class="seo-paths" aria-label="Start"><a href="/en/">Design your own piece</a> <a href="/en/journal/">Explore the stones</a> <a href="/en/our-story/">Our story</a></nav><h2>How it works</h2><ol><li>Choose a bracelet or necklace model.</li><li>Select natural stone beads, their sizes and arrangement.</li><li>Adjust the size and review your design in 3D.</li></ol><h2>Frequently asked questions</h2><h3>What is MORYUNA Studio and how do I design my own bracelet or necklace?</h3><p>MORYUNA Studio is a browser-based 3D gemstone bracelet and necklace designer. Choose a model, customise the beads individually and explore your design from different angles.</p><h3>How do I measure my wrist for a bracelet?</h3><p>Wrap a flexible tape measure around your wrist where you would wear the bracelet, keeping it snug without tightening it, and note the circumference in centimetres. Use this measurement as a starting point in the studio, bearing in mind that bead size and your preferred fit can affect how a bracelet sits.</p><h3>Which gemstones can I choose for my design?</h3><p>The studio catalogue contains natural stone beads that you can use in your design. Browse the catalogue to see the current selection and compare stones by colour and appearance.</p><h3>How does bead size change the look of a bracelet or necklace?</h3><p>Smaller beads create a finer look, while larger beads make a more pronounced visual statement. You can compare bead diameters in 3D; the number of beads needed for a given length may also vary with their size.</p><h3>Can I design a zodiac, birthstone or four-element bracelet?</h3><p>You can start with a ready-made design inspired by the zodiac, the four elements or a colour palette, and personalise it bead by bead. Birthstones can also inspire your choices; associations with zodiac signs or birth months are symbolic traditions.</p><h3>Are the prices shown in MORYUNA Studio final?</h3><p>No, the prices shown are illustrative rather than final retail prices. Confirmed selling prices will be published with the relevant product information once orders open.</p><h3>When can I order the bracelet or necklace I have designed?</h3><p>The studio is currently available for designing jewellery, but orders are not being accepted yet. No date for opening orders has been announced.</p><nav aria-label="Languages"><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/en/" hreflang="en" lang="en" aria-current="true">English</a> <a href="/es/" hreflang="es" lang="es">Español</a></nav></section><!--/seo:body-->
+      <div class="intro"><div><p class="eyebrow">Your personal jewellery workshop</p><h2 class="intro-title">A little imagination, <em>a little you.</em></h2></div><p class="intro-copy">Start with a design and choose your parts.</p></div>
       <noscript><p class="noscript">3D atölyeyi ve tasarım kaydını kullanmak için JavaScript'i aç. Görsel bir örnektir; takı ve görünüm seçeneklerini aşağıda inceleyebilirsin.</p></noscript>
-      <!--seo:body--><section class="seo-intro" id="seo-intro" lang="en" aria-labelledby="seo-h1"><h1 id="seo-h1">Design your own natural stone jewellery and see it in 3D before it is made</h1><p>MORYUNA is a jewellery brand based in Turkey, focused on handmade natural stone bracelets and necklaces. MORYUNA Studio is an online 3D jewellery designer that lets you explore how a piece might look before it is made. Whether you prefer understated everyday jewellery or want to put together a personal gift, you can experiment with gemstone colours, bead sizes and patterns at your own pace.</p><p>Designing a piece takes three steps. First, choose a bracelet or necklace model. You can start with a design inspired by a colour palette, a zodiac sign or the four elements. Next, arrange your natural stone beads one by one, changing their sizes and order to explore different combinations. Finally, adjust the bracelet to your wrist measurement or set your preferred necklace length, and view the design from different angles.</p><p>Any symbolic meanings associated with gemstones are presented as cultural traditions, not as claims about their effects. The prices displayed in the studio are illustrative.</p><nav class="seo-paths" aria-label="Start"><a href="/">Design your own piece</a> <a href="/en/journal/">Explore the stones</a></nav><h2>How it works</h2><ol><li>Choose a bracelet or necklace model.</li><li>Select natural stone beads, their sizes and arrangement.</li><li>Adjust the size and review your design in 3D.</li></ol><h2>Frequently asked questions</h2><h3>What is MORYUNA Studio and how do I design my own bracelet or necklace?</h3><p>MORYUNA Studio is a browser-based 3D gemstone bracelet and necklace designer. Choose a model, customise the beads individually and explore your design from different angles.</p><h3>How do I measure my wrist for a bracelet?</h3><p>Wrap a flexible tape measure around your wrist where you would wear the bracelet, keeping it snug without tightening it, and note the circumference in centimetres. Use this measurement as a starting point in the studio, bearing in mind that bead size and your preferred fit can affect how a bracelet sits.</p><h3>Which gemstones can I choose for my design?</h3><p>The studio catalogue contains natural stone beads that you can use in your design. Browse the catalogue to see the current selection and compare stones by colour and appearance.</p><h3>How does bead size change the look of a bracelet or necklace?</h3><p>Smaller beads create a finer look, while larger beads make a more pronounced visual statement. You can compare bead diameters in 3D; the number of beads needed for a given length may also vary with their size.</p><h3>Can I design a zodiac, birthstone or four-element bracelet?</h3><p>You can start with a ready-made design inspired by the zodiac, the four elements or a colour palette, and personalise it bead by bead. Birthstones can also inspire your choices; associations with zodiac signs or birth months are symbolic traditions.</p><h3>Are the prices shown in MORYUNA Studio final?</h3><p>No, the prices shown are illustrative rather than final retail prices. Confirmed selling prices will be published with the relevant product information once orders open.</p><h3>When can I order the bracelet or necklace I have designed?</h3><p>The studio is currently available for designing jewellery, but orders are not being accepted yet. No date for opening orders has been announced.</p><nav aria-label="Languages"><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/en/" hreflang="en" lang="en" aria-current="true">English</a> <a href="/es/" hreflang="es" lang="es">Español</a></nav></section><!--/seo:body-->
-      <section class="workbench" id="studio" data-catalog-mode="tray" data-catalog-rows="1" aria-label="Takı tasarım atölyesi" tabindex="-1">
+      <section class="workbench" id="studio" data-catalog-mode="tray" data-catalog-rows="1" aria-label="Jewellery design workshop" tabindex="-1">
         <div class="editor-layout">
-          <section class="workspace" aria-label="Tasarım sahnesi">
-            <div class="stage-shell" id="scene-stage" role="group" aria-label="3D sahne ve görünüm kontrolleri" data-i18n-attr="aria-label:atmosphere.stage.group" tabindex="-1">
+          <section class="workspace" aria-label="Design stage">
+            <div class="stage-shell" id="scene-stage" role="group" aria-label="3D stage and view controls" data-i18n-attr="aria-label:atmosphere.stage.group" tabindex="-1">
               <div class="stage-heading">
-                <span class="eyebrow" id="design-kind">Bileklik · 1 parça</span>
-                <span id="focus-caption" class="focus-caption" role="status" aria-live="polite">Tüm tasarım</span>
+                <span class="eyebrow" id="design-kind">Bracelet · 1 part</span>
+                <span id="focus-caption" class="focus-caption" role="status" aria-live="polite">Full design</span>
               </div>
-              <div class="stage-toolbar" role="toolbar" aria-label="Sahne ve seçim araçları" data-i18n-attr="aria-label:shell.stage.tools">
-              <div class="scene-view-tools" role="group" aria-label="Tasarımı incele" data-i18n-attr="aria-label:shell.stage.viewTools">
-                <button id="full-design" class="view-button" type="button" aria-label="Tümünü gör" data-i18n-attr="aria-label:shell.stage.fullDesign" aria-pressed="true" aria-controls="scene" disabled><span aria-hidden="true">⤢</span><span class="view-label" data-i18n="shell.stage.fullDesign">Tümünü gör</span></button>
-                <button id="focus-selection" class="view-button" type="button" aria-label="Seçiliyi incele" data-i18n-attr="aria-label:shell.stage.focusSelection" aria-pressed="false" aria-controls="scene" disabled><span aria-hidden="true">⌕</span><span class="view-label" data-i18n="shell.stage.focusSelection">Seçiliyi incele</span></button>
-                <button id="reset-camera" class="view-button" type="button" title="Kamerayı sıfırla" aria-label="Sıfırla: kamerayı başlangıç görünümüne döndür" data-i18n-attr="title:shell.stage.resetTitle;aria-label:shell.stage.resetAria" aria-controls="scene" data-scene-control disabled><span aria-hidden="true">⌂</span><span class="view-label" data-i18n="shell.stage.reset">Sıfırla</span></button>
-                <button id="scene-fullscreen" class="view-button" type="button" title="Sahneyi tam ekran aç" data-i18n-attr="title:shell.stage.fullscreenTitle" aria-expanded="false" aria-controls="scene-stage" disabled>
+              <div class="stage-toolbar" role="toolbar" aria-label="Stage and selection tools" data-i18n-attr="aria-label:shell.stage.tools">
+              <div class="scene-view-tools" role="group" aria-label="Look at the design" data-i18n-attr="aria-label:shell.stage.viewTools">
+                <button id="full-design" class="view-button" type="button" aria-label="Show all" data-i18n-attr="aria-label:shell.stage.fullDesign" aria-pressed="true" aria-controls="scene" disabled><span aria-hidden="true">⤢</span><span class="view-label" data-i18n="shell.stage.fullDesign">Show all</span></button>
+                <button id="focus-selection" class="view-button" type="button" aria-label="Focus on selection" data-i18n-attr="aria-label:shell.stage.focusSelection" aria-pressed="false" aria-controls="scene" disabled><span aria-hidden="true">⌕</span><span class="view-label" data-i18n="shell.stage.focusSelection">Focus on selection</span></button>
+                <button id="reset-camera" class="view-button" type="button" title="Reset the camera" aria-label="Reset: return the camera to its starting view" data-i18n-attr="title:shell.stage.resetTitle;aria-label:shell.stage.resetAria" aria-controls="scene" data-scene-control disabled><span aria-hidden="true">⌂</span><span class="view-label" data-i18n="shell.stage.reset">Reset</span></button>
+                <button id="scene-fullscreen" class="view-button" type="button" title="Open the stage in full screen" data-i18n-attr="title:shell.stage.fullscreenTitle" aria-expanded="false" aria-controls="scene-stage" disabled>
                   <svg class="stage-size-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                     <path class="stage-size-icon__open" d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/>
                     <path class="stage-size-icon__close" d="m6 6 12 12M18 6 6 18"/>
                   </svg>
-                  <span id="scene-fullscreen-label" class="view-label" data-i18n="shell.stage.fullscreen">Tam ekran</span>
+                  <span id="scene-fullscreen-label" class="view-label" data-i18n="shell.stage.fullscreen">Full screen</span>
                 </button>
               </div>
-              <div class="stage-selection-tools" data-studio-camera-obstacle="bottom" role="group" aria-label="Tasarımda parça seçimi">
-                <a id="parts-quick-link" href="#part-list" role="button" aria-haspopup="dialog" aria-controls="workshop-tools" data-workspace-target data-workshop-task="parts" aria-label="Tasarımın parça listesini aç" hidden><span class="parts-quick-label">Parça listesi</span><span class="parts-quick-short" aria-hidden="true">Liste</span></a>
-                <button id="multi-mode" class="text-button" type="button" aria-label="Çoklu seçim" aria-pressed="false"><span class="mobile-tool-icon" aria-hidden="true"><svg class="multi-mode-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" focusable="false"><rect x="8" y="3.5" width="12.5" height="12.5" rx="3"/><path d="M16 19.5a1 1 0 0 1-1 1H6.5a3 3 0 0 1-3-3V9a1 1 0 0 1 1-1"/></svg></span><span class="stage-tool-label">Çoklu</span></button>
-                <button id="multi-done" class="text-button" type="button" aria-label="Çoklu seçimi bitir" hidden><span class="mobile-tool-icon" aria-hidden="true">✓</span><span class="stage-tool-label">Bitti</span></button>
-                <button id="kesfet-open-stage" class="text-button" type="button" aria-label="Modeller: hazır modellere göz at" aria-controls="kesfet-bar"><span class="mobile-tool-icon" aria-hidden="true"><svg class="kesfet-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" focusable="false"><path d="M12 3.5 14 10l6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2Z"/></svg></span><span class="stage-tool-label">Modeller</span></button>
+              <div class="stage-selection-tools" data-studio-camera-obstacle="bottom" role="group" aria-label="Part selection in the design">
+                <a id="parts-quick-link" href="#part-list" role="button" aria-haspopup="dialog" aria-controls="workshop-tools" data-workspace-target data-workshop-task="parts" aria-label="Open the design’s parts list" hidden><span class="parts-quick-label">Parts list</span><span class="parts-quick-short" aria-hidden="true">List</span></a>
+                <button id="multi-mode" class="text-button" type="button" aria-label="Multi-select" aria-pressed="false"><span class="mobile-tool-icon" aria-hidden="true"><svg class="multi-mode-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" focusable="false"><rect x="8" y="3.5" width="12.5" height="12.5" rx="3"/><path d="M16 19.5a1 1 0 0 1-1 1H6.5a3 3 0 0 1-3-3V9a1 1 0 0 1 1-1"/></svg></span><span class="stage-tool-label">Multi</span></button>
+                <button id="multi-done" class="text-button" type="button" aria-label="Finish multi-select" hidden><span class="mobile-tool-icon" aria-hidden="true">✓</span><span class="stage-tool-label">Done</span></button>
+                <button id="kesfet-open-stage" class="text-button" type="button" aria-label="Models: browse ready-made models" aria-controls="kesfet-bar"><span class="mobile-tool-icon" aria-hidden="true"><svg class="kesfet-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" focusable="false"><path d="M12 3.5 14 10l6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2Z"/></svg></span><span class="stage-tool-label">Models</span></button>
               </div>
-              <div id="main-atmosphere-bar" class="main-atmosphere-bar" role="group" aria-label="Atmosfer hareketi" data-i18n-attr="aria-label:atmosphere.bar.group" data-studio-camera-obstacle="top" hidden>
-                <button id="main-atmosphere-play" type="button" aria-pressed="false" aria-describedby="main-atmosphere-status" disabled data-i18n="atmosphere.bar.play">Oynat</button>
-                <span id="main-atmosphere-status" role="status" aria-live="polite" aria-atomic="true" data-i18n="atmosphere.bar.preparing">Atmosfer hazırlanıyor…</span>
-                <button id="main-atmosphere-settings-open" type="button" aria-controls="workshop-tools" aria-haspopup="dialog" data-i18n="atmosphere.bar.settings">Ayarlar</button>
+              <div id="main-atmosphere-bar" class="main-atmosphere-bar" role="group" aria-label="Atmosphere motion" data-i18n-attr="aria-label:atmosphere.bar.group" data-studio-camera-obstacle="top" hidden>
+                <button id="main-atmosphere-play" type="button" aria-pressed="false" aria-describedby="main-atmosphere-status" disabled data-i18n="atmosphere.bar.play">Play</button>
+                <span id="main-atmosphere-status" role="status" aria-live="polite" aria-atomic="true" data-i18n="atmosphere.bar.preparing">Preparing Atmosphere…</span>
+                <button id="main-atmosphere-settings-open" type="button" aria-controls="workshop-tools" aria-haspopup="dialog" data-i18n="atmosphere.bar.settings">Settings</button>
               </div>
               </div>
-              <button id="retry-assets" class="asset-retry" type="button" hidden data-i18n="atmosphere.stage.retryAssets">Modeli yeniden yükle ↻</button>
-              <div id="scene" class="scene" tabindex="0" role="group" aria-roledescription="3B sahne" aria-busy="true" aria-describedby="scene-keyboard-help" aria-label="3D takı sahnesi. Dokunmatikte basılı tutarak seç ve ip üzerinde sırala; fareyle tıkla veya sürükle. Klavye ile seçim için parça listesini kullan." data-i18n-attr="aria-label:atmosphere.stage.scene;aria-roledescription:atmosphere.stage.roleDescription">                <div id="scene-fallback" class="scene-fallback stage-loading"><div class="stage-loading-backdrop" aria-hidden="true"></div><img id="scene-poster" class="stage-loading-photo" alt="" decoding="async" fetchpriority="high" hidden /><div id="stage-sketch" class="stage-loading-sketch" aria-hidden="true" hidden></div><noscript><img class="stage-loading-noscript" src="/premium-poster.webp" alt="Örnek takı tasarımı" width="1440" height="1080" /></noscript><div class="scene-fallback-message"><span class="loading-ring stage-loading-mark" aria-hidden="true"><i></i><i></i><i></i></span><p data-i18n="atmosphere.scene.preparingShort">3D hazırlanıyor…</p></div></div><script>window.__jewStagePoster&&window.__jewStagePoster.mount()</script>
+              <button id="retry-assets" class="asset-retry" type="button" hidden data-i18n="atmosphere.stage.retryAssets">Reload the model ↻</button>
+              <div id="scene" class="scene" tabindex="0" role="group" aria-roledescription="3D scene" aria-busy="true" aria-describedby="scene-keyboard-help" aria-label="3D jewellery stage. On touch, press and hold to select and to reorder along the cord; with a mouse, click or drag. For keyboard selection use the parts list." data-i18n-attr="aria-label:atmosphere.stage.scene;aria-roledescription:atmosphere.stage.roleDescription">                <div id="scene-fallback" class="scene-fallback stage-loading"><div class="stage-loading-backdrop" aria-hidden="true"></div><img id="scene-poster" class="stage-loading-photo" alt="" decoding="async" fetchpriority="high" hidden /><div id="stage-sketch" class="stage-loading-sketch" aria-hidden="true" hidden></div><noscript><img class="stage-loading-noscript" src="/premium-poster.webp" alt="Örnek takı tasarımı" width="1440" height="1080" /></noscript><div class="scene-fallback-message"><span class="loading-ring stage-loading-mark" aria-hidden="true"><i></i><i></i><i></i></span><p data-i18n="atmosphere.scene.preparingShort">Preparing 3D…</p></div></div><script>window.__jewStagePoster&&window.__jewStagePoster.mount()</script>
               </div>
-              <p id="scene-keyboard-help" class="sr-only" data-i18n="atmosphere.stage.keyboardHelp">Sahne tek sekme durağıdır. Seçili parçayı sol ve sağ oklarla sırada taşı, Delete ile çıkar. Ürün sahnesinde sol ve sağ oklar takıyı döndürür, Home başlangıca döndürür.</p>
+              <p id="scene-keyboard-help" class="sr-only" data-i18n="atmosphere.stage.keyboardHelp">The stage is a single tab stop. Move the selected part along the strand with the left and right arrows, remove it with Delete. On the product stage the left and right arrows turn the piece and Home turns it back to the start.</p>
               <p id="scene-expansion-status" class="sr-only" role="status" aria-live="polite"></p>
-              <p id="stage-atmosphere-caption" class="stage-atmosphere-caption" hidden></p><div id="stage-atmosphere-scenes" class="stage-atmosphere-scenes" role="group" aria-label="Sahne seç" data-i18n-attr="aria-label:atmosphere.list.title" hidden><div class="stage-atmosphere-scenes-head"><span class="stage-atmosphere-scenes-title" data-i18n="atmosphere.list.title">Sahne seç</span><button type="button" class="stage-atmosphere-scenes-done" data-i18n="atmosphere.list.done">Tamam</button></div><div class="stage-atmosphere-scenes-row"></div></div><button id="stage-atmosphere" class="stage-atmosphere" type="button" title="Taşlarının ışığıyla bir oda" aria-label="Atmosfer" data-i18n-attr="title:atmosphere.pill.hint;aria-label:atmosphere.pill.name" aria-pressed="false" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 17.5A7 7 0 0 1 8 5.5a7 7 0 1 0 7.5 12Z"/><path d="M17.5 4.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8Z"/></svg><span class="stage-atmosphere-label" data-i18n="atmosphere.pill.name">Atmosfer</span></button>
+              <p id="stage-atmosphere-caption" class="stage-atmosphere-caption" hidden></p><div id="stage-atmosphere-scenes" class="stage-atmosphere-scenes" role="group" aria-label="Choose a scene" data-i18n-attr="aria-label:atmosphere.list.title" hidden><div class="stage-atmosphere-scenes-head"><span class="stage-atmosphere-scenes-title" data-i18n="atmosphere.list.title">Choose a scene</span><button type="button" class="stage-atmosphere-scenes-done" data-i18n="atmosphere.list.done">Done</button></div><div class="stage-atmosphere-scenes-row"></div></div><button id="stage-atmosphere" class="stage-atmosphere" type="button" title="A room made from the light of your stones" aria-label="Atmosphere" data-i18n-attr="title:atmosphere.pill.hint;aria-label:atmosphere.pill.name" aria-pressed="false" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 17.5A7 7 0 0 1 8 5.5a7 7 0 1 0 7.5 12Z"/><path d="M17.5 4.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8Z"/></svg><span class="stage-atmosphere-label" data-i18n="atmosphere.pill.name">Atmosphere</span></button>
               <div id="stage-sigils" class="stage-sigils" hidden><i class="sg-reserve" data-studio-camera-obstacle="left" aria-hidden="true"></i><i class="sg-band" aria-hidden="true"></i><div class="sg-strip" aria-hidden="true"></div></div>
-              <button id="stage-sigils-toggle" class="stage-sigils-toggle" type="button" aria-pressed="true" aria-label="Simgeleri gizle" title="Simgeleri gizle" data-i18n-attr="aria-label:shell.sigils.hide;title:shell.sigils.hide" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 13.9 10.1 20.5 12 13.9 13.9 12 20.5 10.1 13.9 3.5 12 10.1 10.1Z"/><path class="sg-slash" d="M5 19 19 5"/></svg></button>
-              <button id="stage-scene-pick" class="stage-atmosphere-choose stage-infobtn" type="button" data-atmos-mode="choose" aria-expanded="false" aria-controls="stage-atmosphere-scenes" aria-label="Sahne seç" title="Sahne seç" data-i18n-attr="aria-label:atmosphere.list.pick;title:atmosphere.list.pick" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.5" width="16" height="13" rx="2.5"/><path d="m4.5 15.5 4-4 3.5 3.5 2.5-2.5 5 4.5"/></svg></button>
+              <button id="stage-sigils-toggle" class="stage-sigils-toggle" type="button" aria-pressed="true" aria-label="Hide symbols" title="Hide symbols" data-i18n-attr="aria-label:shell.sigils.hide;title:shell.sigils.hide" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 13.9 10.1 20.5 12 13.9 13.9 12 20.5 10.1 13.9 3.5 12 10.1 10.1Z"/><path class="sg-slash" d="M5 19 19 5"/></svg></button>
+              <button id="stage-scene-pick" class="stage-atmosphere-choose stage-infobtn" type="button" data-atmos-mode="choose" aria-expanded="false" aria-controls="stage-atmosphere-scenes" aria-label="Choose a scene" title="Choose a scene" data-i18n-attr="aria-label:atmosphere.list.pick;title:atmosphere.list.pick" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.5" width="16" height="13" rx="2.5"/><path d="m4.5 15.5 4-4 3.5 3.5 2.5-2.5 5 4.5"/></svg></button>
               <div id="stage-infodock" class="stage-infodock" hidden>
-                <button id="stage-info" class="stage-infobtn" type="button" aria-expanded="false" aria-controls="stage-info-card" aria-label="Simgelerin anlamı" title="Simgelerin anlamı" data-i18n-attr="aria-label:shell.sigils.info;title:shell.sigils.info"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 7.9h.01"/></svg></button>
-                <button id="stage-fullview" class="stage-infobtn" type="button" aria-label="Tümünü göster" title="Tümünü göster" data-i18n-attr="aria-label:shell.sigils.fullView;title:shell.sigils.fullView"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5"/></svg></button>
+                <button id="stage-info" class="stage-infobtn" type="button" aria-expanded="false" aria-controls="stage-info-card" aria-label="What the symbols mean" title="What the symbols mean" data-i18n-attr="aria-label:shell.sigils.info;title:shell.sigils.info"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 7.9h.01"/></svg></button>
+                <button id="stage-fullview" class="stage-infobtn" type="button" aria-label="Show all" title="Show all" data-i18n-attr="aria-label:shell.sigils.fullView;title:shell.sigils.fullView"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5"/></svg></button>
               </div>
-              <div id="stage-info-card" class="stage-info-card" role="group" aria-label="Simgelerin anlamı" data-i18n-attr="aria-label:shell.sigils.cardLabel" hidden></div>
+              <div id="stage-info-card" class="stage-info-card" role="group" aria-label="What the symbols mean" data-i18n-attr="aria-label:shell.sigils.cardLabel" hidden></div>
               <svg id="a2-marks" class="a2-marks" aria-hidden="true"></svg><div id="a2-stageui" class="a2-stageui"></div>
             </div>
             <div id="a2-dock" class="a2-dock"></div>
           </section>
-          <div class="controls-panel" id="controls-panel"><section id="a2-panel" class="a2-panel" aria-label="Düzenleme"></section>
+          <div class="controls-panel" id="controls-panel"><section id="a2-panel" class="a2-panel" aria-label="Editing"></section>
             <dialog id="workshop-tools" class="workshop-dialog" aria-labelledby="workshop-tools-title">
               <div class="workshop-dialog-header">
-                <button id="workshop-sheet-handle" type="button" aria-label="Menüyü aşağı kaydırarak kapat" title="Menüyü aşağı kaydırarak kapat" data-i18n-attr="aria-label:shell.menu.handle;title:shell.menu.handle"><span aria-hidden="true"></span></button>
-                <button id="workshop-hub-link" class="workshop-hub-link" type="button" aria-controls="workshop-tools"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14.5 6-6 6 6 6"/></svg>Tüm menü</button>
-                <h2 id="workshop-tools-title"><span class="workshop-menu-heading">Menü <small>Tasarım, parçalar, sahne ve kayıtlar.</small></span><span class="workshop-task-heading" data-task-heading="new">Yeni tasarım</span><span class="workshop-task-heading" data-task-heading="parts">Tasarımın parçaları</span><span class="workshop-task-heading" data-task-heading="edit">Parçaları düzenle</span><span class="workshop-order-heading">Hedef parçayı seç <small><span id="workshop-order-source"></span> Soluk satırlar seçili parçaları gösterir.</small></span></h2>
+                <button id="workshop-sheet-handle" type="button" aria-label="Swipe down to close the menu" title="Swipe down to close the menu" data-i18n-attr="aria-label:shell.menu.handle;title:shell.menu.handle"><span aria-hidden="true"></span></button>
+                <button id="workshop-hub-link" class="workshop-hub-link" type="button" aria-controls="workshop-tools"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14.5 6-6 6 6 6"/></svg>Full menu</button>
+                <h2 id="workshop-tools-title"><span class="workshop-menu-heading">Menu <small>Design, parts, stage and saved designs.</small></span><span class="workshop-task-heading" data-task-heading="new">New design</span><span class="workshop-task-heading" data-task-heading="parts">Design parts</span><span class="workshop-task-heading" data-task-heading="edit">Edit parts</span><span class="workshop-order-heading">Select target part <small><span id="workshop-order-source"></span> Faded rows indicate selected parts.</small></span></h2>
                 <div id="selected-motif-tools" hidden>
-                  <button id="selected-motif-open" class="text-button" type="button">Seçilenlerle motif öner</button>
+                  <button id="selected-motif-open" class="text-button" type="button">Suggest motif with selected parts</button>
                   <p id="selected-motif-help" class="help-text" role="status" hidden></p>
                 </div>
-                <button id="workshop-size-toggle" type="button" aria-controls="workshop-tools" aria-expanded="false" aria-label="Menüyü büyüt" data-i18n-attr="aria-label:shell.menu.expandLabel" data-i18n="shell.menu.expand">Büyüt</button>
-                <button id="workshop-tools-close" class="text-button" type="button" aria-label="Menüyü kapat" data-i18n-attr="aria-label:shell.menu.closeLabel" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+                <button id="workshop-size-toggle" type="button" aria-controls="workshop-tools" aria-expanded="false" aria-label="Expand the menu" data-i18n-attr="aria-label:shell.menu.expandLabel" data-i18n="shell.menu.expand">Expand</button>
+                <button id="workshop-tools-close" class="text-button" type="button" aria-label="Close menu" data-i18n-attr="aria-label:shell.menu.closeLabel" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
               </div>
-              <div class="quick-design-actions workshop-quick-actions" role="group" aria-label="Tasarım işlemleri"><button id="shuffle-design" class="text-button" type="button"><span aria-hidden="true">⤨</span> Karıştır</button><button id="restore-design" class="text-button" type="button" aria-haspopup="dialog">Baştan başla…</button></div>
-              <button id="scene-settings-open" class="text-button" type="button" aria-controls="workshop-settings">Sahne ve ortam</button>
-              <button id="tools-clear-selection" class="text-button" type="button" disabled hidden>Seçimi bırak</button>
-              <a id="parts-nav" href="#parts-details" data-workspace-target hidden>Seçim araçları / Liste</a>
+              <div class="quick-design-actions workshop-quick-actions" role="group" aria-label="Design actions"><button id="shuffle-design" class="text-button" type="button"><span aria-hidden="true">⤨</span> Shuffle</button><button id="restore-design" class="text-button" type="button" aria-haspopup="dialog">Start over…</button></div>
+              <button id="scene-settings-open" class="text-button" type="button" aria-controls="workshop-settings">Stage and environment</button>
+              <button id="tools-clear-selection" class="text-button" type="button" disabled hidden>Clear selection</button>
+              <a id="parts-nav" href="#parts-details" data-workspace-target hidden>Selection tools / List</a>
             <details class="design-start" id="design-start">
-              <summary id="design-start-title"><span class="workshop-group-heading">Yeni tasarım<small>Bileklik veya kolyeyle baştan başla</small></span><span class="design-current">Şimdi: <strong id="current-design-kind">Bileklik</strong></span></summary>
-              <button id="selected-motif-back" class="text-button" type="button" hidden>Parçalara dön</button>
-              <div class="starter-actions" role="group" aria-label="Takı türü">
-                <button id="bracelet-plan-open" type="button" aria-expanded="false" aria-controls="bracelet-plan">Bileklik</button>
-                <button id="necklace-plan-open" type="button" aria-expanded="false" aria-controls="bracelet-plan">Kolye</button>
+              <summary id="design-start-title"><span class="workshop-group-heading">New design<small>Start over with a bracelet or necklace</small></span><span class="design-current">Now: <strong id="current-design-kind">Bracelet</strong></span></summary>
+              <button id="selected-motif-back" class="text-button" type="button" hidden>Back to parts</button>
+              <div class="starter-actions" role="group" aria-label="Jewellery type">
+                <button id="bracelet-plan-open" type="button" aria-expanded="false" aria-controls="bracelet-plan">Bracelet</button>
+                <button id="necklace-plan-open" type="button" aria-expanded="false" aria-controls="bracelet-plan">Necklace</button>
               </div>
-              <section id="bracelet-plan" class="bracelet-plan" aria-label="Bileklik başlangıcı" hidden>
+              <section id="bracelet-plan" class="bracelet-plan" aria-label="Bracelet starting point" hidden>
                 <div class="plan-fields">
                   <fieldset id="plan-mode">
-                    <legend id="plan-heading" tabindex="-1">Bileklik modeli</legend>
+                    <legend id="plan-heading" tabindex="-1">Bracelet model</legend>
                     <div class="plan-mode-options">
-                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="ready" checked /><span><strong>Hazır örnek</strong><small>Düzenlemeye hazır</small></span></label>
-                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="simple" /><span><strong>Sade</strong><small>Tek taş türü</small></span></label>
-                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="mixed" /><span><strong>Karma</strong><small>Üç taş dönüşümlü</small></span></label>
-                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="free" /><span><strong>Boş tasarım</strong><small>Parçaları sen ekle</small></span></label>
-                      <label class="plan-mode-choice"><input id="plan-mode-symmetric" type="radio" name="plan-mode" value="symmetric" /><span><strong>Simetrik motif</strong><small>Motif öner · en az 3 malzeme</small></span></label>
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="ready" checked /><span><strong>Ready-made example</strong><small>Ready to edit</small></span></label>
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="simple" /><span><strong>Simple</strong><small>One type of stone</small></span></label>
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="mixed" /><span><strong>Mixed</strong><small>Three alternating stones</small></span></label>
+                      <label class="plan-mode-choice"><input type="radio" name="plan-mode" value="free" /><span><strong>Blank design</strong><small>Add the parts yourself</small></span></label>
+                      <label class="plan-mode-choice"><input id="plan-mode-symmetric" type="radio" name="plan-mode" value="symmetric" /><span><strong>Symmetrical motif</strong><small>Suggest motif · at least 3 materials</small></span></label>
                     </div>
                   </fieldset>
-                  <label id="plan-cm-label"><span id="plan-cm-text">Bilek hedefi (cm)</span><input id="plan-cm" type="number" min="10" max="25" step="any" value="17" inputmode="decimal" /></label>
-                  <label id="plan-mm-label">Nominal çap <select id="plan-mm" aria-describedby="plan-estimate"><option value="" disabled hidden>Çap seç</option><option value="4">4 mm</option><option value="6">6 mm</option><option value="8" selected>8 mm</option></select></label>
-                  <p id="selected-motif-size-note" class="help-text" hidden>Yeni motif için tek nominal çap seç.</p>
-                  <label id="plan-stone-label">Taş <select id="plan-stone"><option value="realism-pearl-v1">İnci</option><option value="premium-tiger-eye">Kaplan gözü</option><option value="premium-onyx">Oniks</option></select></label>
+                  <label id="plan-cm-label"><span id="plan-cm-text">Target wrist size (cm)</span><input id="plan-cm" type="number" min="10" max="25" step="any" value="17" inputmode="decimal" /></label>
+                  <label id="plan-mm-label">Nominal diameter <select id="plan-mm" aria-describedby="plan-estimate"><option value="" disabled hidden>Choose diameter</option><option value="4">4 mm</option><option value="6">6 mm</option><option value="8" selected>8 mm</option></select></label>
+                  <p id="selected-motif-size-note" class="help-text" hidden>Choose one nominal diameter for the new motif.</p>
+                  <label id="plan-stone-label">Stone <select id="plan-stone"><option value="realism-pearl-v1">Pearl</option><option value="premium-tiger-eye">Tiger’s eye</option><option value="premium-onyx">Onyx</option></select></label>
                   <fieldset id="plan-motif-palette" hidden>
-                    <legend>Zorunlu palet</legend>
-                    <label>Görsel tema <select id="plan-design-theme"><option value="">Serbest</option></select></label>
+                    <legend>Required palette</legend>
+                    <label>Visual theme <select id="plan-design-theme"><option value="">Unrestricted</option></select></label>
                     <p id="plan-theme-note" class="help-text" role="status" hidden></p>
-                    <button id="plan-preference-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="design-preferences-dialog" aria-describedby="plan-preference-summary">Burç ve renk tercihleri</button>
+                    <button id="plan-preference-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="design-preferences-dialog" aria-describedby="plan-preference-summary">Zodiac and colour preferences</button>
                     <p id="plan-preference-summary" class="help-text" hidden></p>
-                    <p id="plan-motif-selected">Her adayda yer alacak en az üç malzeme seç.</p>
+                    <p id="plan-motif-selected">Choose at least three materials to include in every option.</p>
                     <div class="plan-motif-choices">
                       <div>
-                        <label>Ön merkez <select id="plan-motif-center" aria-describedby="plan-motif-center-help" disabled><option value="">Otomatik</option></select></label>
-                        <small id="plan-motif-center-help" class="help-text">Sabit merkez için zorunlu paletten bir taş seç.</small>
+                        <label>Front centre <select id="plan-motif-center" aria-describedby="plan-motif-center-help" disabled><option value="">Automatic</option></select></label>
+                        <small id="plan-motif-center-help" class="help-text">Choose a stone from the required palette for a fixed centre.</small>
                       </div>
                       <div>
-                        <label>Eşlikçi (isteğe bağlı) <select id="plan-motif-support" aria-describedby="plan-motif-support-help"><option value="">Yok</option></select></label>
-                        <small id="plan-motif-support-help" class="help-text">Zorunlu taşlara ek olarak aynı çapta bir boncuk seçebilirsin.</small>
+                        <label>Accent bead (optional) <select id="plan-motif-support" aria-describedby="plan-motif-support-help"><option value="">None</option></select></label>
+                        <small id="plan-motif-support-help" class="help-text">In addition to the required stones, you can choose a bead of the same diameter.</small>
                       </div>
                       <div>
-                        <label>Eşlikçi sıklığı <select id="plan-motif-support-cadence" aria-describedby="plan-motif-support-cadence-help" disabled><option value="rear">Arka çift</option><option value="every-four">4 sırada bir</option><option value="every-three">3 sırada bir</option></select></label>
-                        <small id="plan-motif-support-cadence-help" class="help-text">Ön merkezden sonraki ilk boncuk 1. sıradır. Zorunlu taşlara ayrılan ilk sıralar korunur. Yer yoksa yalnız eşlikçisiz adaylar gösterilir.</small>
+                        <label>Accent bead frequency <select id="plan-motif-support-cadence" aria-describedby="plan-motif-support-cadence-help" disabled><option value="rear">Rear pair</option><option value="every-four">Every 4 positions</option><option value="every-three">Every 3 positions</option></select></label>
+                        <small id="plan-motif-support-cadence-help" class="help-text">The first bead after the front centre is in position 1. The first positions reserved for required stones are preserved. If there is no room, only options without an accent bead are shown.</small>
                       </div>
                     </div>
-                    <label>Zorunlu malzeme ara <input id="plan-motif-search" type="search" /></label>
+                    <label>Search required materials <input id="plan-motif-search" type="search" /></label>
                     <div id="plan-motif-materials"></div>
-                    <p id="plan-motif-empty" hidden>Aramaya uyan malzeme yok.</p>
+                    <p id="plan-motif-empty" hidden>No materials match your search.</p>
                   </fieldset>
-                  <p id="plan-sizing-help">Tahmin boncuk çaplarına dayanır. Kapama ve ara parçalar ayrı eklenir.</p>
+                  <p id="plan-sizing-help">The estimate is based on bead diameters. Clasps and spacers are added separately.</p>
                 </div>
                 <div class="plan-actions">
                   <p id="plan-estimate" role="status"></p>
-                  <button id="plan-create" type="button">Sahnede önizle</button>
+                  <button id="plan-create" type="button">Preview on stage</button>
                 </div>
               </section>
-              <p class="design-start-help">Mevcut tasarım · <strong id="current-design-name"></strong></p>
+              <p class="design-start-help">Current design · <strong id="current-design-name"></strong></p>
             </details>
 
             <details class="parts-details" id="parts-details">
-              <summary><span class="workshop-group-heading">Parçalar<small>Sıra, seçim, renk ve benzer motif</small></span><span id="part-count">0 parça</span></summary>
-              <div class="part-selection-tools"><label class="multi-select"><input type="checkbox" id="multi-select" /> Çoklu seçim</label><button id="select-all" class="text-button" type="button" aria-label="Tümünü seç">Tümünü seç</button></div>
-              <div class="selection-helpers" role="group" aria-label="Seçimi genişlet">
-                <button id="select-material" class="text-button" type="button">Aynı parçaları seç</button>
-                <button id="select-size" class="text-button" type="button">Aynı nominal boyut</button>
-                <button id="range-start" class="text-button" type="button" aria-pressed="false">Aralık başlangıcı</button>
-                <button id="range-end" class="text-button" type="button" disabled>Buraya kadar seç</button>
+              <summary><span class="workshop-group-heading">Parts<small>Order, selection, colour and similar motif</small></span><span id="part-count">0 parts</span></summary>
+              <div class="part-selection-tools"><label class="multi-select"><input type="checkbox" id="multi-select" /> Multi-select</label><button id="select-all" class="text-button" type="button" aria-label="Select all">Select all</button></div>
+              <div class="selection-helpers" role="group" aria-label="Expand selection">
+                <button id="select-material" class="text-button" type="button">Select matching parts</button>
+                <button id="select-size" class="text-button" type="button">Same nominal size</button>
+                <button id="range-start" class="text-button" type="button" aria-pressed="false">Start of range</button>
+                <button id="range-end" class="text-button" type="button" disabled>Select up to here</button>
               </div>
-              <p id="selection-helper-status" class="help-text" role="status">Yardımcılar yalnız tasarımdaki seçimi değiştirir; katalog filtreleri ayrıdır.</p>
+              <p id="selection-helper-status" class="help-text" role="status">These tools only change the selection in the design; catalogue filters are separate.</p>
               <div class="bead-sizing selected-bead-sizing" id="selected-bead-sizing" role="group" aria-labelledby="selected-bead-label" tabindex="-1">
-                <label id="selected-bead-label" for="selected-bead-size">Seçili boncuk <span>tasarım çapı</span></label>
+                <label id="selected-bead-label" for="selected-bead-size">Selected bead <span>design diameter</span></label>
                 <select id="selected-bead-size" aria-describedby="selected-bead-help" disabled>
                   <option id="selected-bead-current" value="">—</option>
                   <option value="4">4 mm</option><option value="6">6 mm</option><option value="8">8 mm</option>
                 </select>
-                <p id="selected-bead-help">Boyutunu değiştirmek için bir yuvarlak boncuk seç.</p>
+                <p id="selected-bead-help">Select a round bead to change its size.</p>
               </div>
-              <div class="edit-controls" id="edit-controls" role="group" aria-label="Seçili parça işlemleri" tabindex="-1" hidden>
-                <button id="nudge-toggle" class="tool-button" type="button" aria-expanded="false" aria-controls="nudge-controls">Sıra</button>
-                <div id="nudge-controls" class="move-pad" role="group" aria-label="Taşıyıcı üzerindeki sıra" hidden><button data-nudge="-1" class="nudge-button" type="button" aria-label="Seçili parçayı bir sıra önceye al">← Önceye al</button><button data-nudge="1" class="nudge-button" type="button" aria-label="Seçili parçayı bir sıra sonraya al">Sonraya al →</button><button id="stage-move" class="nudge-button" type="button" aria-controls="stage-swap" aria-label="Seçili parçaları bir hedefin önüne taşı">Hedefin önüne taşı</button><button id="swap" class="nudge-button" type="button" aria-pressed="false" aria-label="Seçili parçanın yerini başka bir parçayla değiştir">Yer değiştir</button></div>
-                <button id="rotate" class="tool-button" type="button">Döndür</button><button id="duplicate" class="tool-button" type="button">Çoğalt</button>
+              <div class="edit-controls" id="edit-controls" role="group" aria-label="Selected part actions" tabindex="-1" hidden>
+                <button id="nudge-toggle" class="tool-button" type="button" aria-expanded="false" aria-controls="nudge-controls">Order</button>
+                <div id="nudge-controls" class="move-pad" role="group" aria-label="Order along the strand" hidden><button data-nudge="-1" class="nudge-button" type="button" aria-label="Move the selected part one position earlier">← Move earlier</button><button data-nudge="1" class="nudge-button" type="button" aria-label="Move the selected part one position later">Move later →</button><button id="stage-move" class="nudge-button" type="button" aria-controls="stage-swap" aria-label="Move selected parts before a target">Move before target</button><button id="swap" class="nudge-button" type="button" aria-pressed="false" aria-label="Swap the selected part with another part">Swap</button></div>
+                <button id="rotate" class="tool-button" type="button">Rotate</button><button id="duplicate" class="tool-button" type="button">Duplicate</button>
               </div>
-              <div class="precise-controls"><label>Görsel renk <input id="part-color" type="color" value="#b78a66" /></label><button id="reset-color" class="text-button" type="button">Özgün renk</button></div>
-              <button id="refresh-selected-stone-appearance" class="button" type="button" hidden>Seçili taşların görünümünü yenile</button>
-              <details class="info-disclosure selected-source-info"><summary>Parça ve önizleme bilgisi</summary><p id="source-detail" class="help-text"></p><p id="selected-preview-detail" class="help-text">Katalog önizlemesi, tasarımdaki renk ve doğal desenin birebir örneği değildir.</p></details>
-              <p id="part-list-help" class="help-text">Liste sırası, ip üzerindeki sıradır. Listede ↑/↓ (Home/End) ile gez, Enter veya Boşluk ile seç. Seçili parçayı Alt+↑/Alt+↓ veya “Sıra” ile taşı; Delete seçili parçayı çıkarır. Birlikte düzenlemek için “Çoklu”yu aç; Shift+tıklama da kullanabilirsin.</p>
+              <div class="precise-controls"><label>Visual colour <input id="part-color" type="color" value="#b78a66" /></label><button id="reset-color" class="text-button" type="button">Original colour</button></div>
+              <button id="refresh-selected-stone-appearance" class="button" type="button" hidden>Refresh selected stones’ appearance</button>
+              <details class="info-disclosure selected-source-info"><summary>Part and preview information</summary><p id="source-detail" class="help-text"></p><p id="selected-preview-detail" class="help-text">The catalogue preview is not an exact representation of the colour and natural pattern in the design.</p></details>
+              <p id="part-list-help" class="help-text">The list follows the order along the cord. Navigate the list with ↑/↓ (Home/End), and select with Enter or Space. Move the selected part with Alt+↑/Alt+↓ or “Order”; Delete removes the selected part. Turn on “Multi” to edit together; you can also use Shift+click.</p>
               <details id="design-axis" class="info-disclosure">
-                <summary>Başlangıç, yön, ayna ve benzer motif</summary>
-                <p class="help-text">● Arka birleşimden sağ kol boyunca ön merkeze, ardından sol kol boyunca arkaya. Takıyı çevirmek bu yönü değiştirmez.</p>
-                <div class="selection-helpers" role="group" aria-label="Yansıtma yönü">
-                  <button id="mirror-left-to-right" class="text-button" type="button">Solu sağa kopyala</button>
-                  <button id="mirror-right-to-left" class="text-button" type="button">Sağı sola kopyala</button>
+                <summary>Start, direction, mirror and similar motif</summary>
+                <p class="help-text">● From the rear join along the right side to the front centre, then back along the left side. Rotating the jewellery does not change this direction.</p>
+                <div class="selection-helpers" role="group" aria-label="Mirror direction">
+                  <button id="mirror-left-to-right" class="text-button" type="button">Copy left to right</button>
+                  <button id="mirror-right-to-left" class="text-button" type="button">Copy right to left</button>
                 </div>
-                <label class="mirror-selection-protection"><input id="mirror-protect-selection" type="checkbox" aria-describedby="mirror-protect-help" /> Aynalamada seçili parçaları koru</label>
-                <p id="mirror-protect-help" class="help-text">Seçili bir parça hedef koldaysa işlem durur.</p>
-                <label class="setting-field">Görsel tema <select id="controlled-theme"><option value="">Serbest</option></select></label>
-                <label class="setting-field">Sembolik element <select id="controlled-element"><option value="">Serbest</option><option value="earth">Toprak</option><option value="water">Su</option><option value="air">Hava</option><option value="fire">Ateş</option></select></label>
-                <label class="setting-field">Sembolik burç (isteğe bağlı)
+                <label class="mirror-selection-protection"><input id="mirror-protect-selection" type="checkbox" aria-describedby="mirror-protect-help" /> Keep selected parts when mirroring</label>
+                <p id="mirror-protect-help" class="help-text">The action stops if a selected part is on the target side.</p>
+                <label class="setting-field">Visual theme <select id="controlled-theme"><option value="">Unrestricted</option></select></label>
+                <label class="setting-field">Symbolic element <select id="controlled-element"><option value="">Unrestricted</option><option value="earth">Earth</option><option value="water">Water</option><option value="air">Air</option><option value="fire">Fire</option></select></label>
+                <label class="setting-field">Symbolic zodiac sign (optional)
                   <select id="controlled-zodiac">
-                    <option value="">Tercih yok</option><option value="aries">Koç</option><option value="taurus">Boğa</option>
-                    <option value="gemini">İkizler</option><option value="cancer">Yengeç</option><option value="leo">Aslan</option>
-                    <option value="virgo">Başak</option><option value="libra">Terazi</option><option value="scorpius">Akrep</option>
-                    <option value="sagittarius">Yay</option><option value="capricorn">Oğlak</option>
-                    <option value="aquarius">Kova</option><option value="pisces">Balık</option>
+                    <option value="">No preference</option><option value="aries">Aries</option><option value="taurus">Taurus</option>
+                    <option value="gemini">Gemini</option><option value="cancer">Cancer</option><option value="leo">Leo</option>
+                    <option value="virgo">Virgo</option><option value="libra">Libra</option><option value="scorpius">Scorpio</option>
+                    <option value="sagittarius">Sagittarius</option><option value="capricorn">Capricorn</option>
+                    <option value="aquarius">Aquarius</option><option value="pisces">Pisces</option>
                   </select>
                 </label>
-                <button id="controlled-preference-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="design-preferences-dialog" aria-describedby="controlled-preference-summary">Burç ve renk tercihleri</button>
+                <button id="controlled-preference-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="design-preferences-dialog" aria-describedby="controlled-preference-summary">Zodiac and colour preferences</button>
                 <p id="controlled-preference-summary" class="help-text" hidden></p>
-                <button id="controlled-motif" class="text-button" type="button">Benzer motif öner</button>
-                <p class="help-text">Tema, element, burç ve renk aday sırasını etkiler. Palet, ölçü, seçili parçalar ve ayna eşleri korunur.</p>
-                <details id="controlled-stock-options" class="info-disclosure" data-owner-gate hidden>
+                <button id="controlled-motif" class="text-button" type="button">Suggest similar motif</button>
+                <p class="help-text">Theme, element, zodiac sign and colour affect option ranking. The palette, size, selected parts and their mirrored counterparts are preserved.</p>
+                <details id="controlled-stock-options" class="info-disclosure" data-owner-gate hidden lang="tr">
                   <summary>Lot ve ölçü ile aday ara</summary>
                   <p class="help-text">Aynı uyumluluk grubundaki kullanılabilir lotlar okunur. İsteğe bağlı aralık yalnızca boncukların kayıtlı Y ölçülerinin toplamı içindir. Ayırma üretim föyünde yapılır.</p>
                   <label class="setting-field">Uyumluluk grubu <input id="controlled-stock-group" maxlength="100" autocomplete="off" /></label>
@@ -368,79 +368,79 @@
                   <p id="controlled-stock-status" class="help-text" role="status"></p>
                 </details>
               </details>
-              <div id="part-list" class="part-list" role="group" aria-label="Taşıyıcı üzerindeki parçalar" aria-describedby="part-list-help" tabindex="-1"></div>
+              <div id="part-list" class="part-list" role="group" aria-label="Parts along the strand" aria-describedby="part-list-help" tabindex="-1"></div>
             </details>
 
-            <details class="workshop-group" id="workshop-settings"><summary><span class="workshop-group-heading">Sahne ve ortam<small>Uzunluk, ip, arka plan ve kamera</small></span></summary>
-            <section class="carrier-bar" id="carrier-settings" aria-label="Ölçü, taşıyıcı ve sahne" tabindex="-1">
-              <div id="legacy-notice" class="legacy-notice" role="status" hidden><p>Önceki tasarımın ip üzerine aktarıldı. Özgün konumlar JSON arşivinde korunuyor.</p><button id="export-legacy" class="text-button" type="button">Özgün tasarımı indir ↗</button></div>
-              <p class="help-text"><strong id="nominal-length-heading">Dizilim uzunluğu · nominal parça toplamı</strong><br />
+            <details class="workshop-group" id="workshop-settings"><summary><span class="workshop-group-heading">Stage and environment<small>Length, cord, background and camera</small></span></summary>
+            <section class="carrier-bar" id="carrier-settings" aria-label="Size, strand and stage" tabindex="-1">
+              <div id="legacy-notice" class="legacy-notice" role="status" hidden><p>Your previous design was transferred onto the cord. The original positions are preserved in the JSON archive.</p><button id="export-legacy" class="text-button" type="button">Download original design ↗</button></div>
+              <p class="help-text"><strong id="nominal-length-heading">Arrangement length · nominal part total</strong><br />
                 <output id="nominal-length-value" aria-live="polite" aria-labelledby="nominal-length-heading" aria-describedby="nominal-length-help"></output><br />
-                <span id="nominal-length-help">Bilinen yuvarlak boncukların tasarım çapları toplamıdır. İp, aralık ve kapama dahil değildir; bilek ölçüsü değildir.</span>
+                <span id="nominal-length-help">This is the sum of the design diameters of known round beads. It excludes the cord, spacing and closure; it is not a wrist measurement.</span>
               </p>
-              <div class="carrier-size-group"><label id="carrier-size-label" for="carrier-size">Bileklik çapı</label><div class="carrier-stepper"><button data-resize="-0.5" type="button" aria-label="Taşıyıcı boyutunu küçült">−</button><input id="carrier-size" type="number" min="0.1" max="100" step="0.1" value="6.5" inputmode="decimal" aria-describedby="carrier-units" /><button data-resize="0.5" type="button" aria-label="Taşıyıcı boyutunu büyüt">＋</button></div><span id="carrier-units">Görsel ölçü</span><label><input id="carrier-size-lock" type="checkbox" /> Ölçüyü kilitle</label></div>
-              <label class="setting-field carrier-style-label" for="carrier-style">Taşıyıcı<select id="carrier-style"><option value="cord">İp</option><option value="chain">Zincir</option><option value="macrame">Makrome kapama</option></select></label>
+              <div class="carrier-size-group"><label id="carrier-size-label" for="carrier-size">Bracelet diameter</label><div class="carrier-stepper"><button data-resize="-0.5" type="button" aria-label="Decrease strand size">−</button><input id="carrier-size" type="number" min="0.1" max="100" step="0.1" value="6.5" inputmode="decimal" aria-describedby="carrier-units" /><button data-resize="0.5" type="button" aria-label="Increase strand size">＋</button></div><span id="carrier-units">Visual size</span><label><input id="carrier-size-lock" type="checkbox" /> Lock size</label></div>
+              <label class="setting-field carrier-style-label" for="carrier-style">Strand<select id="carrier-style"><option value="cord">Cord</option><option value="chain">Chain</option><option value="macrame">Macramé closure</option></select></label>
               <section id="macrame-choice" class="macrame-choice" aria-labelledby="macrame-choice-title" hidden>
-                <h3 id="macrame-choice-title" tabindex="-1">Klips de tasarımında kalacak</h3>
-                <p>Makrome kapama eklenirken mevcut klipslerini nasıl kullanmak istersin?</p>
+                <h3 id="macrame-choice-title" tabindex="-1">The clasp will also stay in your design</h3>
+                <p>How would you like to use your existing clasps when adding a macramé closure?</p>
                 <div id="macrame-clasp-list" class="macrame-clasp-list"></div>
                 <div class="macrame-choice-actions">
-                  <button id="macrame-remove" class="button button-dark" type="button">Klipsi çıkar ve devam et</button>
-                  <button id="macrame-keep" class="button" type="button">Klips kalsın</button>
-                  <button id="macrame-cancel" class="text-button" type="button">Vazgeç</button>
+                  <button id="macrame-remove" class="button button-dark" type="button">Remove clasp &amp; continue</button>
+                  <button id="macrame-keep" class="button" type="button">Keep clasp</button>
+                  <button id="macrame-cancel" class="text-button" type="button">Cancel</button>
                 </div>
-                <p class="help-text">Değişikliği Geri al ile geri getirebilirsin.</p>
+                <p class="help-text">You can reverse the change with Undo.</p>
               </section>
               <p id="macrame-choice-status" role="status" aria-live="polite" class="help-text"></p>
-              <p id="carrier-tight" role="status" hidden>Dizi sıkışık; ölçüyü büyütebilirsin.</p>
+              <p id="carrier-tight" role="status" hidden>The strand is crowded; you can increase its size.</p>
               <fieldset class="view-settings" id="view-controls" tabindex="-1">
-                <legend>Sahne ve görünüm</legend>
-                <label class="setting-field" for="scene-lighting">Sahne<select id="scene-lighting" disabled><option value="photo-c1" selected>Atmosfer · Opal Pavyon</option><option value="photo-s1">Stüdyo</option><option value="photo-s2">Akşam</option><option value="neutral">Nötr</option><option value="studio">Kireçtaşı</option><option value="dark">Kobalt</option><option value="editorial">Kehribar</option><option value="gallery">Gece Galerisi</option><option value="acrylic">Akrilik Işık Odası</option><option value="terrace">Taş Teras</option></select></label>
+                <legend>Stage and appearance</legend>
+                <label class="setting-field" for="scene-lighting">Scene<select id="scene-lighting" disabled><option value="photo-c1" selected>Atmosphere · Opal pavilion</option><option value="photo-s1">Studio</option><option value="photo-s2">Evening</option><option value="neutral">Neutral</option><option value="studio">Limestone</option><option value="dark">Cobalt</option><option value="editorial">Amber</option><option value="gallery">Night gallery</option><option value="acrylic">Acrylic light room</option><option value="terrace">Stone terrace</option></select></label>
                 <fieldset id="main-atmosphere-settings" class="main-atmosphere-settings" tabindex="-1" aria-describedby="main-atmosphere-help" hidden>
-                  <legend>Atmosfer</legend>
-                  <p id="main-atmosphere-help">Ayarlar bu oturumda korunur. Tasarımın ve Geri al geçmişin değişmez. Kamerayı kendin döndürebilirsin.</p>
-                  <fieldset class="main-atmosphere-themes"><legend>Temalar</legend>
-                    <label><input type="checkbox" value="astrology" data-atmosphere-theme />Gökyüzü</label>
-                    <label><input type="checkbox" value="chakra" data-atmosphere-theme />Çakra</label>
-                    <label><input type="checkbox" value="elements" data-atmosphere-theme />Elementler</label>
-                    <label><input type="checkbox" value="energy" data-atmosphere-theme />Enerji</label>
-                    <label><input type="checkbox" value="spectrum" data-atmosphere-theme />Işık</label>
-                    <label><input type="checkbox" value="geometry" data-atmosphere-theme />Geometri</label>
+                  <legend>Atmosphere</legend>
+                  <p id="main-atmosphere-help">Settings are kept for this session. Your design and Undo history stay unchanged. You can rotate the camera yourself.</p>
+                  <fieldset class="main-atmosphere-themes"><legend>Themes</legend>
+                    <label><input type="checkbox" value="astrology" data-atmosphere-theme />Sky</label>
+                    <label><input type="checkbox" value="chakra" data-atmosphere-theme />Chakra</label>
+                    <label><input type="checkbox" value="elements" data-atmosphere-theme />Elements</label>
+                    <label><input type="checkbox" value="energy" data-atmosphere-theme />Energy</label>
+                    <label><input type="checkbox" value="spectrum" data-atmosphere-theme />Light</label>
+                    <label><input type="checkbox" value="geometry" data-atmosphere-theme />Geometry</label>
                   </fieldset>
-                  <label class="setting-field" for="main-atmosphere-presentation">Karakter<select id="main-atmosphere-presentation" data-atmosphere-field="presentation"><option value="calm">Sakin</option><option value="balanced">Dengeli</option><option value="show">Canlı</option></select></label>
-                  <label class="setting-field" for="main-atmosphere-art-direction">Görsel yön<select id="main-atmosphere-art-direction" data-atmosphere-field="artDirection"><option value="celestial">Göksel</option><option value="organic">Organik</option><option value="fusion">Birleşim</option></select></label>
-                  <label class="setting-field" for="main-atmosphere-intensity">Yoğunluk<input id="main-atmosphere-intensity" data-atmosphere-field="intensity" type="range" min="0" max="1" step="0.05" value="0.5" /></label>
-                  <label class="setting-field" for="main-atmosphere-speed">Hareket hızı<input id="main-atmosphere-speed" data-atmosphere-field="motionSpeed" type="range" min="0" max="2" step="0.1" value="1" /></label>
+                  <label class="setting-field" for="main-atmosphere-presentation">Character<select id="main-atmosphere-presentation" data-atmosphere-field="presentation"><option value="calm">Calm</option><option value="balanced">Balanced</option><option value="show">Vivid</option></select></label>
+                  <label class="setting-field" for="main-atmosphere-art-direction">Visual direction<select id="main-atmosphere-art-direction" data-atmosphere-field="artDirection"><option value="celestial">Celestial</option><option value="organic">Organic</option><option value="fusion">Blend</option></select></label>
+                  <label class="setting-field" for="main-atmosphere-intensity">Intensity<input id="main-atmosphere-intensity" data-atmosphere-field="intensity" type="range" min="0" max="1" step="0.05" value="0.5" /></label>
+                  <label class="setting-field" for="main-atmosphere-speed">Animation speed<input id="main-atmosphere-speed" data-atmosphere-field="motionSpeed" type="range" min="0" max="2" step="0.1" value="1" /></label>
                   <p id="main-atmosphere-detail" role="status" aria-live="polite"></p>
-                  <button id="main-atmosphere-gallery" type="button" hidden>Galeriye dön</button>
+                  <button id="main-atmosphere-gallery" type="button" hidden>Back to gallery</button>
                 </fieldset>
-                <label class="setting-field" for="scene-quality">Görüntü kalitesi<select id="scene-quality" disabled><option value="auto" selected>Otomatik</option><option value="balanced">Dengeli</option><option value="high">Yüksek</option></select></label>
-                <label class="setting-field" for="scene-depth">Alan derinliği<select id="scene-depth" aria-describedby="scene-depth-status" disabled><option value="auto">Otomatik</option><option value="off">Net</option><option value="on">Sinematik</option></select></label>
-                <p id="scene-depth-status" class="scene-depth-status" role="status" aria-live="polite" aria-atomic="true">Net görünüm · 3D hazırlanıyor.</p>
-                <button id="refresh-stone-appearance" class="button" type="button" hidden>Tüm taşların görünümünü yenile</button>
-                <div class="camera-controls" role="group" aria-label="Kamera"><button id="top-view" class="icon-button" type="button" title="Üstten görünüm" aria-label="Üstten görünüm" aria-pressed="false" data-scene-control disabled>⊞</button><button id="zoom-in" class="icon-button" type="button" title="Yakınlaştır" aria-label="Yakınlaştır" data-scene-control disabled>＋</button><button id="zoom-out" class="icon-button" type="button" title="Uzaklaştır" aria-label="Uzaklaştır" data-scene-control disabled>−</button></div>
-                <div class="mode-control segmented" role="group" aria-label="Sahne etkileşimi"><button id="select-mode" type="button" aria-pressed="false" data-scene-control disabled>↖ Seç</button><button id="move-mode" type="button" aria-pressed="true" data-scene-control disabled>⇄ Sırala</button></div>
-                <p id="stage-hint">Dokunmatikte basılı tutup sırala; fareyle sürükle.</p>
-                <p id="scene-status" class="scene-status" role="status" aria-live="polite" data-i18n="atmosphere.scene.preparingDot">3D sahne hazırlanıyor.</p>
+                <label class="setting-field" for="scene-quality">Image quality<select id="scene-quality" disabled><option value="auto" selected>Automatic</option><option value="balanced">Balanced</option><option value="high">High</option></select></label>
+                <label class="setting-field" for="scene-depth">Depth of field<select id="scene-depth" aria-describedby="scene-depth-status" disabled><option value="auto">Automatic</option><option value="off">Sharp</option><option value="on">Cinematic</option></select></label>
+                <p id="scene-depth-status" class="scene-depth-status" role="status" aria-live="polite" aria-atomic="true">Sharp view · preparing 3D.</p>
+                <button id="refresh-stone-appearance" class="button" type="button" hidden>Refresh all stones’ appearance</button>
+                <div class="camera-controls" role="group" aria-label="Camera"><button id="top-view" class="icon-button" type="button" title="Top view" aria-label="Top view" aria-pressed="false" data-scene-control disabled>⊞</button><button id="zoom-in" class="icon-button" type="button" title="Zoom in" aria-label="Zoom in" data-scene-control disabled>＋</button><button id="zoom-out" class="icon-button" type="button" title="Zoom out" aria-label="Zoom out" data-scene-control disabled>−</button></div>
+                <div class="mode-control segmented" role="group" aria-label="Stage interaction"><button id="select-mode" type="button" aria-pressed="false" data-scene-control disabled>↖ Select</button><button id="move-mode" type="button" aria-pressed="true" data-scene-control disabled>⇄ Reorder</button></div>
+                <p id="stage-hint">On a touchscreen, press and hold to reorder; with a mouse, drag.</p>
+                <p id="scene-status" class="scene-status" role="status" aria-live="polite" data-i18n="atmosphere.scene.preparingDot">Preparing the 3D stage.</p>
               </fieldset>
             </section></details>
             <details class="workshop-group" id="workshop-files">
-              <summary><span class="workshop-group-heading">Tasarımlarım<small>Bu cihazdaki kayıtların ve dosyaların</small></span></summary>
+              <summary><span class="workshop-group-heading">My designs<small>Your saved designs and files on this device</small></span></summary>
               <div class="quick-design-actions">
-                <button id="library-save" class="text-button" type="button">Bu tasarımı kaydet</button>
-                <button id="import" class="text-button" type="button">Dosya aç</button>
-                <button id="files-export" class="text-button" type="button">Dosyaya kaydet</button>
+                <button id="library-save" class="text-button" type="button">Save this design</button>
+                <button id="import" class="text-button" type="button">Open file</button>
+                <button id="files-export" class="text-button" type="button">Save as a file</button>
               </div>
               <div class="library-filters">
-                <label class="setting-field" for="library-collection">Koleksiyon
-                  <select id="library-collection"><option value="">Tümü</option></select>
+                <label class="setting-field" for="library-collection">Collection
+                  <select id="library-collection"><option value="">All</option></select>
                 </label>
-                <label><input id="library-favorites" type="checkbox" /> Yalnız favoriler</label>
-                <button id="library-filters-clear" class="text-button" type="button" aria-label="Filtreleri temizle · Bu cihaz" hidden>Filtreleri temizle</button>
+                <label><input id="library-favorites" type="checkbox" /> Favourites only</label>
+                <button id="library-filters-clear" class="text-button" type="button" aria-label="Clear filters · This device" hidden>Clear filters</button>
               </div>
               <p id="library-status" class="help-text" role="status"></p>
               <ul id="design-library-list" class="design-library-list"></ul>
-              <details id="owner-library" data-owner-gate hidden>
+              <details id="owner-library" data-owner-gate hidden lang="tr">
                 <summary>Yerel hesap kitaplığı</summary>
                 <p class="help-text">Bu sunucuda, oturumuna bağlı kitaplık. Cihaz kitaplığındaki kayıtlar ayrı saklanır.</p>
                 <p id="owner-library-status" class="help-text" role="status"></p>
@@ -486,7 +486,7 @@
                 </fieldset>
               </details>
             </details>
-            <details class="workshop-group" id="workshop-production" data-owner-gate="hidden" hidden>
+            <details class="workshop-group" id="workshop-production" data-owner-gate="hidden" hidden lang="tr">
               <summary><span class="workshop-group-heading">Üretim ve sipariş<small>Atölye modu · özet ve üretim araçları</small></span></summary>
               <div class="quick-design-actions">
                 <button id="order-summary-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="order-summary-dialog">Sipariş özeti</button>
@@ -504,150 +504,150 @@
               </details>
             </details>
 
-      <footer class="page-footer"><span>Bir parça doğa. Bir parça sen.</span><a href="/gorseller/20261102-makrome/">Stüdyo görselleri</a><p>Görsel bir tasarım alanı. Ölçü, delik ve üretim uygunluğu doğrulanmamıştır.</p><span class="footer-brand">MORYUNA · 2026</span></footer>
+      <footer class="page-footer"><span>A piece of nature. A piece of you.</span><p>A visual design space. Measurements, holes and production suitability have not been verified.</p><span class="footer-brand">MORYUNA · 2026</span></footer>
             </dialog>
           </div>
           <section id="kesfet-bar" class="kesfet-bar" aria-labelledby="kesfet-bar-title" data-empty="false" hidden>
-            <h2 id="kesfet-bar-title" class="sr-only">Modeller: hazır modellere göz at</h2>
-            <div class="kesfet-row kesfet-row-top"><p id="kesfet-headline" class="kesfet-headline" hidden>Bir model seç, değiştir, bitir.</p><button id="kesfet-exit" class="kesfet-back" type="button" title="Modellerden çık (Esc)"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span>Tasarımına dön</span></button><div class="kesfet-lines"><p id="kesfet-lede" class="kesfet-lede">Taşları, ölçüyü ve dizilimi sen seç</p><p id="kesfet-open-line" class="kesfet-open-line">Tasarıma açık · Siparişler yakında</p></div></div>
+            <h2 id="kesfet-bar-title" class="sr-only">Models: browse ready-made models</h2>
+            <div class="kesfet-row kesfet-row-top"><p id="kesfet-headline" class="kesfet-headline" hidden>Choose a model, edit it, finish.</p><button id="kesfet-exit" class="kesfet-back" type="button" title="Exit Models (Esc)"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span>Back to your design</span></button><div class="kesfet-lines"><p id="kesfet-lede" class="kesfet-lede">You choose the stones, the size and the order</p><p id="kesfet-open-line" class="kesfet-open-line">Open for design · Orders coming soon</p></div></div>
             <div class="kesfet-row kesfet-row-theme">
-              <div class="kesfet-kind" role="group" aria-label="Takı türü"><button id="kesfet-kind-bracelet" type="button" aria-pressed="true">Bileklik</button><button id="kesfet-kind-necklace" type="button" aria-pressed="false">Kolye</button></div>
+              <div class="kesfet-kind" role="group" aria-label="Jewellery type"><button id="kesfet-kind-bracelet" type="button" aria-pressed="true">Bracelet</button><button id="kesfet-kind-necklace" type="button" aria-pressed="false">Necklace</button></div>
             </div>
-            <p class="kesfet-showing"><span class="sr-only">Gösterilen: </span><span id="kesfet-category-label" class="kesfet-showing-label">Öne çıkanlar</span></p>
+            <p class="kesfet-showing"><span class="sr-only">Showing:</span><span id="kesfet-category-label" class="kesfet-showing-label">Featured</span></p>
             <p class="kesfet-title"><span id="kesfet-name" class="kesfet-name"></span></p>
             <p id="kesfet-caption" class="kesfet-caption"></p>
-            <p id="kesfet-empty" class="kesfet-empty" hidden>Bu seçimden model çıkmadı. Başka bir tema seç.</p>
-            <div class="kesfet-dots-row"><div id="kesfet-dots" class="kesfet-dots" role="group" aria-label="Hazır modeller"></div><span id="kesfet-counter" class="kesfet-counter" aria-hidden="true"></span></div>
-            <div class="kesfet-row kesfet-row-nav" role="group" aria-label="Modeller arasında gez">
-              <button id="kesfet-prev" class="kesfet-icon-button kesfet-step" type="button" aria-label="Önceki model" title="Önceki model (←)"><span aria-hidden="true">‹</span></button>
-              <button id="kesfet-apply" class="kesfet-primary" type="button" disabled aria-describedby="kesfet-apply-help"><span class="kesfet-primary-label">Bunu düzenle</span></button>
-              <button id="kesfet-next" class="kesfet-icon-button kesfet-step" type="button" aria-label="Sonraki model" title="Sonraki model (→)"><span aria-hidden="true">›</span></button>
+            <p id="kesfet-empty" class="kesfet-empty" hidden>No models match this selection. Choose another theme.</p>
+            <div class="kesfet-dots-row"><div id="kesfet-dots" class="kesfet-dots" role="group" aria-label="Ready-made models"></div><span id="kesfet-counter" class="kesfet-counter" aria-hidden="true"></span></div>
+            <div class="kesfet-row kesfet-row-nav" role="group" aria-label="Browse models">
+              <button id="kesfet-prev" class="kesfet-icon-button kesfet-step" type="button" aria-label="Previous model" title="Previous model (←)"><span aria-hidden="true">‹</span></button>
+              <button id="kesfet-apply" class="kesfet-primary" type="button" disabled aria-describedby="kesfet-apply-help"><span class="kesfet-primary-label">Edit this one</span></button>
+              <button id="kesfet-next" class="kesfet-icon-button kesfet-step" type="button" aria-label="Next model" title="Next model (→)"><span aria-hidden="true">›</span></button>
             </div>
-            <p id="kesfet-apply-help" class="kesfet-help">Mevcut tasarımın yerine geçer · Geri al ile dönülür</p>
-            <div id="kesfet-start" class="kesfet-start"><button id="kesfet-category" class="kesfet-start-door" type="button" aria-haspopup="dialog" aria-controls="kesfet-picker"><span class="kesfet-start-title">Başka bir yoldan başla</span><span class="kesfet-start-note">Burç · renk · taş · sıfırdan</span></button></div>
+            <p id="kesfet-apply-help" class="kesfet-help">Replaces your current design · Use Undo to go back</p>
+            <div id="kesfet-start" class="kesfet-start"><button id="kesfet-category" class="kesfet-start-door" type="button" aria-haspopup="dialog" aria-controls="kesfet-picker"><span class="kesfet-start-title">Start another way</span><span class="kesfet-start-note">Zodiac sign · colour · stone · from scratch</span></button></div>
             <p id="kesfet-status" class="kesfet-status" aria-live="off"></p>
-            <section id="kesfet-series" class="kesfet-series" aria-labelledby="kesfet-series-title" hidden><h3 id="kesfet-series-title">Öne çıkanlar</h3><ol id="kesfet-series-list" class="kesfet-series-list"></ol></section><section id="kesfet-details" class="kesfet-details" aria-labelledby="kesfet-details-title" hidden><h3 id="kesfet-details-title">Bu modelde</h3><ul id="kesfet-materials" class="kesfet-materials"></ul><p id="kesfet-meta" class="kesfet-meta"></p></section>
+            <section id="kesfet-series" class="kesfet-series" aria-labelledby="kesfet-series-title" hidden><h3 id="kesfet-series-title">Featured</h3><ol id="kesfet-series-list" class="kesfet-series-list"></ol></section><section id="kesfet-details" class="kesfet-details" aria-labelledby="kesfet-details-title" hidden><h3 id="kesfet-details-title">In this model</h3><ul id="kesfet-materials" class="kesfet-materials"></ul><p id="kesfet-meta" class="kesfet-meta"></p></section>
           </section><script id="kesfet-boot">window.__jewStagePoster&&window.__jewStagePoster.modeller()</script>
         </div>
       </section>
     </main>
     <dialog id="design-preferences-dialog" class="workshop-dialog" aria-labelledby="design-preferences-title" aria-describedby="design-preferences-help">
-      <h2 id="design-preferences-title">Burç ve renk tercihleri</h2>
-      <p id="design-preferences-help" class="help-text">İsteğe bağlı. Seçimlerin bu oturumda iki planlayıcıda da aday sırasını etkiler.</p>
+      <h2 id="design-preferences-title">Zodiac and colour preferences</h2>
+      <p id="design-preferences-help" class="help-text">Optional. Your choices affect option ranking in both planners during this session.</p>
       <form id="design-preferences-form" autocomplete="off">
-        <label class="setting-field">Sembolik burç
-          <select id="design-preference-zodiac"><option value="">Tercih yok</option></select>
+        <label class="setting-field">Symbolic zodiac sign
+          <select id="design-preference-zodiac"><option value="">No preference</option></select>
         </label>
-        <label class="setting-field">Katalog rengi
-          <select id="design-preference-color"><option value="">Tercih yok</option></select>
+        <label class="setting-field">Catalogue colour
+          <select id="design-preference-color"><option value="">No preference</option></select>
         </label>
         <details id="design-preference-date" class="info-disclosure">
-          <summary>Gün ve ayla sembol öner</summary>
-          <p class="help-text">Yaklaşık geleneksel aralıklar kullanılır. Gün ve ay pencere kapanınca temizlenir.</p>
+          <summary>Suggest a symbol by day and month</summary>
+          <p class="help-text">Approximate traditional date ranges are used. The day and month are cleared when the dialog closes.</p>
           <div class="design-preference-date-fields">
-            <label class="setting-field">Ay <select id="design-preference-month"><option value="">Seç</option></select></label>
-            <label class="setting-field">Gün <select id="design-preference-day"><option value="">Seç</option></select></label>
+            <label class="setting-field">Month <select id="design-preference-month"><option value="">Choose</option></select></label>
+            <label class="setting-field">Day <select id="design-preference-day"><option value="">Choose</option></select></label>
           </div>
           <p id="design-preference-date-status" class="help-text" role="status"></p>
           <div id="design-preference-date-choices" class="selection-helpers"></div>
         </details>
-        <label class="design-preference-remember"><input id="design-preference-remember" type="checkbox" /> Yalnız burç ve rengi bu cihazda hatırla</label>
-        <section id="design-preference-saved" hidden aria-label="Bu cihazdaki kayıt">
+        <label class="design-preference-remember"><input id="design-preference-remember" type="checkbox" /> Remember only the zodiac sign and colour on this device</label>
+        <section id="design-preference-saved" hidden aria-label="Saved preference on this device">
           <p id="design-preference-saved-label" class="help-text"></p>
           <div class="selection-helpers">
-            <button id="design-preference-load" class="text-button" type="button">Kayıtlıyı getir</button>
-            <button id="design-preference-forget" class="text-button" type="button">Kayıtlı tercihi sil</button>
+            <button id="design-preference-load" class="text-button" type="button">Load saved preference</button>
+            <button id="design-preference-forget" class="text-button" type="button">Delete saved preference</button>
           </div>
         </section>
         <p id="design-preference-status" class="help-text" role="status"></p>
         <div class="dialog-actions">
-          <button id="design-preference-cancel" class="button" type="button">Vazgeç</button>
-          <button class="button button-dark" type="submit">Tercihleri uygula</button>
+          <button id="design-preference-cancel" class="button" type="button">Cancel</button>
+          <button class="button button-dark" type="submit">Apply preferences</button>
         </div>
       </form>
     </dialog>
     <dialog id="library-organization-dialog" class="workshop-dialog" aria-labelledby="library-organization-title" aria-describedby="library-organization-scope library-organization-help">
-      <h2 id="library-organization-title">Yeniden adlandır</h2>
+      <h2 id="library-organization-title">Rename</h2>
       <p id="library-organization-scope" class="help-text"></p>
-      <p id="library-organization-help" class="help-text">Adı boş bırakırsan tasarımın kayıtlı adı kullanılır. Koleksiyonu boş bırakabilirsin.</p>
+      <p id="library-organization-help" class="help-text">If you leave the name blank, the design’s saved name is used. You can leave the collection blank.</p>
       <form id="library-organization-form">
         <fieldset id="library-organization-fields">
-          <label class="setting-field" for="library-organization-label">Kitaplık adı
+          <label class="setting-field" for="library-organization-label">Library name
             <input id="library-organization-label" type="text" autocomplete="off" autofocus />
           </label>
-          <label class="setting-field" for="library-organization-collection">Koleksiyon adı
+          <label class="setting-field" for="library-organization-collection">Collection name
             <input id="library-organization-collection" type="text" list="library-organization-collections" autocomplete="off" />
           </label>
           <datalist id="library-organization-collections"></datalist>
           <p id="library-organization-status" class="help-text" role="status"></p>
-          <button id="library-organization-reload" class="button" type="button" hidden>Güncel kaydı yükle</button>
+          <button id="library-organization-reload" class="button" type="button" hidden>Load latest saved version</button>
           <div class="dialog-actions">
-            <button id="library-organization-cancel" class="button" type="button">Vazgeç</button>
-            <button id="library-organization-save" class="button button-dark" type="submit">Kaydet</button>
+            <button id="library-organization-cancel" class="button" type="button">Cancel</button>
+            <button id="library-organization-save" class="button button-dark" type="submit">Save</button>
           </div>
         </fieldset>
       </form>
     </dialog>
     <dialog id="restore-design-dialog" class="workshop-dialog restore-dialog" aria-labelledby="restore-design-title" aria-describedby="restore-design-description">
-      <h2 id="restore-design-title">Baştan başlansın mı?</h2>
-      <p id="restore-design-description">Mevcut parçaların yerine bu takı türünün başlangıç tasarımı gelir. Geri al ile önceki tasarımına dönebilirsin.</p>
-      <div class="dialog-actions"><button id="restore-cancel" class="button" type="button" autofocus>Vazgeç</button><button id="restore-confirm" class="button button-dark" type="button">Baştan başla</button></div>
+      <h2 id="restore-design-title">Start over?</h2>
+      <p id="restore-design-description">Your current parts will be replaced with the starting design for this jewellery type. You can return to your previous design with Undo.</p>
+      <div class="dialog-actions"><button id="restore-cancel" class="button" type="button" autofocus>Cancel</button><button id="restore-confirm" class="button button-dark" type="button">Start over</button></div>
     </dialog>
     <dialog id="bracelet-plan-confirm-dialog" class="workshop-dialog restore-dialog" aria-labelledby="bracelet-plan-confirm-title" aria-describedby="bracelet-plan-confirm-description">
-      <h2 id="bracelet-plan-confirm-title" tabindex="-1">Tasarım önizlemesi</h2>
-      <p id="bracelet-plan-confirm-description">Önceki tasarıma Geri al ile dönebilirsin.</p>
-      <section id="plan-candidate-preview" aria-label="Aday karşılaştırması">
+      <h2 id="bracelet-plan-confirm-title" tabindex="-1">Design preview</h2>
+      <p id="bracelet-plan-confirm-description">You can return to your previous design with Undo.</p>
+      <section id="plan-candidate-preview" aria-label="Option comparison">
         <div class="candidate-controls">
-          <div class="candidate-views" role="group" aria-label="Sahnede göster">
-            <button id="plan-compare-original" type="button" aria-label="Mevcut tasarım" aria-pressed="false" disabled>Mevcut</button>
-            <button id="plan-compare-candidate" type="button" aria-pressed="false" disabled>Aday</button>
+          <div class="candidate-views" role="group" aria-label="Show on stage">
+            <button id="plan-compare-original" type="button" aria-label="Current design" aria-pressed="false" disabled>Current</button>
+            <button id="plan-compare-candidate" type="button" aria-pressed="false" disabled>Option</button>
           </div>
-          <div class="candidate-navigation" role="group" aria-label="Adaylar arasında gezin">
-            <button id="plan-candidate-prev" type="button" aria-label="Önceki aday" title="Önceki aday"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
-            <button id="plan-candidate-next" type="button" aria-label="Sonraki aday" title="Sonraki aday"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+          <div class="candidate-navigation" role="group" aria-label="Browse options">
+            <button id="plan-candidate-prev" type="button" aria-label="Previous option" title="Previous option"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+            <button id="plan-candidate-next" type="button" aria-label="Next option" title="Next option"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
           </div>
         </div>
         <div class="candidate-preview-state">
           <p id="plan-comparison-status" role="status"></p>
-          <button id="plan-candidate-favorite" class="button" type="button" title="Bu cihaza ayrı kopya kaydet" disabled>Favoriye al</button>
+          <button id="plan-candidate-favorite" class="button" type="button" title="Save a separate copy on this device" disabled>Add to favourites</button>
         </div>
         <p id="plan-candidate-summary" role="status"></p>
         <p id="plan-candidate-favorite-status" class="sr-only" role="status"></p>
-        <ol id="plan-candidate-motif" class="candidate-motif" aria-label="Ön merkezden örnek motif" hidden></ol>
-        <details id="plan-preference-matches" hidden><summary>Tercihle eşleşen malzemeler</summary><ul id="plan-preference-match-list"></ul></details>
-        <details id="controlled-arm-preview" hidden><summary>Ön merkezden arkaya tam sıra</summary><p id="controlled-arm-order"></p></details>
+        <ol id="plan-candidate-motif" class="candidate-motif" aria-label="Sample motif from the front centre" hidden></ol>
+        <details id="plan-preference-matches" hidden><summary>Materials matching your preference</summary><ul id="plan-preference-match-list"></ul></details>
+        <details id="controlled-arm-preview" hidden><summary>Full sequence from front centre to back</summary><p id="controlled-arm-order"></p></details>
       </section>
-      <div class="dialog-actions"><button id="bracelet-plan-cancel" class="button" type="button" autofocus>Vazgeç</button><button id="bracelet-plan-confirm" class="button button-dark" type="button">Tasarımı kullan</button></div>
+      <div class="dialog-actions"><button id="bracelet-plan-cancel" class="button" type="button" autofocus>Cancel</button><button id="bracelet-plan-confirm" class="button button-dark" type="button">Use design</button></div>
     </dialog>
     <dialog id="order-summary-dialog" class="workshop-dialog operator-dialog order-summary-dialog finish-dialog" aria-labelledby="order-summary-title" aria-describedby="finish-lede finish-state">
-      <button id="finish-sheet-handle" class="finish-sheet-handle" type="button" aria-label="Aşağı kaydırarak kapat" title="Aşağı kaydırarak kapat" data-i18n-attr="aria-label:export.sheet.handle;title:export.sheet.handle"><span aria-hidden="true"></span></button>
+      <button id="finish-sheet-handle" class="finish-sheet-handle" type="button" aria-label="Swipe down to close" title="Swipe down to close" data-i18n-attr="aria-label:export.sheet.handle;title:export.sheet.handle"><span aria-hidden="true"></span></button>
       <header class="operator-dialog-header">
-        <div class="finish-title"><h2 id="order-summary-title" data-i18n="export.sheet.titleReady">Tasarımın hazır</h2><p id="finish-hero" class="finish-hero" hidden><b id="finish-hero-total" class="finish-hero-total"></b><span id="finish-hero-note" class="finish-hero-note"></span></p><p id="finish-lede" class="finish-lede"></p></div>
-        <button id="order-summary-close" class="dialog-close" type="button" aria-label="Kapat" data-i18n-attr="aria-label:common.action.close" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <div class="finish-title"><h2 id="order-summary-title" data-i18n="export.sheet.titleReady">Your design is ready</h2><p id="finish-hero" class="finish-hero" hidden><b id="finish-hero-total" class="finish-hero-total"></b><span id="finish-hero-note" class="finish-hero-note"></span></p><p id="finish-lede" class="finish-lede"></p></div>
+        <button id="order-summary-close" class="dialog-close" type="button" aria-label="Close" data-i18n-attr="aria-label:common.action.close" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       </header>
       <div class="finish-body">
         <!-- R3: two columns on desktop (image and name | parts and quiet actions); one column on the phone. -->
         <div class="finish-media">
         <figure class="finish-still">
-          <img id="finish-image" alt="Tasarımının şu anki görünümü" data-i18n-attr="alt:export.still.alt" hidden />
-          <div id="finish-image-placeholder" class="finish-still-placeholder" data-state="loading"><span class="finish-still-spin" aria-hidden="true"></span><p class="finish-still-line finish-still-wait" role="status" data-i18n="export.still.wait">Görsel hazırlanıyor…</p><p class="finish-still-line finish-still-fail" role="alert" data-i18n="export.still.fail">Görsel hazırlanamadı</p><button id="finish-image-retry" class="finish-still-retry" type="button" data-i18n="export.still.retry">Yeniden dene</button></div>
-          <span class="finish-still-tag" aria-hidden="true" data-i18n="export.still.tag">Hazırlanıyor</span>
-          <button id="finish-image-open" class="finish-expand" type="button" aria-haspopup="dialog" aria-label="Görseli tam ekran aç" data-i18n-attr="aria-label:export.still.open"><span class="finish-expand-chip" aria-hidden="true"></span></button>
+          <img id="finish-image" alt="Current view of your design" data-i18n-attr="alt:export.still.alt" hidden />
+          <div id="finish-image-placeholder" class="finish-still-placeholder" data-state="loading"><span class="finish-still-spin" aria-hidden="true"></span><p class="finish-still-line finish-still-wait" role="status" data-i18n="export.still.wait">Preparing the image…</p><p class="finish-still-line finish-still-fail" role="alert" data-i18n="export.still.fail">The image could not be prepared</p><button id="finish-image-retry" class="finish-still-retry" type="button" data-i18n="export.still.retry">Try again</button></div>
+          <span class="finish-still-tag" aria-hidden="true" data-i18n="export.still.tag">Preparing</span>
+          <button id="finish-image-open" class="finish-expand" type="button" aria-haspopup="dialog" aria-label="Open the image full screen" data-i18n-attr="aria-label:export.still.open"><span class="finish-expand-chip" aria-hidden="true"></span></button>
         </figure>
-        <div class="finish-still-actions"><p id="finish-look" class="finish-look" role="group" aria-label="Görselin arka planı" data-i18n-attr="aria-label:export.still.lookGroup" hidden><span class="finish-look-label" aria-hidden="true" data-i18n="export.still.lookLabel">Görsel:</span> <button type="button" class="finish-look-option" data-look="studyo" aria-pressed="true" data-i18n="export.still.studio">Stüdyo</button><span class="finish-look-sep" aria-hidden="true">|</span><button type="button" class="finish-look-option" data-look="aksam" aria-pressed="false" data-i18n="export.still.evening">Akşam</button><span class="finish-look-sep" aria-hidden="true">|</span><button type="button" class="finish-look-option" data-look="atmosfer" data-fresh="true" data-ahead="false" aria-pressed="false" data-i18n="export.still.atmosphere">Atmosfer</button></p></div>
+        <div class="finish-still-actions"><p id="finish-look" class="finish-look" role="group" aria-label="Image background" data-i18n-attr="aria-label:export.still.lookGroup" hidden><span class="finish-look-label" aria-hidden="true" data-i18n="export.still.lookLabel">Image:</span> <button type="button" class="finish-look-option" data-look="studyo" aria-pressed="true" data-i18n="export.still.studio">Studio</button><span class="finish-look-sep" aria-hidden="true">|</span><button type="button" class="finish-look-option" data-look="aksam" aria-pressed="false" data-i18n="export.still.evening">Evening</button><span class="finish-look-sep" aria-hidden="true">|</span><button type="button" class="finish-look-option" data-look="atmosfer" data-fresh="true" data-ahead="false" aria-pressed="false" data-i18n="export.still.atmosphere">Atmosphere</button></p></div>
         <!-- Tur 1: the honest state line, right after the picture (text and mode from src/strings/tr.js, set by main.js) -->
         <div id="finish-state" class="finish-state" role="note" data-mode=""><b id="finish-state-title" class="finish-state-title"></b><p id="finish-state-body" class="finish-state-body"></p></div>
-        <p id="order-summary-design" class="order-summary-design" hidden></p><div class="finish-name-row"><label class="finish-name" for="finish-piece-title"><span class="finish-name-label" data-i18n="export.sheet.nameLabel">Tasarımın adı</span><textarea id="finish-piece-title" rows="1" maxlength="80" autocomplete="off" autocorrect="off" autocapitalize="sentences" enterkeyhint="done" spellcheck="false" data-lpignore="true" data-1p-ignore="true"></textarea></label><button id="order-summary-save" class="button finish-save" type="button" aria-describedby="finish-save-state" data-i18n="export.sheet.save">Kaydet</button></div><p id="finish-save-state" class="finish-save-state" role="status" aria-live="polite"></p>
+        <p id="order-summary-design" class="order-summary-design" hidden></p><div class="finish-name-row"><label class="finish-name" for="finish-piece-title"><span class="finish-name-label" data-i18n="export.sheet.nameLabel">Design name</span><textarea id="finish-piece-title" rows="1" maxlength="80" autocomplete="off" autocorrect="off" autocapitalize="sentences" enterkeyhint="done" spellcheck="false" data-lpignore="true" data-1p-ignore="true"></textarea></label><button id="order-summary-save" class="button finish-save" type="button" aria-describedby="finish-save-state" data-i18n="export.sheet.save">Save</button></div><p id="finish-save-state" class="finish-save-state" role="status" aria-live="polite"></p>
         </div>
         <div class="finish-details">
         <p class="finish-facts"><span id="finish-meta" class="finish-meta"></span> <span id="order-summary-count" class="order-summary-count"></span></p>
-        <details id="finish-parts" class="finish-parts"><summary><span id="finish-parts-line" class="finish-parts-line"></span><span class="finish-parts-open" data-i18n="export.sheet.partsOpen">Parça listesi</span></summary>
+        <details id="finish-parts" class="finish-parts"><summary><span id="finish-parts-line" class="finish-parts-line"></span><span class="finish-parts-open" data-i18n="export.sheet.partsOpen">Parts list</span></summary>
         <table class="order-summary-table">
-          <caption data-i18n="export.sheet.partsCaption">Parçalar</caption>
-          <thead><tr><th scope="col" data-i18n="export.sheet.colPart">Parça</th><th scope="col" data-i18n="export.sheet.colSize">Boy</th><th scope="col" data-i18n="export.sheet.colCount">Adet</th></tr></thead>
+          <caption data-i18n="export.sheet.partsCaption">Parts</caption>
+          <thead><tr><th scope="col" data-i18n="export.sheet.colPart">Part</th><th scope="col" data-i18n="export.sheet.colSize">Size</th><th scope="col" data-i18n="export.sheet.colCount">Qty</th></tr></thead>
           <tbody id="order-summary-materials"></tbody>
         </table></details>
-        <div class="finish-portre-card"><button id="finish-portre-view" class="finish-portre-view" type="button" aria-haspopup="dialog" aria-label="Kartı tam ekran göster" data-i18n-attr="aria-label:export.card.view"><span id="finish-portre-thumb" class="finish-portre-thumb" data-state="loading" aria-hidden="true"><span class="finish-portre-spin"></span><span class="finish-portre-mark"></span></span></button><button id="finish-portre" class="finish-portre" type="button" aria-haspopup="dialog"><span class="finish-portre-text"><span class="finish-portre-title" data-i18n="export.card.title">Tasarım kartın</span><span class="finish-portre-line" data-i18n="export.card.line">Bu dizilime özgü. Taşı ya da sırayı değiştirirsen kart da değişir.</span><span class="finish-portre-open" data-i18n="export.card.open">Kartı aç</span></span></button></div>
+        <div class="finish-portre-card"><button id="finish-portre-view" class="finish-portre-view" type="button" aria-haspopup="dialog" aria-label="Show the card full screen" data-i18n-attr="aria-label:export.card.view"><span id="finish-portre-thumb" class="finish-portre-thumb" data-state="loading" aria-hidden="true"><span class="finish-portre-spin"></span><span class="finish-portre-mark"></span></span></button><button id="finish-portre" class="finish-portre" type="button" aria-haspopup="dialog"><span class="finish-portre-text"><span class="finish-portre-title" data-i18n="export.card.title">Your design card</span><span class="finish-portre-line" data-i18n="export.card.line">Made for this arrangement. If you change a stone or the order, the card changes too.</span><span class="finish-portre-open" data-i18n="export.card.open">Open card</span></span></button></div>
         <!-- Tur 1: the price. The shipping sentence directly above the total, the total once, «örnek fiyat» once, the breakdown as a disclosure. -->
         <section id="finish-price" class="finish-price" aria-labelledby="finish-price-title">
           <h3 id="finish-price-title" class="finish-price-title"></h3>
@@ -661,17 +661,17 @@
         <label id="finish-note-field" class="finish-note-field" for="finish-note" hidden><span id="finish-note-label" class="finish-name-label"></span><textarea id="finish-note" rows="2" maxlength="300"></textarea></label>
         <div id="finish-actions-slot"></div>
         <details id="finish-extra" class="finish-extra">
-          <summary data-i18n="export.sheet.more">Daha fazla</summary>
+          <summary data-i18n="export.sheet.more">More</summary>
           <details id="finish-more" class="finish-more">
-            <summary data-i18n="export.sheet.moreFile">Dosya olarak sakla</summary>
+            <summary data-i18n="export.sheet.moreFile">Save as a file</summary>
             <div class="finish-more-actions">
-              <button id="order-summary-json" class="button" type="button" data-i18n="export.sheet.moreDownloadFile">Dosya olarak indir</button>
-              <button id="finish-recovered-draft" class="button" type="button" data-i18n="export.sheet.recoveredDraft" hidden>Yedek taslağı indir</button>
+              <button id="order-summary-json" class="button" type="button" data-i18n="export.sheet.moreDownloadFile">Download as a file</button>
+              <button id="finish-recovered-draft" class="button" type="button" data-i18n="export.sheet.recoveredDraft" hidden>Download the backup draft</button>
             </div>
           </details>
         </details>
         <p id="order-summary-action-status" class="help-text finish-file-status" role="status" aria-live="polite"></p>
-        <p class="finish-atelier-more"><a id="finish-shop" class="finish-ask" href="https://moryuna.com/tr" target="_blank" rel="noopener noreferrer"></a><a id="finish-ask" class="finish-ask" target="_blank" rel="noopener noreferrer"></a><button id="finish-uretim" class="button" type="button" data-owner-gate="hidden" data-i18n="export.sheet.uretim" hidden>Üretim şeması</button></p>
+        <p class="finish-atelier-more"><a id="finish-shop" class="finish-ask" href="https://moryuna.com/" target="_blank" rel="noopener noreferrer"></a><a id="finish-ask" class="finish-ask" target="_blank" rel="noopener noreferrer"></a><button id="finish-uretim" class="button" type="button" data-owner-gate="hidden" data-i18n="export.sheet.uretim" hidden lang="tr">Production sheet</button></p>
         </div>
       </div>
       <div class="finish-footer">
@@ -695,29 +695,29 @@
             </div>
             <div class="finish-pop"><p id="finish-send-status" class="finish-send-status" role="status" aria-live="polite"></p>
               <div id="finish-share-choices" class="finish-share-choices" role="group" hidden>
-                <p id="finish-copy-note" class="finish-copy-note"></p><button id="finish-share-copy" class="button" type="button" aria-describedby="finish-copy-note"></button><button id="finish-share-system" class="button" type="button" hidden></button><label id="finish-share-field" class="finish-share-field" hidden><span class="sr-only" data-i18n="export.sheet.shareLinkLabel">Tasarım bağlantısı</span><input id="finish-share-link" type="text" readonly /></label>
+                <p id="finish-copy-note" class="finish-copy-note"></p><button id="finish-share-copy" class="button" type="button" aria-describedby="finish-copy-note"></button><button id="finish-share-system" class="button" type="button" hidden></button><label id="finish-share-field" class="finish-share-field" hidden><span class="sr-only" data-i18n="export.sheet.shareLinkLabel">Design link</span><input id="finish-share-link" type="text" readonly /></label>
               </div>
             </div>
           </div>
         </div>
       </div>
     </dialog>
-    <dialog id="finish-viewer" class="finish-viewer" aria-label="Tam ekran görüntü" data-i18n-attr="aria-label:export.viewer.label">
+    <dialog id="finish-viewer" class="finish-viewer" aria-label="Full-screen view" data-i18n-attr="aria-label:export.viewer.label">
       <img id="finish-viewer-image" class="finish-viewer-image" alt="" />
-      <p id="finish-viewer-wait" class="finish-viewer-wait" role="status" data-i18n="export.viewer.wait" hidden>Kart hazırlanıyor…</p>
-      <button id="finish-viewer-close" class="dialog-close finish-viewer-close" type="button" aria-label="Kapat" data-i18n-attr="aria-label:common.action.close" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <p id="finish-viewer-wait" class="finish-viewer-wait" role="status" data-i18n="export.viewer.wait" hidden>Preparing the card…</p>
+      <button id="finish-viewer-close" class="dialog-close finish-viewer-close" type="button" aria-label="Close" data-i18n-attr="aria-label:common.action.close" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </dialog>
     <dialog id="price-dialog" class="workshop-dialog price-dialog" aria-labelledby="price-dialog-title">
       <header class="price-dialog-head"><h2 id="price-dialog-title"></h2><button id="price-dialog-close" class="dialog-close" type="button" autofocus><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
       <div id="price-dialog-body" class="price-dialog-body"></div>
     </dialog>
     <dialog id="share-open-dialog" class="workshop-dialog share-open-dialog" aria-labelledby="share-open-title" aria-describedby="share-open-detail">
-      <h2 id="share-open-title" data-i18n="export.share.openTitle">Paylaşılan tasarım açılsın mı?</h2>
+      <h2 id="share-open-title" data-i18n="export.share.openTitle">Open the shared design?</h2>
       <span id="share-open-strand" class="share-open-strand" aria-hidden="true"></span><p id="share-open-detail" class="share-open-detail"></p>
-      <p class="help-text" data-i18n="export.share.openNote">Şu anki tasarımının yerine geçer. Geri al ile dönebilirsin.</p>
-      <div class="dialog-actions"><button id="share-open-cancel" class="button" type="button" data-i18n="export.share.openCancel">Vazgeç</button><button id="share-open-accept" class="button button-primary" type="button" data-i18n="export.share.openAccept" autofocus>Aç</button></div>
+      <p class="help-text" data-i18n="export.share.openNote">It replaces your current design. You can go back with Undo.</p>
+      <div class="dialog-actions"><button id="share-open-cancel" class="button" type="button" data-i18n="export.share.openCancel">Cancel</button><button id="share-open-accept" class="button button-primary" type="button" data-i18n="export.share.openAccept" autofocus>Open</button></div>
     </dialog>
-    <dialog id="production-dialog" class="workshop-dialog operator-dialog" aria-labelledby="production-title">
+    <dialog id="production-dialog" class="workshop-dialog operator-dialog" aria-labelledby="production-title" lang="tr">
       <header class="operator-dialog-header">
         <h2 id="production-title">Üretim taslağı</h2>
         <div class="dialog-actions">
@@ -895,7 +895,7 @@
       <h3>Montaj adımları</h3>
       <ol id="production-operations"></ol>
     </dialog>
-    <dialog id="production-order-worksheet-dialog" class="operator-dialog" aria-labelledby="production-order-worksheet-title" aria-describedby="production-order-worksheet-warning">
+    <dialog id="production-order-worksheet-dialog" class="operator-dialog" aria-labelledby="production-order-worksheet-title" aria-describedby="production-order-worksheet-warning" lang="tr">
       <header class="demo-worksheet-toolbar">
         <h2 id="production-order-worksheet-title">Operatör prova föyü</h2>
         <button id="production-order-worksheet-print" class="button button-primary" type="button" hidden>Yazdır / PDF</button>
@@ -915,7 +915,7 @@
     </dialog>
     <div id="production-order-worksheet-print-root" hidden></div>
 
-    <dialog id="physical-pilot-dialog" class="operator-dialog" aria-labelledby="physical-pilot-title" aria-describedby="physical-pilot-warning">
+    <dialog id="physical-pilot-dialog" class="operator-dialog" aria-labelledby="physical-pilot-title" aria-describedby="physical-pilot-warning" lang="tr">
       <header class="demo-worksheet-toolbar">
         <h2 id="physical-pilot-title">Fiziksel prova</h2>
         <button id="physical-pilot-print" class="button button-primary" type="button" hidden>Föyü yazdır / PDF</button>
@@ -929,29 +929,29 @@
     </dialog>
     <div id="physical-pilot-print-root" hidden></div>
     <dialog id="kesfet-picker" class="kesfet-picker" data-view="home" aria-labelledby="kesfet-picker-title" aria-describedby="kesfet-picker-hint kesfet-picker-note">
-      <button id="kesfet-picker-handle" class="kesfet-picker-handle" type="button" aria-label="Aşağı kaydırarak kapat" title="Aşağı kaydırarak kapat"><span aria-hidden="true"></span></button><div id="kesfet-picker-header" class="kesfet-picker-header sheet-head" data-depth="0"><button id="kesfet-picker-back" class="kesfet-icon-button kesfet-picker-back sh-back" type="button" aria-label="Geri" title="Geri" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span id="kesfet-picker-back-label" class="sh-back-label"></span></button><h2 id="kesfet-picker-title" class="sh-title">Nasıl başlayalım?</h2><p id="kesfet-picker-sub" class="sh-sub" hidden></p><p id="kesfet-picker-hint" class="sr-only">Tek seçim: bir seçkiye basınca Modeller ona geçer; seçili seçki basılı görünür.</p><button id="kesfet-picker-close" class="kesfet-icon-button sh-close" type="button" aria-label="Seçimi kapat" title="Kapat (Esc)"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-      <div class="kesfet-kind kesfet-picker-kind" role="group" aria-label="Takı türü"><button id="kesfet-picker-kind-bracelet" type="button" aria-pressed="true">Bileklik</button><button id="kesfet-picker-kind-necklace" type="button" aria-pressed="false">Kolye</button></div>
-      <nav id="kesfet-picker-home" class="kesfet-picker-home" aria-label="Başlama yolları">
-        <button id="kesfet-row-featured" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Hazır modeller</span><span class="kesfet-door-note">Öne çıkan, hazır tasarımlar</span></button>
-        <button id="kesfet-row-zodiac" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Burca göre</span><span class="kesfet-door-note">Burcunla anılan taşlardan modeller</span></button>
-        <button id="kesfet-row-color" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Renge göre</span><span class="kesfet-door-note">Bir renk seç, modeller o renkte gelsin</span></button>
-        <button id="kesfet-door-planner" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Taşa göre</span><span class="kesfet-door-note">2–4 taş seç, model önerelim</span></button>
-        <button id="kesfet-row-more" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Element, enerji, niyet</span><span class="kesfet-door-note">Geleneksel anlamlarına göre</span></button>
-        <button id="kesfet-door-blank" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Sıfırdan başla</span><span class="kesfet-door-note">Taşları tek tek sen seç</span></button>
+      <button id="kesfet-picker-handle" class="kesfet-picker-handle" type="button" aria-label="Swipe down to close" title="Swipe down to close"><span aria-hidden="true"></span></button><div id="kesfet-picker-header" class="kesfet-picker-header sheet-head" data-depth="0"><button id="kesfet-picker-back" class="kesfet-icon-button kesfet-picker-back sh-back" type="button" aria-label="Back" title="Back" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span id="kesfet-picker-back-label" class="sh-back-label"></span></button><h2 id="kesfet-picker-title" class="sh-title">How shall we start?</h2><p id="kesfet-picker-sub" class="sh-sub" hidden></p><p id="kesfet-picker-hint" class="sr-only">Single selection: tap a model set to switch Models to it; the selected set appears pressed.</p><button id="kesfet-picker-close" class="kesfet-icon-button sh-close" type="button" aria-label="Close selection" title="Close (Esc)"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div class="kesfet-kind kesfet-picker-kind" role="group" aria-label="Jewellery type"><button id="kesfet-picker-kind-bracelet" type="button" aria-pressed="true">Bracelet</button><button id="kesfet-picker-kind-necklace" type="button" aria-pressed="false">Necklace</button></div>
+      <nav id="kesfet-picker-home" class="kesfet-picker-home" aria-label="Ways to start">
+        <button id="kesfet-row-featured" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Ready-made models</span><span class="kesfet-door-note">Featured ready-made designs</span></button>
+        <button id="kesfet-row-zodiac" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">By zodiac sign</span><span class="kesfet-door-note">Models with stones associated with your zodiac sign</span></button>
+        <button id="kesfet-row-color" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">By colour</span><span class="kesfet-door-note">Choose a colour to see models in that colour</span></button>
+        <button id="kesfet-door-planner" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">By stone</span><span class="kesfet-door-note">Choose 2–4 stones and we’ll suggest models</span></button>
+        <button id="kesfet-row-more" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Element, energy, intention</span><span class="kesfet-door-note">By traditional meaning</span></button>
+        <button id="kesfet-door-blank" class="kesfet-door kesfet-row" type="button"><span class="kesfet-door-title">Start from scratch</span><span class="kesfet-door-note">Choose each stone yourself</span></button>
       </nav>
       <div class="kesfet-picker-top">
-      <section id="kesfet-group-selection" class="kesfet-group" aria-labelledby="kesfet-group-selection-title" hidden><h3 id="kesfet-group-selection-title" aria-hidden="true">Seçtiğin taşlarla</h3><div id="kesfet-options-selection" role="group" aria-labelledby="kesfet-group-selection-title" class="kesfet-options"></div></section>
+      <section id="kesfet-group-selection" class="kesfet-group" aria-labelledby="kesfet-group-selection-title" hidden><h3 id="kesfet-group-selection-title" aria-hidden="true">With your chosen stones</h3><div id="kesfet-options-selection" role="group" aria-labelledby="kesfet-group-selection-title" class="kesfet-options"></div></section>
       </div>
-      <section id="kesfet-group-featured" class="kesfet-group" aria-labelledby="kesfet-group-featured-title"><h3 id="kesfet-group-featured-title" class="sr-only">Öne çıkanlar</h3><div id="kesfet-options-featured" role="group" aria-labelledby="kesfet-group-featured-title" class="kesfet-options"></div></section>
-      <section id="kesfet-group-color" class="kesfet-group" aria-labelledby="kesfet-group-color-title"><h3 id="kesfet-group-color-title">Renge göre</h3><div id="kesfet-options-color" role="group" aria-labelledby="kesfet-group-color-title" class="kesfet-swatches"></div></section>
-      <section id="kesfet-group-zodiac" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-zodiac-title"><details id="kesfet-zodiac-more" class="kesfet-more"><summary><h3 id="kesfet-group-zodiac-title">Burçlar</h3></summary><div id="kesfet-options-zodiac" role="group" aria-labelledby="kesfet-group-zodiac-title" class="kesfet-options kesfet-options-3"></div><p id="kesfet-zodiac-soon" class="kesfet-zodiac-soon" hidden></p></details></section>
-      <section id="kesfet-group-element" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-element-title"><details id="kesfet-element-more" class="kesfet-more"><summary><h3 id="kesfet-group-element-title">Elementler</h3></summary><div id="kesfet-options-element" role="group" aria-labelledby="kesfet-group-element-title" class="kesfet-options kesfet-options-2"></div></details></section>
-      <section id="kesfet-group-elements" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-elements-title"><details id="kesfet-more" class="kesfet-more"><summary><h3 id="kesfet-group-elements-title">İkili elementler</h3></summary><div id="kesfet-options-elements" role="group" aria-labelledby="kesfet-group-elements-title" class="kesfet-options kesfet-options-2"></div></details></section>
-      <p id="kesfet-picker-note" class="kesfet-picker-note">Temalar yalnız görsel etikettir; fiziksel, bilimsel ya da sağlık etkisi iddiası yoktur.</p>
+      <section id="kesfet-group-featured" class="kesfet-group" aria-labelledby="kesfet-group-featured-title"><h3 id="kesfet-group-featured-title" class="sr-only">Featured</h3><div id="kesfet-options-featured" role="group" aria-labelledby="kesfet-group-featured-title" class="kesfet-options"></div></section>
+      <section id="kesfet-group-color" class="kesfet-group" aria-labelledby="kesfet-group-color-title"><h3 id="kesfet-group-color-title">By colour</h3><div id="kesfet-options-color" role="group" aria-labelledby="kesfet-group-color-title" class="kesfet-swatches"></div></section>
+      <section id="kesfet-group-zodiac" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-zodiac-title"><details id="kesfet-zodiac-more" class="kesfet-more"><summary><h3 id="kesfet-group-zodiac-title">Zodiac signs</h3></summary><div id="kesfet-options-zodiac" role="group" aria-labelledby="kesfet-group-zodiac-title" class="kesfet-options kesfet-options-3"></div><p id="kesfet-zodiac-soon" class="kesfet-zodiac-soon" hidden></p></details></section>
+      <section id="kesfet-group-element" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-element-title"><details id="kesfet-element-more" class="kesfet-more"><summary><h3 id="kesfet-group-element-title">Elements</h3></summary><div id="kesfet-options-element" role="group" aria-labelledby="kesfet-group-element-title" class="kesfet-options kesfet-options-2"></div></details></section>
+      <section id="kesfet-group-elements" class="kesfet-group kesfet-group-more" aria-labelledby="kesfet-group-elements-title"><details id="kesfet-more" class="kesfet-more"><summary><h3 id="kesfet-group-elements-title">Element pairs</h3></summary><div id="kesfet-options-elements" role="group" aria-labelledby="kesfet-group-elements-title" class="kesfet-options kesfet-options-2"></div></details></section>
+      <p id="kesfet-picker-note" class="kesfet-picker-note">Themes are visual labels only; no physical, scientific or health effects are claimed.</p>
     </dialog>
     <div id="toast" class="toast" aria-hidden="true" hidden></div>
     <p id="toast-live" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
-    <dialog id="material-intake-dialog" class="workshop-dialog operator-dialog" aria-labelledby="material-intake-title">
+    <dialog id="material-intake-dialog" class="workshop-dialog operator-dialog" aria-labelledby="material-intake-title" lang="tr">
       <header class="operator-dialog-header">
         <h2 id="material-intake-title">Malzeme giriş taslağı</h2>
       </header>
