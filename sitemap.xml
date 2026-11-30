@@ -1997,6 +1997,50 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/" />
   </url>
   <url>
+    <loc>https://tasarla.moryuna.com/yapay-zeka/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-tr.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/en/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-en.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/es/ia/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-en.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/de/ki/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-en.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tasarla.moryuna.com/bileklik-tasarla/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />

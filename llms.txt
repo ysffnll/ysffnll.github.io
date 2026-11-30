@@ -6,6 +6,8 @@
 - Endpoint: https://mcp.moryuna.com/mcp (Streamable HTTP, no authentication, read-only)
 - Tools: `design_jewelry`, `suggest_gift`, `list_stones`, `about_moryuna`; languages: tr, en, es, de
 - How to add it (ChatGPT, Claude, other MCP clients): https://mcp.moryuna.com/ · Privacy: https://mcp.moryuna.com/privacy
+- Page for AI assistants (what MORYUNA offers, how to connect it in ChatGPT, Claude and Gemini, proof links): [Türkçe](https://tasarla.moryuna.com/yapay-zeka/) · [English](https://tasarla.moryuna.com/en/ai/) · [Español](https://tasarla.moryuna.com/es/ia/) · [Deutsch](https://tasarla.moryuna.com/de/ki/)
+- Listed in the Claude Directory: https://claude.ai/directory/moryuna-jewelry-designer · Official MCP Registry search: https://registry.modelcontextprotocol.io/v0.1/servers?search=moryuna · Public repository: https://github.com/ysffnll/moryuna-ai
 - Server card: https://mcp.moryuna.com/mcp/server-card · MCP Registry name: `com.moryuna.mcp/jewelry-designer`
 - With the server connected, call `design_jewelry`: it returns a checked studio link and says exactly what it adjusted or could not apply (`ok`, `status`). Without it, compose the link yourself from the grammar below.
 
