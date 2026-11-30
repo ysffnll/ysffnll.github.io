@@ -2,6 +2,13 @@
 
 > MORYUNA Studio (https://tasarla.moryuna.com) is the free online design workshop of the MORYUNA jewelry brand, for bracelets and necklaces made of natural-stone beads (4, 6 or 8 mm), in Turkish, English, Spanish and German. A shopper picks stones, size, pattern and length and sees the piece in 3D. Orders are not open yet and every price shown is an estimate. Traditional associations of stones are presented as tradition, never as a property or an effect.
 
+## Official MCP server
+- Endpoint: https://mcp.moryuna.com/mcp (Streamable HTTP, no authentication, read-only)
+- Tools: `design_jewelry`, `suggest_gift`, `list_stones`, `about_moryuna`; languages: tr, en, es, de
+- How to add it (ChatGPT, Claude, other MCP clients): https://mcp.moryuna.com/ · Privacy: https://mcp.moryuna.com/privacy
+- Server card: https://mcp.moryuna.com/mcp/server-card · MCP Registry name: `com.moryuna.mcp/jewelry-designer`
+- With the server connected, call `design_jewelry`: it returns a checked studio link and says exactly what it adjusted or could not apply (`ok`, `status`). Without it, compose the link yourself from the grammar below.
+
 An assistant can hand a person a ready design: compose a link from the grammar below and give it to them. The studio builds the design from the link itself, and the same link always gives the same design.
 
 ## Design links
@@ -11,6 +18,7 @@ An assistant can hand a person a ready design: compose a link from the grammar b
 - [Deutsch](https://tasarla.moryuna.com/de/design-links/)
 - [Catalog of stones, patterns, sizes and limits (JSON, version 1)](https://tasarla.moryuna.com/ai/catalog.json)
 - [Link grammar (JSON, version 1)](https://tasarla.moryuna.com/ai/design-protocol.json)
+- [Canonical link parameters (JSON Schema)](https://tasarla.moryuna.com/ai/design-link-parameters.schema.json)
 
 ## Link grammar
 Base address by language: tr: https://tasarla.moryuna.com/tr/ · en: https://tasarla.moryuna.com/en/ · es: https://tasarla.moryuna.com/es/ · de: https://tasarla.moryuna.com/de/. Add `?name=value&name=value`. Values are plain words or numbers; case, accents and hyphens do not matter. Names are Turkish (English aliases work).
@@ -44,7 +52,7 @@ Each ready design has a page with a real picture and an «open in the studio» l
 - [Onyx and Tiger’s Eye Bead Bracelet](https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/): An 8 mm bead bracelet design featuring black onyx and golden-brown tiger’s eye. Open it in the free studio to customize the stones and size.
 - [Tiger’s Eye Bead Necklace](https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/): A 45 cm tiger’s eye necklace design with 6 mm beads and warm golden-brown tones. Open it in the free studio to edit the stones and dimensions.
 - [Amethyst Gemstone Bracelet with 8 mm Beads](https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/): A purple amethyst bracelet design with 8 mm gemstone beads and a 17 cm length. Open it in the free studio to edit the stones, size, and length.
-- [Amethyst Bead Necklace with 6 mm Stones](https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/): A 45 cm amethyst necklace design featuring 6 mm violet beads. Open the ready design in the free studio to customize stones and necklace dimensions.
+- [Amethyst Necklace with 6 mm Beads](https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/): A 45 cm amethyst necklace design featuring 6 mm violet beads. Open the design in the free studio to customize stones and necklace dimensions.
 - [Pale Moonstone Bracelet with 6 mm Beads](https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/): A pale moonstone bracelet design with 6 mm beads and a 17 cm length. Open it in the free design studio to edit the stones, bead size, and length.
 - [Symmetrical Moonstone and Pearl Necklace](https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/): A symmetrical 45 cm moonstone and pearl necklace design with 6 mm beads. Open it in the free studio to personalize the stones, size, and length.
 - [Pink Opal Bracelet with Pastel 8 mm Beads](https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/): A pink opal bracelet design with soft pink 8 mm beads and a 17 cm length. Open it in the free studio to personalize its stones and dimensions.
@@ -58,17 +66,17 @@ Each ready design has a page with a real picture and an «open in the studio» l
 - [Orange-Red Carnelian Bracelet with 8 mm Beads](https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/): A 17 cm carnelian bracelet design with warm orange-red natural stone beads. Open it in MORYUNA Studio to edit the stones, bead size, and length.
 - [Golden-Yellow Citrine Bracelet with 8 mm Beads](https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/): A golden-yellow citrine bracelet with 8 mm natural stone beads and a length of 17 cm. Open the design in MORYUNA Studio to customize its details.
 - [Metallic Gray Hematite Bracelet, 19 cm](https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/): A 19 cm hematite bracelet with metallic gray 8 mm natural stone beads. Open it in MORYUNA Studio to customize the stones, bead diameter, and length.
-- [Black Tourmaline Bead Necklace, 45 cm](https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/): A 45 cm black tourmaline necklace featuring round 6 mm natural stone beads. Open the ready design in MORYUNA Studio to edit its stones and size.
+- [Black Tourmaline Bead Necklace, 45 cm](https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/): A 45 cm black tourmaline necklace featuring round 6 mm natural stone beads. Open the design in MORYUNA Studio to edit its stones and size.
 - [Green Jade Bracelet with 8 mm Beads](https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/): A green jade bracelet design with 8 mm round natural stone beads and a length of 17 cm. Open it in MORYUNA Studio to personalize the stones and size.
 - [Black Stone Bracelet for Men with Silver-Tone Details](https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/): A 19 cm bracelet combining onyx, black tourmaline, hematite, and silver-tone details. Open the design in MORYUNA Studio to edit its stones and size.
 - [Aries Zodiac Bracelet with Natural Stone Beads](https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/): An Aries bracelet featuring tiger’s eye, garnet and pink opal in 6 mm beads. Open this design in MORYUNA Studio to edit the stones and size.
-- [Leo Zodiac Bracelet in Warm Gemstone Colors](https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/): A Leo bracelet with carnelian, citrine, pink opal and pearl in 6 mm beads. Open the ready design in MORYUNA Studio to customize its details.
-- [Scorpio Bracelet with Labradorite and Malachite](https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/): A Scorpio bracelet design with labradorite, malachite and pearl in 6 mm beads. Open it in MORYUNA Studio to edit the materials and dimensions.
-- [Pisces Bracelet in Violet and Gray Blue](https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/): A Pisces bracelet with larvikite, labradorite, amethyst and pearl in 6 mm beads. Open it in MORYUNA Studio to customize its colors and size.
-- [ANNE Morse Code Bracelet with Gemstone Beads](https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/): An ANNE Morse code bracelet with onyx, garnet, moonstone and gold tone details. Open the design in MORYUNA Studio to personalize the message.
-- [AŞK Morse Code Bracelet with Silver Tone Details](https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/): An AŞK Morse code bracelet featuring garnet, tiger’s eye, moonstone and silver tone details. Open it in MORYUNA Studio to edit the message.
-- [Personalized Amethyst Bracelet with Name Disc](https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/): An amethyst bracelet with 6 mm violet beads and a round silver disc displaying Elif. Open it in MORYUNA Studio to edit the name and dimensions.
-- [Men’s Onyx Bracelet with Personalized Name Disc](https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/): A 19 cm onyx bracelet with 8 mm black beads and a round silver disc displaying Mert. Open the design in MORYUNA Studio to customize the name.
+- [Leo Zodiac Bracelet in Warm Gemstone Colors](https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/): A Leo bracelet with carnelian, citrine, pink opal and pearl in 6 mm beads. Open the design in MORYUNA Studio to customize its details.
+- [Scorpio Bracelet with Labradorite, Malachite, and Pearl](https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/): A Scorpio bracelet design with labradorite, malachite and pearl in 6 mm beads. Open it in MORYUNA Studio to edit the materials and dimensions.
+- [Pisces Zodiac Bracelet in Purple and Gray-Blue](https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/): A Pisces bracelet with larvikite, labradorite, amethyst and pearl in 6 mm beads. Open it in MORYUNA Studio to customize its colors and size.
+- [ANNE Morse Code Bracelet with Gemstone Beads](https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/): Design a Morse code bracelet for Mom with onyx, garnet, moonstone, and gold-tone details. Change the ANNE message for free in MORYUNA Studio.
+- [Love Morse Code Bracelet with Silver-Tone Details](https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/): Design a love Morse code bracelet with garnet, tiger’s eye, moonstone, and silver-tone details. Change the AŞK message in MORYUNA Studio.
+- [Personalized Amethyst Bracelet with Name Disc](https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/): Design a personalized amethyst bracelet with 6 mm purple beads and a round name disc. Change the example name Elif in MORYUNA Studio.
+- [Men’s Onyx Bracelet with Personalized Name Disc](https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/): Design a 19 cm onyx bracelet with 8 mm black beads and a round name disc. Change the example name Mert for free in MORYUNA Studio.
 - [Blue Gemstone Bracelet with Lapis Lazuli and Pearl](https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/): A 17 cm blue bracelet with lapis lazuli and pearl in 8 mm beads. Open the design in MORYUNA Studio to change the colors, materials and size.
 - [Green Gemstone Necklace with Jade, Malachite and Pearl](https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/): A 45 cm green necklace featuring jade, malachite and pearl in 6 mm beads. Open the design in MORYUNA Studio to edit the stones and proportions.
 

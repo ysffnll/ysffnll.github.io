@@ -1,0 +1,309 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://tasarla.moryuna.com/ai/design-link-parameters.schema.json",
+ "title": "MORYUNA design link: query parameters (canonical form)",
+ "type": "object",
+ "properties": {
+  "yap": {
+   "enum": [
+    "bileklik",
+    "kolye"
+   ],
+   "description": "bileklik = bracelet, kolye = necklace"
+  },
+  "taslar": {
+   "type": "string",
+   "pattern": "^(?:agate|akik|amethyst|ametist|aytasi|black-tourmaline|carnelian|citrine|garnet|granat|hematit|hematite|inci|jade|kaplan-gozu|karneol|labradorit|labradorite|lapis|lapis-lazuli|larvikit|larvikite|malachite|malakit|moonstone|oniks|onyx|opal|pearl|pembe-opal|pink-opal|sitrin|siyah-turmalin|tiger-eye|tiger-s-eye|turkuaz|turquoise|unakit|unakite|yesim)(?:,(?:agate|akik|amethyst|ametist|aytasi|black-tourmaline|carnelian|citrine|garnet|granat|hematit|hematite|inci|jade|kaplan-gozu|karneol|labradorit|labradorite|lapis|lapis-lazuli|larvikit|larvikite|malachite|malakit|moonstone|oniks|onyx|opal|pearl|pembe-opal|pink-opal|sitrin|siyah-turmalin|tiger-eye|tiger-s-eye|turkuaz|turquoise|unakit|unakite|yesim)){0,3}$",
+   "description": "1 to 4 stones (id or the slug of the Turkish or English name), comma separated, no spaces"
+  },
+  "cap": {
+   "enum": [
+    "4",
+    "6",
+    "8"
+   ]
+  },
+  "desen": {
+   "enum": [
+    "mirror-focal",
+    "ayna",
+    "ortastasli",
+    "center",
+    "centre",
+    "centro",
+    "mitte",
+    "orta-tasi-farkli",
+    "center-stone-differs",
+    "piedra-central-distinta",
+    "besonderer-mittelstein",
+    "ayna-merkez",
+    "symmetric-center",
+    "centro-simetrico",
+    "symmetrische-mitte",
+    "rhythm",
+    "ritimli",
+    "ritmo",
+    "rhythmic",
+    "rhythmisch",
+    "diskli",
+    "with-discs",
+    "con-discos",
+    "mit-scheiben",
+    "ritim",
+    "rhythmus",
+    "ombre",
+    "gecis",
+    "gradient",
+    "degrade",
+    "degradado",
+    "farbverlauf",
+    "renk-gecisli",
+    "color-gradient",
+    "degradado-de-color",
+    "cluster",
+    "kumeli",
+    "grouped",
+    "agrupado",
+    "gruppiert",
+    "uclu-gruplu",
+    "in-groups-of-three",
+    "en-grupos-de-tres",
+    "in-dreiergruppen",
+    "kume",
+    "racimo",
+    "gruppen",
+    "accent",
+    "sade",
+    "tek-renk",
+    "tek",
+    "single",
+    "simple",
+    "plain",
+    "sencillo",
+    "sencilla",
+    "schlicht",
+    "einfach",
+    "tek-renk-vurgu",
+    "one-color-accent",
+    "un-color-acento",
+    "eine-farbe-akzent",
+    "blend",
+    "karma",
+    "karisik",
+    "mixed",
+    "mix",
+    "mixto",
+    "gemischt",
+    "mischung",
+    "iki-tema-karisik",
+    "two-themes-mixed",
+    "dos-temas-mezclados",
+    "zwei-themen-gemischt",
+    "element-karisimi",
+    "element-mix",
+    "mezcla-de-elementos",
+    "elementmix",
+    "station",
+    "istasyon",
+    "stations",
+    "estaciones",
+    "stationen",
+    "aralikli",
+    "spaced",
+    "espaciado",
+    "mit-abstanden",
+    "steingruppen",
+    "symmetry",
+    "simetrik",
+    "symmetric",
+    "symmetrical",
+    "simetrico",
+    "simetria",
+    "symmetrisch",
+    "symmetrie",
+    "simetri",
+    "alternation",
+    "donusumlu",
+    "alternating",
+    "alternado",
+    "abwechselnd",
+    "wechsel",
+    "graduated",
+    "kademeli",
+    "graduado",
+    "abgestuft",
+    "irili-ufakli",
+    "graduated-sizes",
+    "tamanos-graduados",
+    "abgestufte-gro-en",
+    "gro-enverlauf",
+    "size-alternation",
+    "buyuk-kucuk",
+    "big-and-small",
+    "grande-y-pequeno",
+    "gro-und-klein",
+    "color-progression",
+    "renk-sirali",
+    "color-ordered",
+    "ordenado-por-color",
+    "nach-farben-geordnet",
+    "renk-sirasi",
+    "color-order",
+    "orden-de-color",
+    "farbreihenfolge"
+   ]
+  },
+  "olcu": {
+   "type": "string",
+   "pattern": "^[0-9]{2}(?:[.,]5)?$",
+   "description": "cm; snapped to the nearest offered size of the kind"
+  },
+  "metal": {
+   "enum": [
+    "altin",
+    "gumus"
+   ]
+  },
+  "mors": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 40,
+   "description": "Free text, UTF-8, percent-encoded in the URL (URLSearchParams); it is one value and never adds parameters."
+  },
+  "yazi": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 60,
+   "description": "Free text, UTF-8, percent-encoded in the URL (URLSearchParams); it is one value and never adds parameters."
+  },
+  "burc": {
+   "enum": [
+    "koc",
+    "boga",
+    "ikizler",
+    "yengec",
+    "aslan",
+    "basak",
+    "terazi",
+    "akrep",
+    "yay",
+    "oglak",
+    "kova",
+    "balik"
+   ]
+  },
+  "renk": {
+   "enum": [
+    "siyah",
+    "beyaz",
+    "gri",
+    "kirmizi",
+    "pembe",
+    "sari",
+    "yesil",
+    "turkuaz",
+    "mavi",
+    "mor"
+   ]
+  }
+ },
+ "patternProperties": {
+  "^utm_[a-z]+$": {
+   "type": "string",
+   "maxLength": 100
+  }
+ },
+ "additionalProperties": false,
+ "anyOf": [
+  {
+   "required": [
+    "yap"
+   ]
+  },
+  {
+   "required": [
+    "taslar"
+   ]
+  },
+  {
+   "required": [
+    "cap"
+   ]
+  },
+  {
+   "required": [
+    "desen"
+   ]
+  },
+  {
+   "required": [
+    "olcu"
+   ]
+  },
+  {
+   "required": [
+    "metal"
+   ]
+  },
+  {
+   "required": [
+    "mors"
+   ]
+  },
+  {
+   "required": [
+    "yazi"
+   ]
+  },
+  {
+   "required": [
+    "burc"
+   ]
+  },
+  {
+   "required": [
+    "renk"
+   ]
+  }
+ ],
+ "allOf": [
+  {
+   "if": {
+    "required": [
+     "mors"
+    ]
+   },
+   "then": {
+    "not": {
+     "anyOf": [
+      {
+       "required": [
+        "desen"
+       ]
+      },
+      {
+       "required": [
+        "cap"
+       ]
+      },
+      {
+       "required": [
+        "burc"
+       ]
+      },
+      {
+       "required": [
+        "renk"
+       ]
+      },
+      {
+       "required": [
+        "yazi"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
