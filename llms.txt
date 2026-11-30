@@ -1,0 +1,44 @@
+# MORYUNA Studio
+
+> MORYUNA Studio (https://tasarla.moryuna.com) is the free online design workshop of the MORYUNA jewelry brand, for bracelets and necklaces made of natural-stone beads (4, 6 or 8 mm), in Turkish, English, Spanish and German. A shopper picks stones, size, pattern and length and sees the piece in 3D. Orders are not open yet and every price shown is an estimate. Traditional associations of stones are presented as tradition, never as a property or an effect.
+
+An assistant can hand a person a ready design: compose a link from the grammar below and give it to them. The studio builds the design from the link itself, and the same link always gives the same design.
+
+## Design links
+- [Türkçe](https://tasarla.moryuna.com/tasarim-baglantisi/)
+- [English](https://tasarla.moryuna.com/en/design-links/)
+- [Español](https://tasarla.moryuna.com/es/enlaces-de-diseno/)
+- [Deutsch](https://tasarla.moryuna.com/de/design-links/)
+- [Catalog of stones, patterns, sizes and limits (JSON, version 1)](https://tasarla.moryuna.com/ai/catalog.json)
+- [Link grammar (JSON, version 1)](https://tasarla.moryuna.com/ai/design-protocol.json)
+
+## Link grammar
+Base address by language: tr: https://tasarla.moryuna.com/tr/ · en: https://tasarla.moryuna.com/en/ · es: https://tasarla.moryuna.com/es/ · de: https://tasarla.moryuna.com/de/. Add `?name=value&name=value`. Values are plain words or numbers; case, accents and hyphens do not matter. Names are Turkish (English aliases work).
+
+- `yap` (kind): bracelet | necklace (any word of kinds[].words in catalog.json). Example: `?yap=kolye`
+- `taslar` (stones): 1 to 4 stones, comma separated; each is a stone id or any name or alias in catalog.json (stones[].aliases). Example: `?taslar=oniks,kaplan-gozu`
+- `cap` (mm): bead size in mm: 4 | 6 | 8. Example: `?cap=8`
+- `desen` (pattern): a pattern id or any plain word of patterns[] in catalog.json (sade, simetrik, mixed, symmetric ...). Example: `?desen=simetrik`
+- `olcu` (length): length in cm, snapped to the nearest size the studio offers: bracelet 15, 16, 17, 18, 19, 20; necklace 40, 45, 50, 55, 60. Example: `?olcu=18`
+- `metal` (): gold | silver (any word of metals[].words): the tone of the discs and the clasp. Example: `?metal=altin`
+- `mors` (morse): a message of at most 40 characters, written in Morse beads (dot = small bead, dash = large bead); not combined with desen, cap, burc, renk or yazi. Example: `?mors=ANNE`
+- `yazi` (engrave): a name or date of at most 60 characters for the round silver engraving disc added at the front; text that does not fit the disc is never cut: the studio opens the disc's card with the whole text and the reason. Example: `?yazi=Elif`
+- `burc` (sign): a zodiac sign name (signs[] in catalog.json): the design uses that sign's traditional stones (tradition, not a claim of any effect). Example: `?burc=yengec`
+- `renk` (colour, color): a colour family (colours[] in catalog.json). Example: `?renk=mavi`
+
+A value that is not understood is not applied and the studio says so in one quiet line. Theme priority: taslar, then burc, then renk. `mors` is not combined with desen, cap, burc, renk or yazi.
+
+Stones (ids; names in four languages are in the catalog): agate, amethyst, black-tourmaline, carnelian, citrine, garnet, hematite, jade, labradorite, lapis, larvikite, malachite, moonstone, onyx, opal, pearl, pink-opal, tiger-eye, turquoise, unakite.
+Patterns: mirror-focal, rhythm, ombre, cluster, accent, blend, station, symmetry, alternation, graduated, size-alternation, color-progression.
+
+## Examples
+- https://tasarla.moryuna.com/en/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8
+- https://tasarla.moryuna.com/en/?yap=kolye&mors=ANNE
+- https://tasarla.moryuna.com/en/?yap=kolye&burc=yengec
+- https://tasarla.moryuna.com/en/?yap=bileklik&taslar=ametist&yazi=Elif
+- https://tasarla.moryuna.com/en/?yap=bileklik&renk=mavi&desen=sade&olcu=17
+- https://tasarla.moryuna.com/en/?yap=bileklik&taslar=turkuaz,aytasi,inci&desen=simetrik&metal=gumus&olcu=18
+
+## The brand
+- [MORYUNA store](https://moryuna.com)
+- [What is MORYUNA?](https://moryuna.com/pages/moryuna-nedir)

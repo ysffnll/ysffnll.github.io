@@ -1,0 +1,268 @@
+{
+ "protocol": "moryuna-design-link",
+ "version": 1,
+ "description": "A link that opens MORYUNA Studio on a ready bead-jewelry design. The studio builds the design itself from the query parameters, so no design data travels in the link.",
+ "baseUrls": {
+  "tr": "https://tasarla.moryuna.com/tr/",
+  "en": "https://tasarla.moryuna.com/en/",
+  "es": "https://tasarla.moryuna.com/es/",
+  "de": "https://tasarla.moryuna.com/de/"
+ },
+ "howTo": "Take the base URL of the language the person speaks and add ?name=value&name=value. Values are plain words (case, accents and separators are ignored) or numbers. Percent-encode spaces and non-ASCII characters.",
+ "params": {
+  "yap": {
+   "aliases": [
+    "kind"
+   ],
+   "type": "kind",
+   "values": "bracelet | necklace (any word of kinds[].words in catalog.json)",
+   "default": "bracelet (necklace when olcu is 30 or more and yap is absent)",
+   "example": "?yap=kolye"
+  },
+  "taslar": {
+   "aliases": [
+    "stones"
+   ],
+   "type": "list",
+   "values": "1 to 4 stones, comma separated; each is a stone id or any name or alias in catalog.json (stones[].aliases)",
+   "example": "?taslar=oniks,kaplan-gozu"
+  },
+  "cap": {
+   "aliases": [
+    "mm"
+   ],
+   "type": "number",
+   "values": "bead size in mm: 4 | 6 | 8",
+   "default": "the generator picks (6 mm for chosen stones)",
+   "example": "?cap=8"
+  },
+  "desen": {
+   "aliases": [
+    "pattern"
+   ],
+   "type": "pattern",
+   "values": "a pattern id or any plain word of patterns[] in catalog.json (sade, simetrik, mixed, symmetric ...)",
+   "default": "the generator's best",
+   "example": "?desen=simetrik"
+  },
+  "olcu": {
+   "aliases": [
+    "length"
+   ],
+   "type": "number",
+   "values": "length in cm, snapped to the nearest size the studio offers: bracelet 15, 16, 17, 18, 19, 20; necklace 40, 45, 50, 55, 60",
+   "default": "17 cm bracelet, 45 cm necklace",
+   "example": "?olcu=18"
+  },
+  "metal": {
+   "aliases": [],
+   "type": "metal",
+   "values": "gold | silver (any word of metals[].words): the tone of the discs and the clasp",
+   "default": "the generator picks",
+   "example": "?metal=altin"
+  },
+  "mors": {
+   "aliases": [
+    "morse"
+   ],
+   "type": "text",
+   "values": "a message of at most 40 characters, written in Morse beads (dot = small bead, dash = large bead); not combined with desen, cap, burc, renk or yazi",
+   "example": "?mors=ANNE"
+  },
+  "yazi": {
+   "aliases": [
+    "engrave"
+   ],
+   "type": "text",
+   "values": "a name or date of at most 60 characters for the round silver engraving disc added at the front; text that does not fit the disc is never cut: the studio opens the disc's card with the whole text and the reason",
+   "example": "?yazi=Elif"
+  },
+  "burc": {
+   "aliases": [
+    "sign"
+   ],
+   "type": "sign",
+   "values": "a zodiac sign name (signs[] in catalog.json): the design uses that sign's traditional stones (tradition, not a claim of any effect)",
+   "example": "?burc=yengec"
+  },
+  "renk": {
+   "aliases": [
+    "colour",
+    "color"
+   ],
+   "type": "colour",
+   "values": "a colour family (colours[] in catalog.json)",
+   "example": "?renk=mavi"
+  }
+ },
+ "rules": [
+  "Parameter names and values are compared without case, accents or separators; the English alias of a name works too.",
+  "The same link always gives the same design (a fixed seed). A link never needs more than the parameters above.",
+  "Theme priority: taslar, then burc, then renk. Without any of them the design is built on the stones of the studio's first-screen model.",
+  "A value that is not understood, or does not fit with another, is not applied; the studio says so in one quiet line and builds the rest. There is never an error page.",
+  "After the design opens the address is cleaned (the parameters are removed), so a reload starts normally. A #d= share link in the same address wins.",
+  "Orders are not open yet and every price shown is an estimate."
+ ],
+ "kinds": {
+  "bracelet": {
+   "words": [
+    "bileklik",
+    "bracelet",
+    "armband",
+    "pulsera",
+    "brazalete",
+    "armkette"
+   ],
+   "lengthsCm": {
+    "options": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "min": 10,
+    "max": 25,
+    "default": 17
+   }
+  },
+  "necklace": {
+   "words": [
+    "kolye",
+    "necklace",
+    "halskette",
+    "kette",
+    "collar",
+    "colgante",
+    "gargantilla"
+   ],
+   "lengthsCm": {
+    "options": [
+     40,
+     45,
+     50,
+     55,
+     60
+    ],
+    "min": 30,
+    "max": 80,
+    "default": 45
+   }
+  }
+ },
+ "metals": {
+  "gold": {
+   "words": [
+    "altin",
+    "altın",
+    "gold",
+    "golden",
+    "oro",
+    "dorado"
+   ]
+  },
+  "silver": {
+   "words": [
+    "gumus",
+    "gümüş",
+    "silver",
+    "plata",
+    "plateado",
+    "silber"
+   ]
+  }
+ },
+ "beadSizesMm": [
+  4,
+  6,
+  8
+ ],
+ "maxStones": 4,
+ "limits": {
+  "morseChars": 40,
+  "engraveChars": 60
+ },
+ "examples": [
+  {
+   "id": "onyx-tigers-eye",
+   "query": "?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8"
+   }
+  },
+  {
+   "id": "morse-anne",
+   "query": "?yap=kolye&mors=ANNE",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&mors=ANNE",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&mors=ANNE",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&mors=ANNE",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&mors=ANNE"
+   }
+  },
+  {
+   "id": "cancer",
+   "query": "?yap=kolye&burc=yengec",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&burc=yengec",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&burc=yengec",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&burc=yengec",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&burc=yengec"
+   }
+  },
+  {
+   "id": "engraved-elif",
+   "query": "?yap=bileklik&taslar=ametist&yazi=Elif",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=ametist&yazi=Elif",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=ametist&yazi=Elif",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=ametist&yazi=Elif",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=ametist&yazi=Elif"
+   }
+  },
+  {
+   "id": "blue-simple",
+   "query": "?yap=bileklik&renk=mavi&desen=sade&olcu=17",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&renk=mavi&desen=sade&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&renk=mavi&desen=sade&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&renk=mavi&desen=sade&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&renk=mavi&desen=sade&olcu=17"
+   }
+  },
+  {
+   "id": "three-silver",
+   "query": "?yap=bileklik&taslar=turkuaz,aytasi,inci&desen=simetrik&metal=gumus&olcu=18",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=turkuaz,aytasi,inci&desen=simetrik&metal=gumus&olcu=18",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=turkuaz,aytasi,inci&desen=simetrik&metal=gumus&olcu=18",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=turkuaz,aytasi,inci&desen=simetrik&metal=gumus&olcu=18",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=turkuaz,aytasi,inci&desen=simetrik&metal=gumus&olcu=18"
+   }
+  },
+  {
+   "id": "lapis-morse-gold",
+   "query": "?yap=bileklik&taslar=lapis&mors=SEVGI&metal=altin",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=lapis&mors=SEVGI&metal=altin",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=lapis&mors=SEVGI&metal=altin",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=lapis&mors=SEVGI&metal=altin",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=lapis&mors=SEVGI&metal=altin"
+   }
+  },
+  {
+   "id": "garnet-rhythm",
+   "query": "?yap=kolye&taslar=garnet&cap=6&desen=ritim&olcu=45",
+   "urls": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=garnet&cap=6&desen=ritim&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=garnet&cap=6&desen=ritim&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=garnet&cap=6&desen=ritim&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=garnet&cap=6&desen=ritim&olcu=45"
+   }
+  }
+ ]
+}

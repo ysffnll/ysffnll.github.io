@@ -1,0 +1,2393 @@
+{
+ "catalog": "moryuna-studio-catalog",
+ "version": 1,
+ "protocolUrl": "https://tasarla.moryuna.com/ai/design-protocol.json",
+ "baseUrls": {
+  "tr": "https://tasarla.moryuna.com/tr/",
+  "en": "https://tasarla.moryuna.com/en/",
+  "es": "https://tasarla.moryuna.com/es/",
+  "de": "https://tasarla.moryuna.com/de/"
+ },
+ "guidePages": {
+  "tr": "https://tasarla.moryuna.com/tasarim-baglantisi/",
+  "en": "https://tasarla.moryuna.com/en/design-links/",
+  "es": "https://tasarla.moryuna.com/es/enlaces-de-diseno/",
+  "de": "https://tasarla.moryuna.com/de/design-links/"
+ },
+ "ordersOpen": false,
+ "priceNote": "Orders are not open yet; prices are estimates.",
+ "stones": [
+  {
+   "id": "agate",
+   "names": {
+    "tr": "Akik",
+    "en": "Agate",
+    "es": "Ágata",
+    "de": "Achat"
+   },
+   "aliases": [
+    "agate",
+    "Akik",
+    "akik",
+    "damar akik",
+    "Agate",
+    "Ágata",
+    "Achat"
+   ],
+   "colourFamily": "amber",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "gemini",
+      "names": {
+       "tr": "İkizler",
+       "en": "Gemini",
+       "es": "Géminis",
+       "de": "Zwillinge"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "mercury",
+      "names": {
+       "tr": "Merkür",
+       "en": "Mercury",
+       "es": "Mercurio",
+       "de": "Merkur"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "amethyst",
+   "names": {
+    "tr": "Ametist",
+    "en": "Amethyst",
+    "es": "Amatista",
+    "de": "Amethyst"
+   },
+   "aliases": [
+    "amethyst",
+    "Ametist",
+    "mor kuvars",
+    "ametist",
+    "purple quartz",
+    "Amethyst",
+    "Amatista"
+   ],
+   "colourFamily": "violet",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "pisces",
+      "names": {
+       "tr": "Balık",
+       "en": "Pisces",
+       "es": "Piscis",
+       "de": "Fische"
+      }
+     },
+     {
+      "id": "aquarius",
+      "names": {
+       "tr": "Kova",
+       "en": "Aquarius",
+       "es": "Acuario",
+       "de": "Wassermann"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "air",
+      "names": {
+       "tr": "Hava",
+       "en": "Air",
+       "es": "Aire",
+       "de": "Luft"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "jupiter",
+      "names": {
+       "tr": "Jüpiter",
+       "en": "Jupiter",
+       "es": "Júpiter",
+       "de": "Jupiter"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "february",
+      "names": {
+       "tr": "Şubat",
+       "en": "February",
+       "es": "Febrero",
+       "de": "Februar"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "black-tourmaline",
+   "names": {
+    "tr": "Siyah turmalin",
+    "en": "Black tourmaline",
+    "es": "Turmalina negra",
+    "de": "Schwarzer Turmalin"
+   },
+   "aliases": [
+    "black-tourmaline",
+    "Siyah turmalin",
+    "black tourmaline",
+    "şörl",
+    "schorl",
+    "turmalin",
+    "siyah turmalin",
+    "Black tourmaline",
+    "Turmalina negra",
+    "Schwarzer Turmalin"
+   ],
+   "colourFamily": "dark",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "capricorn",
+      "names": {
+       "tr": "Oğlak",
+       "en": "Capricorn",
+       "es": "Capricornio",
+       "de": "Steinbock"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "saturn",
+      "names": {
+       "tr": "Satürn",
+       "en": "Saturn",
+       "es": "Saturno",
+       "de": "Saturn"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "october",
+      "names": {
+       "tr": "Ekim",
+       "en": "October",
+       "es": "Octubre",
+       "de": "Oktober"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "carnelian",
+   "names": {
+    "tr": "Karneol",
+    "en": "Carnelian",
+    "es": "Cornalina",
+    "de": "Karneol"
+   },
+   "aliases": [
+    "carnelian",
+    "Karneol",
+    "karneol",
+    "karnelyan",
+    "cornelian",
+    "Carnelian",
+    "Cornalina"
+   ],
+   "colourFamily": "red",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "leo",
+      "names": {
+       "tr": "Aslan",
+       "en": "Leo",
+       "es": "Leo",
+       "de": "Löwe"
+      }
+     },
+     {
+      "id": "aries",
+      "names": {
+       "tr": "Koç",
+       "en": "Aries",
+       "es": "Aries",
+       "de": "Widder"
+      }
+     },
+     {
+      "id": "virgo",
+      "names": {
+       "tr": "Başak",
+       "en": "Virgo",
+       "es": "Virgo",
+       "de": "Jungfrau"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "fire",
+      "names": {
+       "tr": "Ateş",
+       "en": "Fire",
+       "es": "Fuego",
+       "de": "Feuer"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "mars",
+      "names": {
+       "tr": "Mars",
+       "en": "Mars",
+       "es": "Marte",
+       "de": "Mars"
+      }
+     },
+     {
+      "id": "sun",
+      "names": {
+       "tr": "Güneş",
+       "en": "Sun",
+       "es": "Sol",
+       "de": "Sonne"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "july",
+      "names": {
+       "tr": "Temmuz",
+       "en": "July",
+       "es": "Julio",
+       "de": "Juli"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "citrine",
+   "names": {
+    "tr": "Sitrin",
+    "en": "Citrine",
+    "es": "Citrino",
+    "de": "Citrin"
+   },
+   "aliases": [
+    "citrine",
+    "Sitrin",
+    "sitrin",
+    "sarı kuvars",
+    "Citrine",
+    "Citrino",
+    "Citrin"
+   ],
+   "colourFamily": "amber",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "leo",
+      "names": {
+       "tr": "Aslan",
+       "en": "Leo",
+       "es": "Leo",
+       "de": "Löwe"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "fire",
+      "names": {
+       "tr": "Ateş",
+       "en": "Fire",
+       "es": "Fuego",
+       "de": "Feuer"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "sun",
+      "names": {
+       "tr": "Güneş",
+       "en": "Sun",
+       "es": "Sol",
+       "de": "Sonne"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "november",
+      "names": {
+       "tr": "Kasım",
+       "en": "November",
+       "es": "Noviembre",
+       "de": "November"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "garnet",
+   "names": {
+    "tr": "Granat",
+    "en": "Garnet",
+    "es": "Granate",
+    "de": "Granat"
+   },
+   "aliases": [
+    "garnet",
+    "Granat",
+    "lal",
+    "granat",
+    "almandin",
+    "red garnet",
+    "Garnet",
+    "Granate"
+   ],
+   "colourFamily": "red",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "capricorn",
+      "names": {
+       "tr": "Oğlak",
+       "en": "Capricorn",
+       "es": "Capricornio",
+       "de": "Steinbock"
+      }
+     },
+     {
+      "id": "aquarius",
+      "names": {
+       "tr": "Kova",
+       "en": "Aquarius",
+       "es": "Acuario",
+       "de": "Wassermann"
+      }
+     },
+     {
+      "id": "aries",
+      "names": {
+       "tr": "Koç",
+       "en": "Aries",
+       "es": "Aries",
+       "de": "Widder"
+      }
+     },
+     {
+      "id": "scorpius",
+      "names": {
+       "tr": "Akrep",
+       "en": "Scorpio",
+       "es": "Escorpio",
+       "de": "Skorpion"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "fire",
+      "names": {
+       "tr": "Ateş",
+       "en": "Fire",
+       "es": "Fuego",
+       "de": "Feuer"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "mars",
+      "names": {
+       "tr": "Mars",
+       "en": "Mars",
+       "es": "Marte",
+       "de": "Mars"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "january",
+      "names": {
+       "tr": "Ocak",
+       "en": "January",
+       "es": "Enero",
+       "de": "Januar"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hematite",
+   "names": {
+    "tr": "Hematit",
+    "en": "Hematite",
+    "es": "Hematita",
+    "de": "Hämatit"
+   },
+   "aliases": [
+    "hematite",
+    "Hematit",
+    "hematit",
+    "Hematite",
+    "Hematita",
+    "Hämatit"
+   ],
+   "colourFamily": "gray",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "aries",
+      "names": {
+       "tr": "Koç",
+       "en": "Aries",
+       "es": "Aries",
+       "de": "Widder"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "mars",
+      "names": {
+       "tr": "Mars",
+       "en": "Mars",
+       "es": "Marte",
+       "de": "Mars"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "jade",
+   "names": {
+    "tr": "Yeşim",
+    "en": "Jade",
+    "es": "Jade",
+    "de": "Jade"
+   },
+   "aliases": [
+    "jade",
+    "Yeşim",
+    "yesim",
+    "nefrit",
+    "jadeit",
+    "yeşim",
+    "nephrite",
+    "jadeite",
+    "Jade"
+   ],
+   "colourFamily": "green",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "taurus",
+      "names": {
+       "tr": "Boğa",
+       "en": "Taurus",
+       "es": "Tauro",
+       "de": "Stier"
+      }
+     },
+     {
+      "id": "libra",
+      "names": {
+       "tr": "Terazi",
+       "en": "Libra",
+       "es": "Libra",
+       "de": "Waage"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "venus",
+      "names": {
+       "tr": "Venüs",
+       "en": "Venus",
+       "es": "Venus",
+       "de": "Venus"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "labradorite",
+   "names": {
+    "tr": "Labradorit",
+    "en": "Labradorite",
+    "es": "Labradorita",
+    "de": "Labradorit"
+   },
+   "aliases": [
+    "labradorite",
+    "Labradorit",
+    "labradorit",
+    "spektrolit",
+    "spectrolite",
+    "Labradorite",
+    "Labradorita"
+   ],
+   "colourFamily": "blue",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "scorpius",
+      "names": {
+       "tr": "Akrep",
+       "en": "Scorpio",
+       "es": "Escorpio",
+       "de": "Skorpion"
+      }
+     },
+     {
+      "id": "leo",
+      "names": {
+       "tr": "Aslan",
+       "en": "Leo",
+       "es": "Leo",
+       "de": "Löwe"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "water",
+      "names": {
+       "tr": "Su",
+       "en": "Water",
+       "es": "Agua",
+       "de": "Wasser"
+      }
+     },
+     {
+      "id": "air",
+      "names": {
+       "tr": "Hava",
+       "en": "Air",
+       "es": "Aire",
+       "de": "Luft"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "uranus",
+      "names": {
+       "tr": "Uranüs",
+       "en": "Uranus",
+       "es": "Urano",
+       "de": "Uranus"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lapis",
+   "names": {
+    "tr": "Lapis",
+    "en": "Lapis lazuli",
+    "es": "Lapislázuli",
+    "de": "Lapislazuli"
+   },
+   "aliases": [
+    "lapis",
+    "Lapis",
+    "lapis lazuli",
+    "lacivert taşı",
+    "lazurit",
+    "Lapis lazuli",
+    "Lapislázuli",
+    "Lapislazuli"
+   ],
+   "colourFamily": "blue",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "sagittarius",
+      "names": {
+       "tr": "Yay",
+       "en": "Sagittarius",
+       "es": "Sagitario",
+       "de": "Schütze"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "air",
+      "names": {
+       "tr": "Hava",
+       "en": "Air",
+       "es": "Aire",
+       "de": "Luft"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "jupiter",
+      "names": {
+       "tr": "Jüpiter",
+       "en": "Jupiter",
+       "es": "Júpiter",
+       "de": "Jupiter"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "september",
+      "names": {
+       "tr": "Eylül",
+       "en": "September",
+       "es": "Septiembre",
+       "de": "September"
+      }
+     },
+     {
+      "id": "december",
+      "names": {
+       "tr": "Aralık",
+       "en": "December",
+       "es": "Diciembre",
+       "de": "Dezember"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "larvikite",
+   "names": {
+    "tr": "Larvikit",
+    "en": "Larvikite",
+    "es": "Larvikita",
+    "de": "Larvikit"
+   },
+   "aliases": [
+    "larvikite",
+    "Larvikit",
+    "larvikit",
+    "Larvikite",
+    "Larvikita"
+   ],
+   "colourFamily": "gray",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "aquarius",
+      "names": {
+       "tr": "Kova",
+       "en": "Aquarius",
+       "es": "Acuario",
+       "de": "Wassermann"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "water",
+      "names": {
+       "tr": "Su",
+       "en": "Water",
+       "es": "Agua",
+       "de": "Wasser"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "malachite",
+   "names": {
+    "tr": "Malakit",
+    "en": "Malachite",
+    "es": "Malaquita",
+    "de": "Malachit"
+   },
+   "aliases": [
+    "malachite",
+    "Malakit",
+    "malakit",
+    "Malachite",
+    "Malaquita",
+    "Malachit"
+   ],
+   "colourFamily": "green",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "scorpius",
+      "names": {
+       "tr": "Akrep",
+       "en": "Scorpio",
+       "es": "Escorpio",
+       "de": "Skorpion"
+      }
+     },
+     {
+      "id": "taurus",
+      "names": {
+       "tr": "Boğa",
+       "en": "Taurus",
+       "es": "Tauro",
+       "de": "Stier"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "venus",
+      "names": {
+       "tr": "Venüs",
+       "en": "Venus",
+       "es": "Venus",
+       "de": "Venus"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "moonstone",
+   "names": {
+    "tr": "Aytaşı",
+    "en": "Moonstone",
+    "es": "Piedra lunar",
+    "de": "Mondstein"
+   },
+   "aliases": [
+    "moonstone",
+    "Aytaşı",
+    "ay taşı",
+    "aytasi",
+    "aytaşı",
+    "adulyar",
+    "Moonstone",
+    "Piedra lunar",
+    "Mondstein"
+   ],
+   "colourFamily": "light",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "cancer",
+      "names": {
+       "tr": "Yengeç",
+       "en": "Cancer",
+       "es": "Cáncer",
+       "de": "Krebs"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "water",
+      "names": {
+       "tr": "Su",
+       "en": "Water",
+       "es": "Agua",
+       "de": "Wasser"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "moon",
+      "names": {
+       "tr": "Ay",
+       "en": "Moon",
+       "es": "Luna",
+       "de": "Mond"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "june",
+      "names": {
+       "tr": "Haziran",
+       "en": "June",
+       "es": "Junio",
+       "de": "Juni"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "onyx",
+   "names": {
+    "tr": "Oniks",
+    "en": "Onyx",
+    "es": "Ónix",
+    "de": "Onyx"
+   },
+   "aliases": [
+    "onyx",
+    "Oniks",
+    "oniks",
+    "black onyx",
+    "siyah oniks",
+    "Onyx",
+    "Ónix"
+   ],
+   "colourFamily": "dark",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "capricorn",
+      "names": {
+       "tr": "Oğlak",
+       "en": "Capricorn",
+       "es": "Capricornio",
+       "de": "Steinbock"
+      }
+     },
+     {
+      "id": "leo",
+      "names": {
+       "tr": "Aslan",
+       "en": "Leo",
+       "es": "Leo",
+       "de": "Löwe"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "saturn",
+      "names": {
+       "tr": "Satürn",
+       "en": "Saturn",
+       "es": "Saturno",
+       "de": "Saturn"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "july",
+      "names": {
+       "tr": "Temmuz",
+       "en": "July",
+       "es": "Julio",
+       "de": "Juli"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "opal",
+   "names": {
+    "tr": "Opal",
+    "en": "Opal",
+    "es": "Ópalo",
+    "de": "Opal"
+   },
+   "aliases": [
+    "opal",
+    "Opal",
+    "beyaz opal",
+    "değerli opal",
+    "precious opal",
+    "Ópalo"
+   ],
+   "colourFamily": "light",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "cancer",
+      "names": {
+       "tr": "Yengeç",
+       "en": "Cancer",
+       "es": "Cáncer",
+       "de": "Krebs"
+      }
+     },
+     {
+      "id": "libra",
+      "names": {
+       "tr": "Terazi",
+       "en": "Libra",
+       "es": "Libra",
+       "de": "Waage"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "water",
+      "names": {
+       "tr": "Su",
+       "en": "Water",
+       "es": "Agua",
+       "de": "Wasser"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "moon",
+      "names": {
+       "tr": "Ay",
+       "en": "Moon",
+       "es": "Luna",
+       "de": "Mond"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "october",
+      "names": {
+       "tr": "Ekim",
+       "en": "October",
+       "es": "Octubre",
+       "de": "Oktober"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pearl",
+   "names": {
+    "tr": "İnci",
+    "en": "Pearl",
+    "es": "Perla",
+    "de": "Perle"
+   },
+   "aliases": [
+    "pearl",
+    "İnci",
+    "inci",
+    "kültür incisi",
+    "cultured pearl",
+    "Pearl",
+    "Perla",
+    "Perle"
+   ],
+   "colourFamily": "light",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "cancer",
+      "names": {
+       "tr": "Yengeç",
+       "en": "Cancer",
+       "es": "Cáncer",
+       "de": "Krebs"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "water",
+      "names": {
+       "tr": "Su",
+       "en": "Water",
+       "es": "Agua",
+       "de": "Wasser"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "moon",
+      "names": {
+       "tr": "Ay",
+       "en": "Moon",
+       "es": "Luna",
+       "de": "Mond"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "june",
+      "names": {
+       "tr": "Haziran",
+       "en": "June",
+       "es": "Junio",
+       "de": "Juni"
+      }
+     },
+     {
+      "id": "november",
+      "names": {
+       "tr": "Kasım",
+       "en": "November",
+       "es": "Noviembre",
+       "de": "November"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pink-opal",
+   "names": {
+    "tr": "Pembe opal",
+    "en": "Pink opal",
+    "es": "Ópalo rosa",
+    "de": "Rosa Opal"
+   },
+   "aliases": [
+    "pink-opal",
+    "Pembe opal",
+    "pink opal",
+    "pembe opal",
+    "Pink opal",
+    "Ópalo rosa",
+    "Rosa Opal"
+   ],
+   "colourFamily": "pink",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects."
+   }
+  },
+  {
+   "id": "tiger-eye",
+   "names": {
+    "tr": "Kaplan gözü",
+    "en": "Tiger’s eye",
+    "es": "Ojo de tigre",
+    "de": "Tigerauge"
+   },
+   "aliases": [
+    "tiger-eye",
+    "Kaplan gözü",
+    "tiger eye",
+    "tiger's eye",
+    "kaplangözü",
+    "kaplangozu",
+    "kaplan gözü",
+    "Tiger’s eye",
+    "Ojo de tigre",
+    "Tigerauge"
+   ],
+   "colourFamily": "amber",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "leo",
+      "names": {
+       "tr": "Aslan",
+       "en": "Leo",
+       "es": "Leo",
+       "de": "Löwe"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "fire",
+      "names": {
+       "tr": "Ateş",
+       "en": "Fire",
+       "es": "Fuego",
+       "de": "Feuer"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "sun",
+      "names": {
+       "tr": "Güneş",
+       "en": "Sun",
+       "es": "Sol",
+       "de": "Sonne"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turquoise",
+   "names": {
+    "tr": "Turkuaz",
+    "en": "Turquoise",
+    "es": "Turquesa",
+    "de": "Türkis"
+   },
+   "aliases": [
+    "turquoise",
+    "Turkuaz",
+    "firuze",
+    "turkuaz",
+    "feruze",
+    "Turquoise",
+    "Turquesa",
+    "Türkis"
+   ],
+   "colourFamily": "cyan",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "sagittarius",
+      "names": {
+       "tr": "Yay",
+       "en": "Sagittarius",
+       "es": "Sagitario",
+       "de": "Schütze"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     },
+     {
+      "id": "air",
+      "names": {
+       "tr": "Hava",
+       "en": "Air",
+       "es": "Aire",
+       "de": "Luft"
+      }
+     },
+     {
+      "id": "water",
+      "names": {
+       "tr": "Su",
+       "en": "Water",
+       "es": "Agua",
+       "de": "Wasser"
+      }
+     }
+    ],
+    "planet": [
+     {
+      "id": "venus",
+      "names": {
+       "tr": "Venüs",
+       "en": "Venus",
+       "es": "Venus",
+       "de": "Venus"
+      }
+     }
+    ],
+    "birthMonth": [
+     {
+      "id": "december",
+      "names": {
+       "tr": "Aralık",
+       "en": "December",
+       "es": "Diciembre",
+       "de": "Dezember"
+      }
+     },
+     {
+      "id": "june",
+      "names": {
+       "tr": "Haziran",
+       "en": "June",
+       "es": "Junio",
+       "de": "Juni"
+      }
+     },
+     {
+      "id": "july",
+      "names": {
+       "tr": "Temmuz",
+       "en": "July",
+       "es": "Julio",
+       "de": "Juli"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "unakite",
+   "names": {
+    "tr": "Unakit",
+    "en": "Unakite",
+    "es": "Unakita",
+    "de": "Unakit"
+   },
+   "aliases": [
+    "unakite",
+    "Unakit",
+    "unakit",
+    "Unakite",
+    "Unakita"
+   ],
+   "colourFamily": "green",
+   "beadSizesMm": [
+    4,
+    6,
+    8
+   ],
+   "tradition": {
+    "kind": "tradition",
+    "note": "Traditional associations, not properties or effects.",
+    "zodiac": [
+     {
+      "id": "scorpius",
+      "names": {
+       "tr": "Akrep",
+       "en": "Scorpio",
+       "es": "Escorpio",
+       "de": "Skorpion"
+      }
+     }
+    ],
+    "element": [
+     {
+      "id": "earth",
+      "names": {
+       "tr": "Toprak",
+       "en": "Earth",
+       "es": "Tierra",
+       "de": "Erde"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "patterns": [
+  {
+   "id": "mirror-focal",
+   "names": {
+    "tr": "Ayna merkez",
+    "en": "Symmetric center",
+    "es": "Centro simétrico",
+    "de": "Symmetrische Mitte"
+   },
+   "words": {
+    "tr": "orta taşı farklı",
+    "en": "center stone differs",
+    "es": "piedra central distinta",
+    "de": "besonderer Mittelstein"
+   },
+   "plainWords": [
+    "ayna",
+    "ortastasli",
+    "center",
+    "centre",
+    "centro",
+    "mitte"
+   ],
+   "needsSeveralStones": false
+  },
+  {
+   "id": "rhythm",
+   "names": {
+    "tr": "Ritim",
+    "en": "Rhythm",
+    "es": "Ritmo",
+    "de": "Rhythmus"
+   },
+   "words": {
+    "tr": "diskli",
+    "en": "with discs",
+    "es": "con discos",
+    "de": "mit Scheiben"
+   },
+   "plainWords": [
+    "ritimli",
+    "ritmo",
+    "rhythmic",
+    "rhythmisch"
+   ],
+   "needsSeveralStones": false
+  },
+  {
+   "id": "ombre",
+   "names": {
+    "tr": "Geçiş",
+    "en": "Gradient",
+    "es": "Degradado",
+    "de": "Farbverlauf"
+   },
+   "words": {
+    "tr": "renk geçişli",
+    "en": "color gradient",
+    "es": "degradado de color",
+    "de": "Farbverlauf"
+   },
+   "plainWords": [
+    "gecis",
+    "gradient",
+    "degrade",
+    "degradado",
+    "farbverlauf"
+   ],
+   "needsSeveralStones": true
+  },
+  {
+   "id": "cluster",
+   "names": {
+    "tr": "Küme",
+    "en": "Cluster",
+    "es": "Racimo",
+    "de": "Gruppen"
+   },
+   "words": {
+    "tr": "üçlü gruplu",
+    "en": "in groups of three",
+    "es": "en grupos de tres",
+    "de": "in Dreiergruppen"
+   },
+   "plainWords": [
+    "kumeli",
+    "grouped",
+    "agrupado",
+    "gruppiert"
+   ],
+   "needsSeveralStones": true
+  },
+  {
+   "id": "accent",
+   "names": {
+    "tr": "Tek renk + vurgu",
+    "en": "One color + accent",
+    "es": "Un color + acento",
+    "de": "Eine Farbe + Akzent"
+   },
+   "words": {
+    "tr": "sade",
+    "en": "simple",
+    "es": "sencillo",
+    "de": "schlicht"
+   },
+   "plainWords": [
+    "sade",
+    "tek renk",
+    "tek",
+    "single",
+    "simple",
+    "plain",
+    "sencillo",
+    "sencilla",
+    "schlicht",
+    "einfach"
+   ],
+   "needsSeveralStones": false
+  },
+  {
+   "id": "blend",
+   "names": {
+    "tr": "Element karışımı",
+    "en": "Element mix",
+    "es": "Mezcla de elementos",
+    "de": "Elementmix"
+   },
+   "words": {
+    "tr": "iki tema karışık",
+    "en": "two themes mixed",
+    "es": "dos temas mezclados",
+    "de": "zwei Themen gemischt"
+   },
+   "plainWords": [
+    "karma",
+    "karisik",
+    "mixed",
+    "mix",
+    "mixto",
+    "gemischt",
+    "mischung"
+   ],
+   "needsSeveralStones": true
+  },
+  {
+   "id": "station",
+   "names": {
+    "tr": "İstasyon",
+    "en": "Stations",
+    "es": "Estaciones",
+    "de": "Steingruppen"
+   },
+   "words": {
+    "tr": "aralıklı",
+    "en": "spaced",
+    "es": "espaciado",
+    "de": "mit Abständen"
+   },
+   "plainWords": [
+    "istasyon",
+    "stations",
+    "estaciones",
+    "stationen"
+   ],
+   "needsSeveralStones": false
+  },
+  {
+   "id": "symmetry",
+   "names": {
+    "tr": "Simetri",
+    "en": "Symmetry",
+    "es": "Simetría",
+    "de": "Symmetrie"
+   },
+   "words": {
+    "tr": "simetrik",
+    "en": "symmetric",
+    "es": "simétrico",
+    "de": "symmetrisch"
+   },
+   "plainWords": [
+    "simetrik",
+    "symmetric",
+    "symmetrical",
+    "simetrico",
+    "simetria",
+    "symmetrisch",
+    "symmetrie"
+   ],
+   "needsSeveralStones": true
+  },
+  {
+   "id": "alternation",
+   "names": {
+    "tr": "Dönüşümlü",
+    "en": "Alternating",
+    "es": "Alternado",
+    "de": "Wechsel"
+   },
+   "words": {
+    "tr": "dönüşümlü",
+    "en": "alternating",
+    "es": "alternado",
+    "de": "abwechselnd"
+   },
+   "plainWords": [
+    "dönüşümlü",
+    "alternating",
+    "alternado",
+    "abwechselnd"
+   ],
+   "needsSeveralStones": true
+  },
+  {
+   "id": "graduated",
+   "names": {
+    "tr": "İrili ufaklı",
+    "en": "Graduated",
+    "es": "Graduado",
+    "de": "Größenverlauf"
+   },
+   "words": {
+    "tr": "irili ufaklı",
+    "en": "graduated sizes",
+    "es": "tamaños graduados",
+    "de": "abgestufte Größen"
+   },
+   "plainWords": [
+    "kademeli",
+    "graduado",
+    "abgestuft"
+   ],
+   "needsSeveralStones": false
+  },
+  {
+   "id": "size-alternation",
+   "names": {
+    "tr": "Büyük küçük",
+    "en": "Big and small",
+    "es": "Grande y pequeño",
+    "de": "Groß und klein"
+   },
+   "words": {
+    "tr": "büyük küçük",
+    "en": "big and small",
+    "es": "grande y pequeño",
+    "de": "groß und klein"
+   },
+   "plainWords": [],
+   "needsSeveralStones": false
+  },
+  {
+   "id": "color-progression",
+   "names": {
+    "tr": "Renk sırası",
+    "en": "Color order",
+    "es": "Orden de color",
+    "de": "Farbreihenfolge"
+   },
+   "words": {
+    "tr": "renk sıralı",
+    "en": "color ordered",
+    "es": "ordenado por color",
+    "de": "nach Farben geordnet"
+   },
+   "plainWords": [],
+   "needsSeveralStones": true
+  }
+ ],
+ "signs": [
+  {
+   "id": "aries",
+   "names": {
+    "tr": "Koç",
+    "en": "Aries",
+    "es": "Aries",
+    "de": "Widder"
+   }
+  },
+  {
+   "id": "taurus",
+   "names": {
+    "tr": "Boğa",
+    "en": "Taurus",
+    "es": "Tauro",
+    "de": "Stier"
+   }
+  },
+  {
+   "id": "gemini",
+   "names": {
+    "tr": "İkizler",
+    "en": "Gemini",
+    "es": "Géminis",
+    "de": "Zwillinge"
+   }
+  },
+  {
+   "id": "cancer",
+   "names": {
+    "tr": "Yengeç",
+    "en": "Cancer",
+    "es": "Cáncer",
+    "de": "Krebs"
+   }
+  },
+  {
+   "id": "leo",
+   "names": {
+    "tr": "Aslan",
+    "en": "Leo",
+    "es": "Leo",
+    "de": "Löwe"
+   }
+  },
+  {
+   "id": "virgo",
+   "names": {
+    "tr": "Başak",
+    "en": "Virgo",
+    "es": "Virgo",
+    "de": "Jungfrau"
+   }
+  },
+  {
+   "id": "libra",
+   "names": {
+    "tr": "Terazi",
+    "en": "Libra",
+    "es": "Libra",
+    "de": "Waage"
+   }
+  },
+  {
+   "id": "scorpius",
+   "names": {
+    "tr": "Akrep",
+    "en": "Scorpio",
+    "es": "Escorpio",
+    "de": "Skorpion"
+   }
+  },
+  {
+   "id": "sagittarius",
+   "names": {
+    "tr": "Yay",
+    "en": "Sagittarius",
+    "es": "Sagitario",
+    "de": "Schütze"
+   }
+  },
+  {
+   "id": "capricorn",
+   "names": {
+    "tr": "Oğlak",
+    "en": "Capricorn",
+    "es": "Capricornio",
+    "de": "Steinbock"
+   }
+  },
+  {
+   "id": "aquarius",
+   "names": {
+    "tr": "Kova",
+    "en": "Aquarius",
+    "es": "Acuario",
+    "de": "Wassermann"
+   }
+  },
+  {
+   "id": "pisces",
+   "names": {
+    "tr": "Balık",
+    "en": "Pisces",
+    "es": "Piscis",
+    "de": "Fische"
+   }
+  }
+ ],
+ "colours": [
+  {
+   "id": "dark",
+   "names": {
+    "tr": "Siyah",
+    "en": "Black",
+    "es": "Negro",
+    "de": "Schwarz"
+   },
+   "plainWords": [
+    "black",
+    "negro",
+    "schwarz",
+    "siyah"
+   ]
+  },
+  {
+   "id": "light",
+   "names": {
+    "tr": "Beyaz",
+    "en": "White",
+    "es": "Blanco",
+    "de": "Weiß"
+   },
+   "plainWords": [
+    "white",
+    "blanco",
+    "weiss",
+    "beyaz",
+    "cream",
+    "krem"
+   ]
+  },
+  {
+   "id": "gray",
+   "names": {
+    "tr": "Gri",
+    "en": "Gray",
+    "es": "Gris",
+    "de": "Grau"
+   },
+   "plainWords": [
+    "grey",
+    "gris",
+    "grau"
+   ]
+  },
+  {
+   "id": "red",
+   "names": {
+    "tr": "Kırmızı",
+    "en": "Red",
+    "es": "Rojo",
+    "de": "Rot"
+   },
+   "plainWords": [
+    "rojo",
+    "rot"
+   ]
+  },
+  {
+   "id": "pink",
+   "names": {
+    "tr": "Pembe",
+    "en": "Pink",
+    "es": "Rosa",
+    "de": "Rosa"
+   },
+   "plainWords": [
+    "rosa",
+    "rose",
+    "pembe"
+   ]
+  },
+  {
+   "id": "amber",
+   "names": {
+    "tr": "Sarı",
+    "en": "Yellow",
+    "es": "Amarillo",
+    "de": "Gelb"
+   },
+   "plainWords": [
+    "kahverengi",
+    "turuncu",
+    "brown",
+    "orange",
+    "marron",
+    "naranja",
+    "braun"
+   ]
+  },
+  {
+   "id": "green",
+   "names": {
+    "tr": "Yeşil",
+    "en": "Green",
+    "es": "Verde",
+    "de": "Grün"
+   },
+   "plainWords": [
+    "verde",
+    "grun",
+    "gruen"
+   ]
+  },
+  {
+   "id": "cyan",
+   "names": {
+    "tr": "Turkuaz",
+    "en": "Turquoise",
+    "es": "Turquesa",
+    "de": "Türkis"
+   },
+   "plainWords": [
+    "turquoise",
+    "turkuaz",
+    "turquesa",
+    "turkis",
+    "teal"
+   ]
+  },
+  {
+   "id": "blue",
+   "names": {
+    "tr": "Mavi",
+    "en": "Blue",
+    "es": "Azul",
+    "de": "Blau"
+   },
+   "plainWords": [
+    "azul",
+    "blau"
+   ]
+  },
+  {
+   "id": "violet",
+   "names": {
+    "tr": "Mor",
+    "en": "Purple",
+    "es": "Morado",
+    "de": "Violett"
+   },
+   "plainWords": [
+    "purple",
+    "lila",
+    "morado",
+    "violett",
+    "lilac"
+   ]
+  }
+ ],
+ "kinds": {
+  "bracelet": {
+   "words": [
+    "bileklik",
+    "bracelet",
+    "armband",
+    "pulsera",
+    "brazalete",
+    "armkette"
+   ],
+   "lengthsCm": {
+    "options": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "min": 10,
+    "max": 25,
+    "default": 17
+   }
+  },
+  "necklace": {
+   "words": [
+    "kolye",
+    "necklace",
+    "halskette",
+    "kette",
+    "collar",
+    "colgante",
+    "gargantilla"
+   ],
+   "lengthsCm": {
+    "options": [
+     40,
+     45,
+     50,
+     55,
+     60
+    ],
+    "min": 30,
+    "max": 80,
+    "default": 45
+   }
+  }
+ },
+ "metals": {
+  "gold": {
+   "words": [
+    "altin",
+    "altın",
+    "gold",
+    "golden",
+    "oro",
+    "dorado"
+   ]
+  },
+  "silver": {
+   "words": [
+    "gumus",
+    "gümüş",
+    "silver",
+    "plata",
+    "plateado",
+    "silber"
+   ]
+  }
+ },
+ "beadSizesMm": [
+  4,
+  6,
+  8
+ ],
+ "morse": {
+  "maxChars": 40,
+  "letters": {
+   "tr": [
+    "Ç",
+    "Ğ",
+    "İ",
+    "Ö",
+    "Ş",
+    "Ü"
+   ],
+   "de": [
+    "Ä",
+    "Ö",
+    "Ü",
+    "ß",
+    "ẞ"
+   ],
+   "es": [
+    "Ñ"
+   ],
+   "itu": [
+    "É"
+   ]
+  },
+  "note": "Dot = small bead, dash = large bead; ITU letters, digits and common signs, plus Turkish, German and Spanish letters."
+ },
+ "engraving": {
+  "maxCharsInLink": 60,
+  "discPartId": "engrave-disc-15-silver-v1",
+  "characters": [
+   " ",
+   "!",
+   "#",
+   "&",
+   "'",
+   "(",
+   ")",
+   "*",
+   "+",
+   ",",
+   "-",
+   ".",
+   "/",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   ":",
+   "?",
+   "@",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "h",
+   "i",
+   "j",
+   "k",
+   "l",
+   "m",
+   "n",
+   "o",
+   "p",
+   "q",
+   "r",
+   "s",
+   "t",
+   "u",
+   "v",
+   "w",
+   "x",
+   "y",
+   "z",
+   "¡",
+   "¿",
+   "À",
+   "Á",
+   "Â",
+   "Ä",
+   "Ç",
+   "È",
+   "É",
+   "Ê",
+   "Ë",
+   "Ì",
+   "Í",
+   "Î",
+   "Ï",
+   "Ñ",
+   "Ò",
+   "Ó",
+   "Ô",
+   "Ö",
+   "Ù",
+   "Ú",
+   "Û",
+   "Ü",
+   "ß",
+   "à",
+   "á",
+   "â",
+   "ä",
+   "ç",
+   "è",
+   "é",
+   "ê",
+   "ë",
+   "ì",
+   "í",
+   "î",
+   "ï",
+   "ñ",
+   "ò",
+   "ó",
+   "ô",
+   "ö",
+   "ù",
+   "ú",
+   "û",
+   "ü",
+   "ÿ",
+   "Ğ",
+   "ğ",
+   "İ",
+   "ı",
+   "Ş",
+   "ş",
+   "’"
+  ],
+  "parts": [
+   {
+    "id": "engrave-disc-15-silver-v1",
+    "name": "Yazı diski",
+    "role": "charm",
+    "maxChars": 12,
+    "lines": 2,
+    "faces": {
+     "front": {
+      "widthMm": 15,
+      "heightMm": 15,
+      "maxChars": 12,
+      "lines": 2
+     },
+     "back": {
+      "widthMm": 15,
+      "heightMm": 15,
+      "maxChars": 12,
+      "lines": 2
+     }
+    }
+   },
+   {
+    "id": "engrave-disc-15-gold-v1",
+    "name": "Yazı diski",
+    "role": "charm",
+    "maxChars": 12,
+    "lines": 2,
+    "faces": {
+     "front": {
+      "widthMm": 15,
+      "heightMm": 15,
+      "maxChars": 12,
+      "lines": 2
+     },
+     "back": {
+      "widthMm": 15,
+      "heightMm": 15,
+      "maxChars": 12,
+      "lines": 2
+     }
+    }
+   },
+   {
+    "id": "engrave-bar-30-silver-v1",
+    "name": "Yazı çubuğu",
+    "role": "pendant",
+    "maxChars": 14,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 30,
+      "heightMm": 6,
+      "maxChars": 14,
+      "lines": 1
+     }
+    }
+   },
+   {
+    "id": "engrave-bar-30-gold-v1",
+    "name": "Yazı çubuğu",
+    "role": "pendant",
+    "maxChars": 14,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 30,
+      "heightMm": 6,
+      "maxChars": 14,
+      "lines": 1
+     }
+    }
+   },
+   {
+    "id": "engrave-link-20-silver-v1",
+    "name": "Yazılı bağlantı",
+    "role": "connector",
+    "maxChars": 14,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 20,
+      "heightMm": 5,
+      "maxChars": 14,
+      "lines": 1
+     }
+    }
+   },
+   {
+    "id": "engrave-link-20-gold-v1",
+    "name": "Yazılı bağlantı",
+    "role": "connector",
+    "maxChars": 14,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 20,
+      "heightMm": 5,
+      "maxChars": 14,
+      "lines": 1
+     }
+    }
+   },
+   {
+    "id": "engrave-tube-12-silver-v1",
+    "name": "Yazı tüpü",
+    "role": "spacer",
+    "maxChars": 10,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 12,
+      "heightMm": 4.5,
+      "maxChars": 10,
+      "lines": 1
+     }
+    }
+   },
+   {
+    "id": "engrave-tube-12-gold-v1",
+    "name": "Yazı tüpü",
+    "role": "spacer",
+    "maxChars": 10,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 12,
+      "heightMm": 4.5,
+      "maxChars": 10,
+      "lines": 1
+     }
+    }
+   }
+  ],
+  "note": "A link adds the round silver disc at the front. Text the face cannot take is never cut."
+ }
+}
