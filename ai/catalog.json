@@ -2389,5 +2389,1140 @@
    }
   ],
   "note": "A link adds the round silver disc at the front. Text the face cannot take is never cut."
- }
+ },
+ "designs": [
+  {
+   "id": "onyx-tigers-eye-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "onyx",
+    "tiger-eye"
+   ],
+   "titles": {
+    "tr": "Oniks ve Kaplan Gözü Doğal Taş Bileklik",
+    "en": "Onyx and Tiger’s Eye Bead Bracelet",
+    "es": "Pulsera de Ónix y Ojo de Tigre",
+    "de": "Armband aus Onyx und Tigerauge mit 8 mm Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/oniks-kaplan-gozu-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-onix-ojo-de-tigre/",
+    "de": "https://tasarla.moryuna.com/de/designs/onyx-tigerauge-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=oniks,kaplan-gozu&cap=8"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde siyah oniks ve altın kahverengi kaplan gözü taşlarından oluşan 8 mm boncuklu bileklik.",
+     "en": "An 8 mm bead bracelet combining polished black onyx and golden-brown tiger’s eye on a light studio background.",
+     "es": "Pulsera de cuentas de 8 mm de ónix negro y ojo de tigre marrón dorado sobre un fondo claro de estudio.",
+     "de": "Armband mit schwarzen Onyxperlen und goldbraun gestreiftem Tigerauge in 8 mm Größe auf einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "tigers-eye-necklace",
+   "kind": "necklace",
+   "stones": [
+    "tiger-eye"
+   ],
+   "titles": {
+    "tr": "Kaplan Gözü Doğal Taş Kolye",
+    "en": "Tiger’s Eye Bead Necklace",
+    "es": "Collar de Cuentas de Ojo de Tigre",
+    "de": "Tigerauge Kette mit 6 mm Steinperlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/kaplan-gozu-kolye/",
+    "en": "https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-ojo-de-tigre/",
+    "de": "https://tasarla.moryuna.com/de/designs/tigerauge-kette-6mm/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=kaplan-gozu&cap=6&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=kaplan-gozu&cap=6&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=kaplan-gozu&cap=6&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=kaplan-gozu&cap=6&olcu=45"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/tigers-eye-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/tigers-eye-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde altın kahverengi çizgileriyle öne çıkan 6 mm boncuklu, 45 cm kaplan gözü kolye.",
+     "en": "A 45 cm necklace of 6 mm tiger’s eye beads with golden-brown bands, displayed on a light studio background.",
+     "es": "Collar de 45 cm con cuentas de ojo de tigre de 6 mm y vetas marrones doradas sobre fondo claro de estudio.",
+     "de": "45 cm lange Kette aus 6 mm großen, goldbraun gestreiften Tigeraugeperlen vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "amethyst-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "amethyst"
+   ],
+   "titles": {
+    "tr": "8 mm Ametist Doğal Taş Bileklik",
+    "en": "Amethyst Gemstone Bracelet with 8 mm Beads",
+    "es": "Pulsera de Amatista con Cuentas de 8 mm",
+    "de": "Amethyst Armband mit violetten 8 mm Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/ametist-bileklik-8mm/",
+    "en": "https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-amatista-8mm/",
+    "de": "https://tasarla.moryuna.com/de/designs/amethyst-armband-8mm/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=ametist&cap=8&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=ametist&cap=8&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=ametist&cap=8&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=ametist&cap=8&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde mor ametist taşlarından oluşan, 8 mm boncuklu ve 17 cm uzunluğunda bileklik.",
+     "en": "A violet amethyst bracelet with 8 mm gemstone beads and a 17 cm design length on a light studio background.",
+     "es": "Pulsera de amatista violeta con cuentas de 8 mm y una longitud de diseño de 17 cm sobre fondo claro de estudio.",
+     "de": "Violettes Amethyst Armband aus 8 mm großen Steinperlen mit 17 cm Entwurfslänge vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "amethyst-necklace",
+   "kind": "necklace",
+   "stones": [
+    "amethyst"
+   ],
+   "titles": {
+    "tr": "6 mm Ametist Boncuk Kolye",
+    "en": "Amethyst Bead Necklace with 6 mm Stones",
+    "es": "Collar de Amatista con Cuentas de 6 mm",
+    "de": "Amethyst Kette mit 6 mm Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/ametist-kolye-6mm/",
+    "en": "https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-amatista-6mm/",
+    "de": "https://tasarla.moryuna.com/de/designs/amethyst-kette-6mm/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=ametist&cap=6&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=ametist&cap=6&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=ametist&cap=6&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=ametist&cap=6&olcu=45"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/amethyst-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/amethyst-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde mor tonlu ametist taşlarından oluşan 6 mm boncuklu ve 45 cm uzunluğunda kolye.",
+     "en": "A 45 cm amethyst necklace featuring violet 6 mm gemstone beads, displayed against a light studio background.",
+     "es": "Collar de amatista de color violeta, con cuentas de 6 mm y una longitud de 45 cm, sobre fondo claro de estudio.",
+     "de": "45 cm lange Kette aus violetten Amethystperlen mit 6 mm Durchmesser vor einem hellen, schlichten Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "moonstone-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "moonstone"
+   ],
+   "titles": {
+    "tr": "6 mm Aytaşı Doğal Taş Bileklik",
+    "en": "Pale Moonstone Bracelet with 6 mm Beads",
+    "es": "Pulsera de Piedra Lunar con Cuentas de 6 mm",
+    "de": "Mondstein Armband mit hellen 6 mm Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/aytasi-bileklik-6mm/",
+    "en": "https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-piedra-lunar/",
+    "de": "https://tasarla.moryuna.com/de/designs/mondstein-armband-6mm/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=aytasi&cap=6&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=aytasi&cap=6&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=aytasi&cap=6&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=aytasi&cap=6&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/moonstone-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/moonstone-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde süt beyazı tonlarda, yumuşak parlaklığa sahip 6 mm aytaşı boncuklarından oluşan bileklik.",
+     "en": "A pale milky white moonstone bracelet made with 6 mm beads displaying a soft sheen on a light studio background.",
+     "es": "Pulsera de piedra lunar con cuentas de 6 mm en tonos blancos lechosos y brillo suave sobre fondo claro de estudio.",
+     "de": "Armband aus milchig hellen Mondsteinperlen mit 6 mm Durchmesser und feinem Glanz vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "moonstone-pearl-necklace",
+   "kind": "necklace",
+   "stones": [
+    "moonstone",
+    "pearl"
+   ],
+   "titles": {
+    "tr": "Simetrik Aytaşı ve İnci Kolye",
+    "en": "Symmetrical Moonstone and Pearl Necklace",
+    "es": "Collar Simétrico de Piedra Lunar y Perla",
+    "de": "Symmetrische Kette aus Mondstein und Perle"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/aytasi-inci-kolye/",
+    "en": "https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-piedra-lunar-perla/",
+    "de": "https://tasarla.moryuna.com/de/designs/mondstein-perlen-kette/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=aytasi,inci&desen=simetrik&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=aytasi,inci&desen=simetrik&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=aytasi,inci&desen=simetrik&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=aytasi,inci&desen=simetrik&olcu=45"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde süt beyazı aytaşı ve krem tonlu inci boncuklarından oluşan simetrik 6 mm kolye.",
+     "en": "A symmetrical necklace of milky moonstone and cream-white pearl beads measuring 6 mm on a light studio background.",
+     "es": "Collar simétrico de cuentas de piedra lunar blanca y perla en tonos crema, de 6 mm, sobre fondo claro de estudio.",
+     "de": "Symmetrische Kette aus milchig hellem Mondstein und cremeweißen Perlen in 6 mm Größe vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "pink-opal-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "pink-opal"
+   ],
+   "titles": {
+    "tr": "8 mm Pembe Opal Doğal Taş Bileklik",
+    "en": "Pink Opal Bracelet with Pastel 8 mm Beads",
+    "es": "Pulsera de Ópalo Rosa con Cuentas de 8 mm",
+    "de": "Rosa Opal Armband mit pastellfarbenen Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/pembe-opal-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-opalo-rosa/",
+    "de": "https://tasarla.moryuna.com/de/designs/rosa-opal-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=pembe-opal&cap=8&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=pembe-opal&cap=8&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=pembe-opal&cap=8&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=pembe-opal&cap=8&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/pink-opal-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/pink-opal-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde pastel pembe tonlu, opak pembe opal taşlarından oluşan 8 mm boncuklu bileklik.",
+     "en": "A pastel pink opal bracelet with opaque soft pink beads measuring 8 mm, displayed on a light studio background.",
+     "es": "Pulsera de ópalo rosa con cuentas opacas de 8 mm en un tono rosado pastel sobre un fondo claro de estudio.",
+     "de": "Armband aus undurchsichtigen, pastellrosa gefärbten Opalperlen mit 8 mm Durchmesser vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "lapis-pearl-necklace",
+   "kind": "necklace",
+   "stones": [
+    "pearl",
+    "lapis"
+   ],
+   "titles": {
+    "tr": "Koyu Mavi Lapis ve İnci Kolye",
+    "en": "Deep Blue Lapis Lazuli and Pearl Necklace",
+    "es": "Collar de Lapislázuli Azul y Perla",
+    "de": "Kette aus tiefblauem Lapislazuli und Perle"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/lapis-inci-kolye/",
+    "en": "https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-lapislazuli-y-perla/",
+    "de": "https://tasarla.moryuna.com/de/designs/lapislazuli-perlen-kette/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=lapis,inci&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=lapis,inci&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=lapis,inci&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=lapis,inci&olcu=45"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/lapis-pearl-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/lapis-pearl-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde koyu mavi lapis ve beyaz krem tonlu inci taşlarından oluşan 6 mm boncuklu kolye.",
+     "en": "A necklace of deep blue lapis lazuli and white-to-cream pearl beads measuring 6 mm on a light studio background.",
+     "es": "Collar de cuentas de lapislázuli azul intenso y perla blanca en 6 mm de diámetro sobre fondo claro de estudio.",
+     "de": "Kette aus tiefblauen Lapislazuliperlen und weißen bis cremefarbenen Perlen in 6 mm Größe vor hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "lapis-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "lapis"
+   ],
+   "titles": {
+    "tr": "8 mm Koyu Mavi Lapis Bileklik",
+    "en": "Deep Blue Lapis Lazuli Bracelet with 8 mm Beads",
+    "es": "Pulsera de Lapislázuli Azul con Cuentas de 8 mm",
+    "de": "Tiefblaues Lapislazuli Armband mit 8 mm Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/lapis-bileklik-8mm/",
+    "en": "https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-lapislazuli-8mm/",
+    "de": "https://tasarla.moryuna.com/de/designs/lapislazuli-armband-8mm/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=lapis&cap=8&olcu=18",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=lapis&cap=8&olcu=18",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=lapis&cap=8&olcu=18",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=lapis&cap=8&olcu=18"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/lapis-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/lapis-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde koyu mavi lapis taşlarından oluşan, 8 mm boncuklu ve 18 cm uzunluğunda bileklik.",
+     "en": "A deep blue lapis lazuli bracelet with 8 mm gemstone beads and an 18 cm design length on a light studio background.",
+     "es": "Pulsera de lapislázuli azul profundo con cuentas de 8 mm y una longitud de diseño de 18 cm sobre fondo claro de estudio.",
+     "de": "Tiefblaues Lapislazuli Armband mit 8 mm großen Steinperlen und 18 cm Entwurfslänge vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "labradorite-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "labradorite"
+   ],
+   "titles": {
+    "tr": "8 mm Gri Mavi Labradorit Bileklik",
+    "en": "Gray-Blue Labradorite Bracelet with 8 mm Beads",
+    "es": "Pulsera de Labradorita Gris Azulada de 8 mm",
+    "de": "Graublaues Labradorit Armband mit 8 mm Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/labradorit-bileklik-8mm/",
+    "en": "https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-labradorita-8mm/",
+    "de": "https://tasarla.moryuna.com/de/designs/labradorit-armband-8mm/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=labradorit&cap=8&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=labradorit&cap=8&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=labradorit&cap=8&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=labradorit&cap=8&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/labradorite-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/labradorite-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renk stüdyo zemininde gri mavi tonları ve renkli yansımalarıyla görünen 8 mm labradorit boncuklu bileklik.",
+     "en": "A gray-blue labradorite bracelet with 8 mm gemstone beads and visible flashes of color on a light studio background.",
+     "es": "Pulsera de labradorita gris azulada con cuentas de 8 mm y destellos de color sobre un fondo claro de estudio.",
+     "de": "Armband aus graublauen Labradoritperlen mit 8 mm Durchmesser und farbigen Lichtreflexen vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "turquoise-necklace",
+   "kind": "necklace",
+   "stones": [
+    "turquoise"
+   ],
+   "titles": {
+    "tr": "6 mm Turkuaz Doğal Taş Kolye",
+    "en": "6 mm Turquoise Bead Necklace",
+    "es": "Collar de Turquesa con cuentas de 6 mm",
+    "de": "Türkis-Kette mit runden 6-mm-Natursteinperlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/turkuaz-dogal-tas-kolye/",
+    "en": "https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-de-turquesa/",
+    "de": "https://tasarla.moryuna.com/de/designs/tuerkis-naturstein-perlen-kette/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=turkuaz&cap=6&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=turkuaz&cap=6&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=turkuaz&cap=6&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=turkuaz&cap=6&olcu=45"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/turquoise-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/turquoise-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo zemininde mavi ve yeşil tonlarında 6 mm turkuaz boncuklardan oluşan doğal taş kolye.",
+     "en": "Natural stone necklace made with round blue-green 6 mm turquoise beads, displayed against a light studio background.",
+     "es": "Collar de cuentas redondas de turquesa de 6 mm, en tonos azules y verdes, sobre un fondo claro de estudio.",
+     "de": "Halskette aus runden blaugrünen Türkis-Perlen mit 6 mm Durchmesser vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "garnet-onyx-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "garnet",
+    "onyx"
+   ],
+   "titles": {
+    "tr": "Simetrik Granat ve Oniks Doğal Taş Bileklik",
+    "en": "Symmetrical Garnet and Onyx Bracelet",
+    "es": "Pulsera simétrica de Granate y Ónix",
+    "de": "Symmetrisches Armband aus Granat und Onyx"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/granat-oniks-simetrik-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-granate-y-onix/",
+    "de": "https://tasarla.moryuna.com/de/designs/granat-onyx-symmetrisches-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=granat,oniks&desen=simetrik&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=granat,oniks&desen=simetrik&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=granat,oniks&desen=simetrik&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=granat,oniks&desen=simetrik&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/garnet-onyx-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/garnet-onyx-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo zemininde koyu kırmızı granat ve siyah oniks taşlarından oluşan 6 mm boncuklu simetrik bileklik.",
+     "en": "Symmetrical gemstone bracelet featuring deep red garnet and black onyx beads of 6 mm, on a light studio background.",
+     "es": "Pulsera simétrica de cuentas de granate rojo oscuro y ónix negro de 6 mm, presentada sobre un fondo claro de estudio.",
+     "de": "Symmetrisches Natursteinarmband aus dunkelroten Granat- und schwarzen Onyx-Perlen vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "garnet-necklace",
+   "kind": "necklace",
+   "stones": [
+    "garnet"
+   ],
+   "titles": {
+    "tr": "Koyu Kırmızı Granat Doğal Taş Kolye",
+    "en": "Deep Red Garnet Bead Necklace",
+    "es": "Collar de Granate rojo oscuro con cuentas de 6 mm",
+    "de": "Dunkelrote Granat-Kette mit Natursteinperlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/granat-kirmizi-tas-kolye/",
+    "en": "https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-de-granate-rojo/",
+    "de": "https://tasarla.moryuna.com/de/designs/dunkelrote-granat-perlen-kette/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=granat&cap=6&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=granat&cap=6&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=granat&cap=6&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=granat&cap=6&olcu=45"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/garnet-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/garnet-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo fonunda koyu kırmızı granat taşlarından oluşan yuvarlak 6 mm boncuklu, 45 cm uzunluğunda kolye.",
+     "en": "A 45 cm natural stone necklace featuring round, deep red garnet beads measuring 6 mm, against a light studio background.",
+     "es": "Collar de piedra natural con cuentas redondas de granate rojo oscuro de 6 mm, sobre un fondo claro de estudio.",
+     "de": "45 cm lange Halskette aus runden dunkelroten Granat-Perlen mit 6 mm Durchmesser vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "larvikite-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "larvikite"
+   ],
+   "titles": {
+    "tr": "8 mm Gri Mavi Larvikit Bileklik",
+    "en": "Gray-Blue Larvikite Bracelet with 8 mm Beads",
+    "es": "Pulsera de Larvikita en tonos gris azulados",
+    "de": "Graublaues Larvikit-Armband mit 8-mm-Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/larvikit-gri-mavi-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-larvikita-gris/",
+    "de": "https://tasarla.moryuna.com/de/designs/larvikit-graublaues-naturstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=larvikit&cap=8&olcu=18",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=larvikit&cap=8&olcu=18",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=larvikit&cap=8&olcu=18",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=larvikit&cap=8&olcu=18"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/larvikite-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/larvikite-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo fonunda gri mavi tonları ve parıltılı taş görünümüyle 8 mm larvikit boncuklarından oluşan bileklik.",
+     "en": "Round 8 mm larvikite beads in shimmering gray-blue tones forming a natural stone bracelet on a light studio background.",
+     "es": "Pulsera de cuentas de larvikita de 8 mm con tonos gris azulados y destellos suaves, sobre un fondo claro de estudio.",
+     "de": "Natursteinarmband aus graublauen Larvikit-Perlen mit 8 mm Durchmesser und schimmernder Optik vor hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "carnelian-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "carnelian"
+   ],
+   "titles": {
+    "tr": "Turuncu Kırmızı Karneol Doğal Taş Bileklik",
+    "en": "Orange-Red Carnelian Bracelet with 8 mm Beads",
+    "es": "Pulsera de Cornalina en tonos naranja y rojo",
+    "de": "Orangerotes Karneol-Armband mit Natursteinperlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/karneol-turuncu-tas-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-cornalina-naranja/",
+    "de": "https://tasarla.moryuna.com/de/designs/karneol-orangerotes-naturstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=karneol&cap=8&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=karneol&cap=8&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=karneol&cap=8&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=karneol&cap=8&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/carnelian-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/carnelian-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo zemininde sıcak turuncu ve kırmızı tonlarında 8 mm karneol boncuklarından oluşan doğal taş bileklik.",
+     "en": "Natural stone bracelet with round 8 mm carnelian beads in warm orange and red tones, displayed against a light studio background.",
+     "es": "Pulsera de piedras naturales con cuentas redondas de cornalina de 8 mm en naranja y rojo, sobre un fondo claro de estudio.",
+     "de": "Natursteinarmband aus runden Karneol-Perlen mit 8 mm Durchmesser in warmen Orange- und Rottönen vor hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "citrine-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "citrine"
+   ],
+   "titles": {
+    "tr": "Altın Sarısı Sitrin Doğal Taş Bileklik",
+    "en": "Golden-Yellow Citrine Bracelet with 8 mm Beads",
+    "es": "Pulsera de Citrino amarillo dorado",
+    "de": "Goldgelbes Citrin-Armband mit 8-mm-Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/sitrin-sari-dogal-tas-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-citrino-amarillo/",
+    "de": "https://tasarla.moryuna.com/de/designs/citrin-goldgelbes-naturstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=sitrin&cap=8&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=sitrin&cap=8&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=sitrin&cap=8&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=sitrin&cap=8&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/citrine-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/citrine-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo zemininde altın sarısı tonlarında, yuvarlak 8 mm sitrin boncuklardan oluşan doğal taş bileklik.",
+     "en": "Golden-yellow natural stone bracelet made with round 8 mm citrine beads, presented against a light studio background.",
+     "es": "Pulsera de piedra natural con cuentas redondas de citrino de 8 mm en tonos amarillo dorado, sobre fondo claro de estudio.",
+     "de": "Natursteinarmband mit runden goldgelben Citrin-Perlen von 8 mm Durchmesser vor einem hellen, neutralen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "hematite-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "hematite"
+   ],
+   "titles": {
+    "tr": "19 cm Metalik Gri Hematit Bileklik",
+    "en": "Metallic Gray Hematite Bracelet, 19 cm",
+    "es": "Pulsera de Hematita gris metálico de 19 cm",
+    "de": "Metallgraues Hämatit-Armband mit 19 cm Länge"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/hematit-metalik-gri-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-hematita-gris/",
+    "de": "https://tasarla.moryuna.com/de/designs/haematit-metallgraues-naturstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=hematit&cap=8&olcu=19",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=hematit&cap=8&olcu=19",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=hematit&cap=8&olcu=19",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=hematit&cap=8&olcu=19"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/hematite-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/hematite-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo fonunda metalik gri tonlarında yuvarlak 8 mm hematit boncuklarından oluşan 19 cm bileklik.",
+     "en": "Natural stone bracelet with round metallic gray hematite beads of 8 mm, displayed against a light studio background.",
+     "es": "Pulsera de piedra natural con cuentas redondas de hematita gris metálico de 8 mm, presentada sobre fondo claro de estudio.",
+     "de": "Natursteinarmband aus runden metallgrauen Hämatit-Perlen mit 8 mm Durchmesser vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "black-tourmaline-necklace",
+   "kind": "necklace",
+   "stones": [
+    "black-tourmaline"
+   ],
+   "titles": {
+    "tr": "45 cm Siyah Turmalin Doğal Taş Kolye",
+    "en": "Black Tourmaline Bead Necklace, 45 cm",
+    "es": "Collar de Turmalina negra con cuentas de 6 mm",
+    "de": "Kette aus Schwarzem Turmalin mit 6-mm-Perlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/siyah-turmalin-dogal-tas-kolye/",
+    "en": "https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-de-turmalina-negra/",
+    "de": "https://tasarla.moryuna.com/de/designs/schwarzer-turmalin-perlen-kette/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&taslar=siyah-turmalin&cap=6&olcu=45",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&taslar=siyah-turmalin&cap=6&olcu=45",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&taslar=siyah-turmalin&cap=6&olcu=45",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&taslar=siyah-turmalin&cap=6&olcu=45"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/black-tourmaline-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/black-tourmaline-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo zemininde siyah tonlarda yuvarlak 6 mm siyah turmalin boncuklarından oluşan doğal taş kolye.",
+     "en": "A natural stone necklace made of round black 6 mm black tourmaline beads, displayed against a light studio background.",
+     "es": "Collar de piedra natural con cuentas redondas negras de turmalina negra de 6 mm, sobre un fondo claro de estudio.",
+     "de": "Halskette aus Schwarzem Turmalin mit runden schwarzen Natursteinperlen von 6 mm vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "jade-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "jade"
+   ],
+   "titles": {
+    "tr": "8 mm Yeşil Yeşim Doğal Taş Bileklik",
+    "en": "Green Jade Bracelet with 8 mm Beads",
+    "es": "Pulsera de Jade verde con cuentas de 8 mm",
+    "de": "Grünes Jade-Armband mit 8-mm-Natursteinperlen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/yesim-yesil-dogal-tas-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-jade-verde/",
+    "de": "https://tasarla.moryuna.com/de/designs/jade-gruenes-naturstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=yesim&cap=8&olcu=17",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=yesim&cap=8&olcu=17",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=yesim&cap=8&olcu=17",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=yesim&cap=8&olcu=17"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/jade-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/jade-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo fonunda yeşil tonlarında yuvarlak 8 mm yeşim boncuklarından oluşan 17 cm doğal taş bileklik.",
+     "en": "Green natural stone bracelet featuring round 8 mm jade beads, presented against a light and neutral studio background.",
+     "es": "Pulsera de piedra natural con cuentas redondas de jade verde de 8 mm, presentada sobre un fondo claro de estudio.",
+     "de": "Natursteinarmband aus runden grünen Jade-Perlen mit 8 mm Durchmesser, dargestellt vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "black-stones-mens-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "hematite",
+    "black-tourmaline",
+    "onyx"
+   ],
+   "titles": {
+    "tr": "Siyah Doğal Taş Erkek Bileklik Tasarımı",
+    "en": "Black Stone Bracelet for Men with Silver-Tone Details",
+    "es": "Pulsera de piedras negras para hombre con detalles plateados",
+    "de": "Schwarzes Edelsteinarmband für Herren mit silberfarbenen Details"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/siyah-dogal-tas-erkek-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-piedras-negras-para-hombre/",
+    "de": "https://tasarla.moryuna.com/de/designs/schwarzes-edelstein-armband-herren/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=oniks,siyah-turmalin,hematit&cap=8&olcu=19&metal=gumus",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=oniks,siyah-turmalin,hematit&cap=8&olcu=19&metal=gumus",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=oniks,siyah-turmalin,hematit&cap=8&olcu=19&metal=gumus",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=oniks,siyah-turmalin,hematit&cap=8&olcu=19&metal=gumus"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/black-stones-mens-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/black-stones-mens-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo zemininde siyah oniks, siyah turmalin, metalik gri hematit ve gümüş renkli detaylarla 8 mm boncuklu bileklik.",
+     "en": "Black onyx, black tourmaline and metallic gray hematite bead bracelet with silver-tone details on a light studio background.",
+     "es": "Pulsera de ónix negro, turmalina negra y hematita gris metálico con detalles plateados sobre un fondo claro de estudio.",
+     "de": "Armband aus schwarzem Onyx, Schwarzem Turmalin und metallgrauem Hämatit mit silberfarbenen Details vor hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "aries-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "tiger-eye",
+    "garnet",
+    "pink-opal"
+   ],
+   "titles": {
+    "tr": "Koç Burcu Doğal Taş Bileklik",
+    "en": "Aries Zodiac Bracelet with Natural Stone Beads",
+    "es": "Pulsera de Aries con Piedras Naturales",
+    "de": "Widder-Armband mit Tigerauge, Granat und Rosa Opal"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/koc-burcu-dogal-tas-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-aries-piedras-naturales/",
+    "de": "https://tasarla.moryuna.com/de/designs/widder-sternzeichen-edelstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&olcu=17&burc=koc",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&olcu=17&burc=koc",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&olcu=17&burc=koc",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&olcu=17&burc=koc"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/aries-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/aries-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo fonunda kahverengi kaplan gözü, koyu kırmızı granat ve açık pembe opal içeren Koç burcu bileklik.",
+     "en": "Aries bracelet with brown tiger’s eye, deep red garnet and soft pink opal beads against a light studio background.",
+     "es": "Pulsera de Aries con cuentas marrones de ojo de tigre, granate rojo y ópalo rosa suave sobre un fondo de estudio claro.",
+     "de": "Widder-Armband mit braunem Tigerauge, dunkelrotem Granat und Rosa Opal vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "leo-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "carnelian",
+    "citrine",
+    "pink-opal",
+    "pearl"
+   ],
+   "titles": {
+    "tr": "Aslan Burcu Bileklik: Turuncu ve Altın Tonları",
+    "en": "Leo Zodiac Bracelet in Warm Gemstone Colors",
+    "es": "Pulsera de Leo en Tonos Dorados y Anaranjados",
+    "de": "Löwe-Armband in warmen Edelsteinfarben"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/aslan-burcu-dogal-tas-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-leo-piedras-naturales/",
+    "de": "https://tasarla.moryuna.com/de/designs/loewe-sternzeichen-edelstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&olcu=17&burc=aslan",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&olcu=17&burc=aslan",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&olcu=17&burc=aslan",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&olcu=17&burc=aslan"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/leo-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/leo-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo fonunda turuncu karneol, sarı sitrin, pembe opal ve krem renkli inci içeren Aslan burcu bileklik.",
+     "en": "Leo bracelet featuring orange carnelian, yellow citrine, pink opal and cream pearl on a light studio background.",
+     "es": "Pulsera de Leo con cornalina naranja, citrino amarillo, ópalo rosa y perla de tono crema sobre un fondo claro de estudio.",
+     "de": "Löwe-Armband mit orangefarbenem Karneol, gelbem Citrin, Rosa Opal und cremefarbener Perle auf hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "scorpio-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "labradorite",
+    "malachite",
+    "pearl"
+   ],
+   "titles": {
+    "tr": "Akrep Burcu Labradorit ve Malakit Bileklik",
+    "en": "Scorpio Bracelet with Labradorite and Malachite",
+    "es": "Pulsera de Escorpio con Labradorita y Malaquita",
+    "de": "Skorpion-Armband mit Labradorit und Malachit"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/akrep-burcu-dogal-tas-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-escorpio-piedras-naturales/",
+    "de": "https://tasarla.moryuna.com/de/designs/skorpion-sternzeichen-edelstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&olcu=17&burc=akrep",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&olcu=17&burc=akrep",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&olcu=17&burc=akrep",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&olcu=17&burc=akrep"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/scorpio-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/scorpio-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Gri mavi labradorit, çizgili yeşil malakit ve açık renkli inci içeren Akrep burcu bileklik, açık stüdyo fonunda.",
+     "en": "Scorpio bracelet combining gray blue labradorite, striped green malachite and pale pearl on a light studio background.",
+     "es": "Pulsera de Escorpio con labradorita gris azulada, malaquita verde con bandas y perla clara sobre fondo de estudio claro.",
+     "de": "Skorpion-Armband mit graublauem Labradorit, grün gebändertem Malachit und heller Perle vor hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "pisces-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "larvikite",
+    "labradorite",
+    "amethyst",
+    "pearl"
+   ],
+   "titles": {
+    "tr": "Balık Burcu Bileklik: Mor ve Gri Mavi Tonlar",
+    "en": "Pisces Bracelet in Violet and Gray Blue",
+    "es": "Pulsera de Piscis en Tonos Violetas y Gris Azulados",
+    "de": "Fische-Armband in Violett und Graublau"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/balik-burcu-dogal-tas-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-de-piscis-piedras-naturales/",
+    "de": "https://tasarla.moryuna.com/de/designs/fische-sternzeichen-edelstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&olcu=17&burc=balik",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&olcu=17&burc=balik",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&olcu=17&burc=balik",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&olcu=17&burc=balik"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/pisces-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/pisces-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo fonunda gri mavi larvikit ve labradorit, mor ametist ve açık renkli inci içeren Balık burcu bileklik.",
+     "en": "Pisces bracelet with gray blue larvikite and labradorite, violet amethyst and pale pearl on a light studio background.",
+     "es": "Pulsera de Piscis con larvikita y labradorita gris azuladas, amatista violeta y perla clara sobre un fondo de estudio claro.",
+     "de": "Fische-Armband mit graublauem Larvikit und Labradorit, violettem Amethyst und heller Perle vor hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "morse-anne-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "onyx",
+    "garnet",
+    "moonstone"
+   ],
+   "titles": {
+    "tr": "ANNE Yazılı Mors Kodlu Doğal Taş Bileklik",
+    "en": "ANNE Morse Code Bracelet with Gemstone Beads",
+    "es": "Pulsera ANNE con Mensaje en Código Morse",
+    "de": "Morsecode-Armband mit der Botschaft ANNE"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/anne-mors-kodlu-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-anne/",
+    "de": "https://tasarla.moryuna.com/de/designs/anne-morsecode-edelstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=oniks&metal=altin&mors=ANNE",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=oniks&metal=altin&mors=ANNE",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=oniks&metal=altin&mors=ANNE",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=oniks&metal=altin&mors=ANNE"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo fonunda siyah oniks, kırmızı granat, beyaz aytaşı ve altın tonlu detaylarla ANNE Mors kodlu bileklik.",
+     "en": "ANNE Morse code bracelet with black onyx, red garnet, pale moonstone and gold tone details on a light studio background.",
+     "es": "Pulsera ANNE en código Morse con ónix negro, granate rojo, piedra lunar clara y detalles dorados sobre fondo de estudio claro.",
+     "de": "ANNE Morsecode-Armband mit schwarzem Onyx, rotem Granat, hellem Mondstein und goldfarbenen Details auf hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "morse-ask-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "garnet",
+    "tiger-eye",
+    "moonstone"
+   ],
+   "titles": {
+    "tr": "AŞK Mesajlı Mors Kodlu Doğal Taş Bileklik",
+    "en": "AŞK Morse Code Bracelet with Silver Tone Details",
+    "es": "Pulsera AŞK en Código Morse con Detalles Plateados",
+    "de": "AŞK Morsecode-Armband mit silberfarbenen Details"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/ask-mors-kodlu-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-ask/",
+    "de": "https://tasarla.moryuna.com/de/designs/ask-morsecode-edelstein-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=granat&metal=gumus&mors=A%C5%9EK",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=granat&metal=gumus&mors=A%C5%9EK",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=granat&metal=gumus&mors=A%C5%9EK",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=granat&metal=gumus&mors=A%C5%9EK"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo fonunda kırmızı granat, kahverengi kaplan gözü, beyaz aytaşı ve gümüş tonlu detaylarla AŞK Mors bileklik.",
+     "en": "AŞK Morse code bracelet with red garnet, brown tiger’s eye, pale moonstone and silver tone details on a light studio background.",
+     "es": "Pulsera AŞK en código Morse con granate rojo, ojo de tigre marrón, piedra lunar clara y detalles plateados sobre fondo claro.",
+     "de": "AŞK Morsecode-Armband mit rotem Granat, braunem Tigerauge, hellem Mondstein und silberfarbenen Details auf hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "name-disc-amethyst-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "amethyst"
+   ],
+   "titles": {
+    "tr": "İsim Yazılı Ametist Bileklik: Elif",
+    "en": "Personalized Amethyst Bracelet with Name Disc",
+    "es": "Pulsera Personalizada de Amatista con Nombre",
+    "de": "Personalisiertes Amethyst-Armband mit Namen"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/isim-yazili-ametist-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-amatista-con-nombre/",
+    "de": "https://tasarla.moryuna.com/de/designs/amethyst-armband-mit-namen/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=ametist&yazi=Elif",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=ametist&yazi=Elif",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=ametist&yazi=Elif",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=ametist&yazi=Elif"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo fonunda mor ametist boncukları ve önünde Elif yazılı yuvarlak gümüş disk bulunan bileklik tasarımı.",
+     "en": "Violet amethyst bead bracelet with a round silver disc displaying the name Elif at the front on a light studio background.",
+     "es": "Pulsera de cuentas violetas de amatista con un disco redondo de plata que muestra Elif sobre un fondo claro de estudio.",
+     "de": "Violettes Amethyst-Armband mit runder Silberscheibe und dem Namen Elif an der Vorderseite vor hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "name-disc-onyx-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "onyx"
+   ],
+   "titles": {
+    "tr": "İsim Yazılı Oniks Erkek Bileklik: Mert",
+    "en": "Men’s Onyx Bracelet with Personalized Name Disc",
+    "es": "Pulsera Personalizada de Ónix para Hombre",
+    "de": "Personalisiertes Onyx-Herrenarmband mit Namensscheibe"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/isim-yazili-oniks-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-onix-hombre-con-nombre/",
+    "de": "https://tasarla.moryuna.com/de/designs/onyx-herrenarmband-mit-namen/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&taslar=oniks&cap=8&olcu=19&yazi=Mert",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&taslar=oniks&cap=8&olcu=19&yazi=Mert",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&taslar=oniks&cap=8&olcu=19&yazi=Mert",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&taslar=oniks&cap=8&olcu=19&yazi=Mert"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/name-disc-onyx-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/name-disc-onyx-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık stüdyo fonunda 8 mm siyah oniks boncukları ve önünde Mert kazıma yazılı yuvarlak gümüş disk bulunan bileklik.",
+     "en": "Black onyx bracelet with 8 mm beads and a round silver name disc displaying Mert on a light studio background.",
+     "es": "Pulsera de ónix negro con cuentas de 8 mm y disco redondo de plata con el nombre Mert sobre un fondo claro de estudio.",
+     "de": "Schwarzes Onyx-Armband mit 8 mm großen Perlen und runder Silberscheibe mit dem Namen Mert auf hellem Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "blue-bracelet",
+   "kind": "bracelet",
+   "stones": [
+    "pearl",
+    "lapis"
+   ],
+   "titles": {
+    "tr": "Mavi Doğal Taş Bileklik: Lapis ve İnci",
+    "en": "Blue Gemstone Bracelet with Lapis Lazuli and Pearl",
+    "es": "Pulsera Azul de Piedras Naturales con Lapislázuli",
+    "de": "Blaues Edelsteinarmband mit Lapislazuli und Perle"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/mavi-lapis-inci-bileklik/",
+    "en": "https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/",
+    "es": "https://tasarla.moryuna.com/es/disenos/pulsera-azul-lapislazuli-perla/",
+    "de": "https://tasarla.moryuna.com/de/designs/blaues-lapislazuli-perlen-armband/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=bileklik&desen=sade&olcu=17&renk=mavi",
+    "en": "https://tasarla.moryuna.com/en/?yap=bileklik&desen=sade&olcu=17&renk=mavi",
+    "es": "https://tasarla.moryuna.com/es/?yap=bileklik&desen=sade&olcu=17&renk=mavi",
+    "de": "https://tasarla.moryuna.com/de/?yap=bileklik&desen=sade&olcu=17&renk=mavi"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/blue-bracelet.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/blue-bracelet-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo fonunda derin mavi lapis ve krem beyazı inci içeren 8 mm boncuklu doğal taş bileklik tasarımı.",
+     "en": "Blue bracelet with deep blue lapis lazuli and cream white pearl in 8 mm beads against a light studio background.",
+     "es": "Pulsera de cuentas de 8 mm con lapislázuli azul profundo y perla de color blanco crema sobre un fondo de estudio claro.",
+     "de": "Blaues Armband mit tiefblauem Lapislazuli und cremeweißer Perle in 8 mm Größe vor einem hellen Studiohintergrund."
+    }
+   }
+  },
+  {
+   "id": "green-necklace",
+   "kind": "necklace",
+   "stones": [
+    "jade",
+    "malachite",
+    "pearl"
+   ],
+   "titles": {
+    "tr": "Yeşil Doğal Taş Kolye: Yeşim, Malakit ve İnci",
+    "en": "Green Gemstone Necklace with Jade, Malachite and Pearl",
+    "es": "Collar Verde de Jade, Malaquita y Perla",
+    "de": "Grüne Edelsteinkette mit Jade, Malachit und Perle"
+   },
+   "pages": {
+    "tr": "https://tasarla.moryuna.com/tasarimlar/yesil-yesim-malakit-kolye/",
+    "en": "https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/",
+    "es": "https://tasarla.moryuna.com/es/disenos/collar-verde-jade-malaquita/",
+    "de": "https://tasarla.moryuna.com/de/designs/gruene-jade-malachit-edelsteinkette/"
+   },
+   "designLinks": {
+    "tr": "https://tasarla.moryuna.com/tr/?yap=kolye&olcu=45&renk=yesil",
+    "en": "https://tasarla.moryuna.com/en/?yap=kolye&olcu=45&renk=yesil",
+    "es": "https://tasarla.moryuna.com/es/?yap=kolye&olcu=45&renk=yesil",
+    "de": "https://tasarla.moryuna.com/de/?yap=kolye&olcu=45&renk=yesil"
+   },
+   "image": {
+    "url": "https://tasarla.moryuna.com/tasarimlar/img/green-necklace.webp",
+    "thumbnail": "https://tasarla.moryuna.com/tasarimlar/img/green-necklace-sm.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": {
+     "tr": "Açık renkli stüdyo fonunda yeşil yeşim, çizgili malakit ve krem beyazı inci içeren 6 mm boncuklu doğal taş kolye.",
+     "en": "Green necklace featuring jade, banded green malachite and cream white pearl in 6 mm beads on a light studio background.",
+     "es": "Collar verde con cuentas de 6 mm de jade, malaquita verde con bandas y perla blanca crema sobre fondo claro de estudio.",
+     "de": "Grüne Halskette mit Jade, gebändertem Malachit und cremeweißer Perle in 6 mm Größe vor einem hellen Studiohintergrund."
+    }
+   }
+  }
+ ]
 }
