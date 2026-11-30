@@ -1,0 +1,1 @@
+export{t as FIXED_SCENES}from"./plates-B3_mb0Wm.js";
