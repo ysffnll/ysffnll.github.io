@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Content-Security-Policy (decision D24), as gizlilik.html: no inline style, no remote script. The one difference is connect-src: the sign-in talks to
+         Shopify (the shop's well-known documents, then shopify.com for the token and the Customer Account API) and to nothing else. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5s2Olcyf45Ot99LFUqY2Cj2Meiejx8tzfxXPeU0NL20='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://shopify.com https://*.myshopify.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F5F0E8" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light" />
+    <script id="theme-boot">(function(){var d=document.documentElement,c='system',q=/[?&]qaSession=([a-z0-9-]{8,64})(?:[&#]|$)/.exec(location.search),m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)');try{var v=localStorage.getItem((q?'jew-studio.qa.'+q[1]+'.':'')+'moryuna.gorunum.v1');if(v==='light'||v==='dark')c=v}catch(e){}var t=c==='system'?(m&&m.matches?'dark':'light'):c;d.setAttribute('data-theme',t);d.setAttribute('data-theme-choice',c);d.style.colorScheme=t;var s=document.querySelector('meta[name="color-scheme"]');if(s)s.setAttribute('content',t);if(t==='dark'){var b=document.querySelector('meta[name="theme-color"]');if(b)b.setAttribute('content','#241F1B')}})();</script>
+    <title>Hesabım — MORYUNA</title>
+    <link rel="canonical" href="https://tasarla.moryuna.com/hesabim/" />
+    <link rel="icon" href="/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/moryuna-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/moryuna-180.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script type="module" crossorigin src="/assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
+    <script type="module" crossorigin src="/assets/i18n-DV4D6A3U.js"></script>
+    <script type="module" crossorigin src="/assets/preload-helper-BLdHbfdN.js"></script>
+    <script type="module" crossorigin src="/assets/api-CTIKxlmE.js"></script>
+    <script type="module" crossorigin src="/assets/page-tlh_xgWY.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/page-BJgzVU5E.css">
+    <link rel="stylesheet" crossorigin href="/assets/brand-font-ClQOCUaS.css">
+    <link rel="stylesheet" crossorigin href="/assets/theme-night-DHBm9ooM.css">
+    <link rel="stylesheet" crossorigin href="/assets/gizlilik-gBL4W85w.css">
+  </head>
+  <body>
+    <main class="page">
+      <p class="back"><a id="hesap-back" href="/">Stüdyoya dön</a></p>
+      <p class="brand"><a href="/">MORYUNA</a></p>
+      <h1 id="hesap-title">Hesabım</h1>
+      <div id="hesap-root"><noscript><p class="note">Hesabım sayfası betik gerektirir.</p></noscript></div>
+    </main>
+  </body>
+</html>
