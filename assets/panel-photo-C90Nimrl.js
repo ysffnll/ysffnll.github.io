@@ -1,0 +1,1 @@
+var e={id:`photo`,create(){return{el:null,update(){},destroy(){},stub:!0}}};export{e as default};

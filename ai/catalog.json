@@ -2407,6 +2407,174 @@
       "lines": 1
      }
     }
+   },
+   {
+    "id": "lazer-round-20-silver-v1",
+    "name": "Yuvarlak tılsım 20",
+    "role": "charm",
+    "maxChars": 12,
+    "lines": 2,
+    "faces": {
+     "front": {
+      "widthMm": 20,
+      "heightMm": 20,
+      "maxChars": 12,
+      "lines": 2
+     },
+     "back": {
+      "widthMm": 20,
+      "heightMm": 20,
+      "maxChars": 12,
+      "lines": 2
+     }
+    }
+   },
+   {
+    "id": "lazer-round-20-gold-v1",
+    "name": "Yuvarlak tılsım 20",
+    "role": "charm",
+    "maxChars": 12,
+    "lines": 2,
+    "faces": {
+     "front": {
+      "widthMm": 20,
+      "heightMm": 20,
+      "maxChars": 12,
+      "lines": 2
+     },
+     "back": {
+      "widthMm": 20,
+      "heightMm": 20,
+      "maxChars": 12,
+      "lines": 2
+     }
+    }
+   },
+   {
+    "id": "lazer-round-25-silver-v1",
+    "name": "Yuvarlak tılsım 25",
+    "role": "charm",
+    "maxChars": 14,
+    "lines": 2,
+    "faces": {
+     "front": {
+      "widthMm": 25,
+      "heightMm": 25,
+      "maxChars": 14,
+      "lines": 2
+     },
+     "back": {
+      "widthMm": 25,
+      "heightMm": 25,
+      "maxChars": 14,
+      "lines": 2
+     }
+    }
+   },
+   {
+    "id": "lazer-round-25-gold-v1",
+    "name": "Yuvarlak tılsım 25",
+    "role": "charm",
+    "maxChars": 14,
+    "lines": 2,
+    "faces": {
+     "front": {
+      "widthMm": 25,
+      "heightMm": 25,
+      "maxChars": 14,
+      "lines": 2
+     },
+     "back": {
+      "widthMm": 25,
+      "heightMm": 25,
+      "maxChars": 14,
+      "lines": 2
+     }
+    }
+   },
+   {
+    "id": "lazer-heart-18-silver-v1",
+    "name": "Kalp tılsım",
+    "role": "charm",
+    "maxChars": 10,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 18,
+      "heightMm": 16.262,
+      "maxChars": 10,
+      "lines": 1
+     },
+     "back": {
+      "widthMm": 18,
+      "heightMm": 16.262,
+      "maxChars": 10,
+      "lines": 1
+     }
+    }
+   },
+   {
+    "id": "lazer-heart-18-gold-v1",
+    "name": "Kalp tılsım",
+    "role": "charm",
+    "maxChars": 10,
+    "lines": 1,
+    "faces": {
+     "front": {
+      "widthMm": 18,
+      "heightMm": 16.262,
+      "maxChars": 10,
+      "lines": 1
+     },
+     "back": {
+      "widthMm": 18,
+      "heightMm": 16.262,
+      "maxChars": 10,
+      "lines": 1
+     }
+    }
+   },
+   {
+    "id": "lazer-tag-14x22-silver-v1",
+    "name": "Etiket tılsım",
+    "role": "charm",
+    "maxChars": 12,
+    "lines": 3,
+    "faces": {
+     "front": {
+      "widthMm": 14,
+      "heightMm": 22,
+      "maxChars": 12,
+      "lines": 3
+     },
+     "back": {
+      "widthMm": 14,
+      "heightMm": 22,
+      "maxChars": 12,
+      "lines": 3
+     }
+    }
+   },
+   {
+    "id": "lazer-tag-14x22-gold-v1",
+    "name": "Etiket tılsım",
+    "role": "charm",
+    "maxChars": 12,
+    "lines": 3,
+    "faces": {
+     "front": {
+      "widthMm": 14,
+      "heightMm": 22,
+      "maxChars": 12,
+      "lines": 3
+     },
+     "back": {
+      "widthMm": 14,
+      "heightMm": 22,
+      "maxChars": 12,
+      "lines": 3
+     }
+    }
    }
   ],
   "note": "A link adds the round silver disc at the front. Text the face cannot take is never cut."

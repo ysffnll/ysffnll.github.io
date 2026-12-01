@@ -1,0 +1,19 @@
+MORYUNA Laser Studio: glyph data (public/lazer/glyphs)
+======================================================
+
+The JSON files in this folder are outline data converted from the open fonts below at build time (tools/lazer/build-glyphs.mjs). They are used to draw
+and laser engravings on jewelry and are not distributed as a font: no font file, no @font-face, no installable font. Every source font is licensed under
+the SIL Open Font License, Version 1.1 (the text of each licence sits beside the data); the converted outlines stay under that licence.
+
+  font-sans-v1.json      Noto Sans, version 2.015      Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)   OFL-NotoSans.txt
+  font-serif-v1.json     Noto Serif, version 2.015     Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)   OFL-NotoSerif.txt
+  font-script-v1.json    Great Vibes, version 1.103    Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)  OFL-GreatVibes.txt
+  emoji-v1.json          Noto Emoji (monochrome, SemiBold instance, version 3.002)   Copyright 2013 Google LLC   OFL.txt
+  icons-v1.json          MORYUNA icons: drawn by MORYUNA in code (src/lazer/render/icon-shapes.js); no third-party artwork.
+
+Attribution line for the credits page: "Noto Emoji, Noto Sans and Noto Serif (c) Google and The Noto Project Authors; Great Vibes (c) The Great Vibes Pro
+Project Authors; used under the SIL Open Font License 1.1."
+
+Modifications: the variable fonts were instantiated at a fixed weight and width (Noto Sans and Noto Serif 400, Noto Emoji 600), overlapping contours were
+merged, and the outlines of the supported characters and the curated emoji were written as path data. The Reserved Font Names of the licences are not used
+for this data. Proprietary Apple or Google colour emoji images are never used.
