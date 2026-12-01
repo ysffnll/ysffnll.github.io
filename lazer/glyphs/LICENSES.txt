@@ -7,7 +7,7 @@ the SIL Open Font License, Version 1.1 (the text of each licence sits beside the
 
   font-sans-v1.json      Noto Sans, version 2.015      Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)   OFL-NotoSans.txt
   font-serif-v1.json     Noto Serif, version 2.015     Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)   OFL-NotoSerif.txt
-  font-script-v1.json    Great Vibes, version 1.103    Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)  OFL-GreatVibes.txt
+  font-script-v1.json    Great Vibes, version 1.103    Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)  OFL-GreatVibes.txt
   emoji-v1.json          Noto Emoji (monochrome, SemiBold instance, version 3.002)   Copyright 2013 Google LLC   OFL.txt
   icons-v1.json          MORYUNA icons: drawn by MORYUNA in code (src/lazer/render/icon-shapes.js); no third-party artwork.
 

@@ -1,0 +1,32 @@
+{
+  "built": "2026-11-30",
+  "cut": {
+    "starMag": 5.5,
+    "lineStarMag": 6.6,
+    "lineMatchDeg": 0.06,
+    "usPop": 10000,
+    "worldPop": 150000,
+    "coordDecimals": 2
+  },
+  "hyg": {
+    "url": "https://raw.githubusercontent.com/astronexus/HYG-Database/e4fd9c95381c6b5f34e465259cb4d2e1a7ff2e09/hyg/CURRENT/hygdata_v41.csv",
+    "commit": "e4fd9c95381c6b5f34e465259cb4d2e1a7ff2e09",
+    "sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd"
+  },
+  "constellationLines": {
+    "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/constellations.lines.json",
+    "commit": "7e720a3de062059d4c5400a379146a601d9010e0",
+    "sha256": "294f66bef5d5cf50b1e17f16d2efa1d97a15131612c68dd935adef6e7373e13c"
+  },
+  "geonames": {
+    "url": "https://download.geonames.org/export/dump/cities5000.zip",
+    "sha256": "14ff6de7293f62baf0290e14dc33a840226ba24b2502a4e54a0e91cb7b33113c"
+  },
+  "counts": {
+    "stars": 2870,
+    "constellations": 88,
+    "cities": 8590,
+    "zones": 253,
+    "unmatchedLineVertices": 0
+  }
+}

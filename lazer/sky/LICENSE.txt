@@ -1,0 +1,40 @@
+MORYUNA Laser Studio: Night Sky and Moon data
+=============================================
+
+The files in this folder are derived from three open datasets. Their licences require the notices below; they are also shown on the site's credits page.
+How the files are built (and from which pinned source versions): tools/lazer/build-sky.mjs, public/lazer/sky/SOURCES.json.
+
+1. stars-v1.bin  (star positions and brightness)
+   Source: HYG Database v4.1 by David Nash (astronexus), https://github.com/astronexus/HYG-Database, file hyg/CURRENT/hygdata_v41.csv at the commit recorded in SOURCES.json.
+   HYG combines the Hipparcos, Yale Bright Star and Gliese catalogues.
+   Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/
+   Changes made: only stars of magnitude 5.5 or brighter, plus the stars that constellation lines end on (up to magnitude 6.6), were kept; each star was reduced to
+   right ascension, declination, magnitude and its Hipparcos number (1,000,000 + the HYG row number for the few stars without one) and written as a compact binary file.
+   This derived file is therefore also licensed under CC BY-SA 4.0. The MORYUNA software that reads it is not affected by that licence.
+
+2. lines-v1.json  (constellation stick figures)
+   Source: d3-celestial by Olaf Frohn, https://github.com/ofrohn/d3-celestial, data/constellations.lines.json at the commit recorded in SOURCES.json.
+   Licence: BSD 3-Clause. Copyright (c) 2015, Olaf Frohn. All rights reserved.
+   Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+   1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+   2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other
+      materials provided with the distribution.
+   3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without
+      specific prior written permission.
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+   OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+   INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR
+   BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY
+   WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+   Changes made: every line vertex (a point on the sky) was matched to the nearest catalogued star (within 0.06 degree) and stored as that star's number; the lines were
+   written as lists of star numbers.
+
+3. cities-v1.json  (places for the date and place search)
+   Source: GeoNames, https://www.geonames.org, file cities5000 (cities with more than 5000 inhabitants) from https://download.geonames.org/export/dump/ (dump date in SOURCES.json).
+   Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+   Changes made: only US places with 10,000 or more inhabitants and places elsewhere with 150,000 or more were kept; each was reduced to name, US state or country code,
+   latitude and longitude (two decimals), IANA time zone and a size class.
+
+4. Astronomy Engine (the library that computes sidereal time, precession and the Moon)
+   Astronomy Engine 2.1.19 by Don Cross, https://github.com/cosinekitty/astronomy, MIT License. Copyright (c) 2019-2023 Don Cross.
+   The unmodified library and its licence text are in src/lazer/sky/vendor/ (astronomy.js, LICENSE-astronomy-engine.txt); it is loaded only when the Sky or Moon panel opens.
