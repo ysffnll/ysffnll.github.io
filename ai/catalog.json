@@ -1,5 +1,17 @@
 {
  "catalog": "moryuna-studio-catalog",
+ "aiCustomizations": [
+  {
+   "id": "engraving.sky",
+   "description": "Add the real star map for a known local date/time and location to an empty round disc face.",
+   "parameters": "{\"when\":\"YYYY-MM-DDTHH:mm\",\"tz\":\"IANA zone\",\"lat\":number,\"lon\":number,\"face\":\"front|back\"}"
+  },
+  {
+   "id": "engraving.moon",
+   "description": "Add the real moon phase for a known local date/time to an empty round disc face.",
+   "parameters": "{\"when\":\"YYYY-MM-DDTHH:mm\",\"tz\":\"IANA zone\",\"face\":\"front|back\"}"
+  }
+ ],
  "version": 1,
  "mcpServer": {
   "url": "https://mcp.moryuna.com/mcp",
