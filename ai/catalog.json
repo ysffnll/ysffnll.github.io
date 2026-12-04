@@ -3,13 +3,18 @@
  "aiCustomizations": [
   {
    "id": "engraving.sky",
-   "description": "Add the real star map for a known local date/time and location to an empty round disc face.",
-   "parameters": "{\"when\":\"YYYY-MM-DDTHH:mm\",\"tz\":\"IANA zone\",\"lat\":number,\"lon\":number,\"face\":\"front|back\"}"
+   "description": "Add a real star map for a known local date/time and location. Optional composition: classic, constellation or celestial.",
+   "parameters": "{\"when\":\"YYYY-MM-DDTHH:mm\",\"tz\":\"IANA zone\",\"lat\":number,\"lon\":number,\"face\":\"front|back\",\"composition\":\"classic|constellation|celestial (optional)\"}"
   },
   {
    "id": "engraving.moon",
    "description": "Add the real moon phase for a known local date/time to an empty round disc face.",
    "parameters": "{\"when\":\"YYYY-MM-DDTHH:mm\",\"tz\":\"IANA zone\",\"face\":\"front|back\"}"
+  },
+  {
+   "id": "engraving.two-moons",
+   "description": "Place two real moon phases side by side on one empty round disc face. Dates use noon UTC.",
+   "parameters": "{\"date\":\"YYYY-MM-DD\",\"date2\":\"YYYY-MM-DD\",\"face\":\"front|back\"}"
   }
  ],
  "version": 1,

@@ -6,6 +6,7 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "lang": "tr",
   "background_color": "#F5F0E8",
   "theme_color": "#F5F0E8",
