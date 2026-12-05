@@ -1,0 +1,1 @@
+export{r as designFromLink}from"./resolve-BsV_b0-O.js";
