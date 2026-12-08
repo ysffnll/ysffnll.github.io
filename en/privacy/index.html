@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Content-Security-Policy (decision D24): same reasoning as index.html, stricter because this page has no inline script, no
+         inline style and no blob or data image. Meta tags cannot carry frame-ancestors or report-uri. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5s2Olcyf45Ot99LFUqY2Cj2Meiejx8tzfxXPeU0NL20='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F5F0E8" />
+    <!-- Görünüm (src/theme.js, docs/guides/gorunum.md): sets <html data-theme="light|dark"> before the first paint from the stored choice (Sistem | Gündüz | Gece) and the system's colour scheme, so the page never flashes the other theme. Same rules as resolveTheme() in src/theme.js (a test runs this script against it); the build hashes its exact bytes into the policy above. -->
+    <meta name="color-scheme" content="light" />
+    <script id="theme-boot">(function(){var d=document.documentElement,c='system',q=/[?&]qaSession=([a-z0-9-]{8,64})(?:[&#]|$)/.exec(location.search),m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)');try{var v=localStorage.getItem((q?'jew-studio.qa.'+q[1]+'.':'')+'moryuna.gorunum.v1');if(v==='light'||v==='dark')c=v}catch(e){}var t=c==='system'?(m&&m.matches?'dark':'light'):c;d.setAttribute('data-theme',t);d.setAttribute('data-theme-choice',c);d.style.colorScheme=t;var s=document.querySelector('meta[name="color-scheme"]');if(s)s.setAttribute('content',t);if(t==='dark'){var b=document.querySelector('meta[name="theme-color"]');if(b)b.setAttribute('content','#241F1B')}})();</script>
+    <title>Privacy — MORYUNA</title>
+    <meta name="description" content="What the MORYUNA design studio stores on this device, what leaves the device, and how you can delete it all." />
+    <link rel="canonical" href="https://tasarla.moryuna.com/en/privacy/" />
+    <link rel="icon" href="/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/moryuna-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/moryuna-180.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script type="module" crossorigin src="/assets/gizlilik-CaGAuz_H.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-_cDwZYPf.js">
+    <link rel="modulepreload" crossorigin href="/assets/parts-BB2h7u-V.js">
+    <link rel="modulepreload" crossorigin href="/assets/part-manifest-uWAy88J1.js">
+    <link rel="modulepreload" crossorigin href="/assets/taxonomy-BhELzCWs.js">
+    <link rel="modulepreload" crossorigin href="/assets/profile-Dn8E3M5w.js">
+    <link rel="modulepreload" crossorigin href="/assets/entry-notice-DCM281pc.js">
+    <link rel="stylesheet" crossorigin href="/assets/brand-font-ClQOCUaS.css">
+    <link rel="stylesheet" crossorigin href="/assets/theme-night-DHBm9ooM.css">
+    <link rel="stylesheet" crossorigin href="/assets/gizlilik-gBL4W85w.css">
+  </head>
+  <body>
+    <main class="page">
+<div class="locale-body" data-locale-body="tr" lang="tr" hidden>
+<p class="back"><a href="/">← Tasarıma dön</a></p>
+<p class="draft" role="note">TASLAK: hukuki inceleme bekliyor</p>
+<p class="brand"><a href="/">MORYUNA</a></p>
+<h1>Gizlilik: bu cihazda ne saklıyoruz?</h1>
+<p class="lead">Tasarım stüdyosu çerez kullanmaz. Tasarımların yalnız bu cihazda, tarayıcının kendi kayıt alanında saklanır. Stüdyonun kendisi bu kayıtları bir sunucuya göndermez; bir şey gönderecekse sen, bir düğmeye dokunarak gönderirsin.</p>
+<ul class="facts"><li>Çerez yok: stüdyo hiçbir çerez yazmaz.</li><li>Tasarımların bu cihazda kalır; sen göndermedikçe cihazından çıkmaz.</li><li>Adresi açtığında yalnız tasarla.moryuna.com sunucusuyla konuşulur; üçüncü taraf yazı tipi, analiz, reklam ya da betik yok.</li></ul>
+<h2 id="saklanan">Bu cihazda saklananlar</h2>
+<h3 class="group">Tasarımlarını saklayan kayıtlar</h3><article class="item" id="kayit-recipe"><h3>Üzerinde çalıştığın tasarım</h3><dl>
+<dt>Ne tutuyor</dt><dd>Üzerinde çalıştığın tasarım: hangi parçanın hangi sırayla dizildiği, boyu ve adı.</dd>
+<dt>Neden</dt><dd>Sayfayı yenilediğinde ya da kapatıp açtığında tasarımın kaldığın yerden devam etsin.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar; süre sınırı yok.</dd>
+<dt>Ne zaman yazılır</dt><dd>Tasarımda her değişiklikte.</dd>
+<dt>Gerekli mi</dt><dd>Evet: bu olmadan bu işlev çalışmaz.</dd></dl></article><article class="item" id="kayit-library"><h3>Tasarımlarım (kaydettiğin tasarımlar)</h3><dl>
+<dt>Ne tutuyor</dt><dd>Tasarımlarım’a kaydettiğin tasarımlar ve sürümleri; bir tasarımın yerine başkasını açtığında önceki tasarımın otomatik yedeği (en çok üç).</dd>
+<dt>Neden</dt><dd>Kaydettiğin tasarımlara sonra dönebilmen.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>“Bu tasarımı kaydet”e bastığında ve bir tasarımı değiştirirken yedek için.</dd>
+<dt>Gerekli mi</dt><dd>Evet: bu olmadan bu işlev çalışmaz.</dd></dl></article>
+<h3 class="group">İsteğe bağlı kolaylıklar</h3><p class="note">Bunlar olmadan da her şey çalışır; yalnız küçük bir kolaylık sağlarlar.</p><article class="item" id="kayit-recipe-original"><h3>Eski tasarım biçiminin özgün kopyası</h3><dl>
+<dt>Ne tutuyor</dt><dd>Eski kayıt biçimindeki bir tasarımın ilk hâlinin birebir kopyası.</dd>
+<dt>Neden</dt><dd>Yeni kayıt biçimine geçerken özgün tasarım kaybolmasın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Yalnız eski biçimde bir tasarım üzerine ilk kez kaydedilirken.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-started"><h3>“Tasarıma başladım” işareti</h3><dl>
+<dt>Ne tutuyor</dt><dd>Tasarıma başladığını gösteren tek bir işaret (1).</dd>
+<dt>Neden</dt><dd>Bir sonraki ziyaretinde ilk ekran yerine kaldığın tasarımla açılsın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Bir modeli ilk kez düzenlediğinde ya da seçtiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-preferences"><h3>Burç ve renk tercihin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Seçtiğin burç ve renk tercihi; başka bir şey değil.</dd>
+<dt>Neden</dt><dd>Taşlar listesinde tercihine uyan taşlar öne çıksın, her seferinde yeniden seçmeyesin.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Burç ve renk tercihini kaydettiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-drag-hint"><h3>Sürükleme ipucu sayacı</h3><dl>
+<dt>Ne tutuyor</dt><dd>Sürükleme ipucunun kaç oturumda gösterildiği ve ilk sürüklemenin yapılıp yapılmadığı.</dd>
+<dt>Neden</dt><dd>İpucu en çok üç oturumda ve ilk sürüklemeden sonra bir daha görünmesin.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Düzenleme ekranı açıldığında ve ilk sürüklemede.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-move-tip"><h3>“Taşı ya da seç” ipucu sayacı</h3><dl>
+<dt>Ne tutuyor</dt><dd>“Taşı ya da seç” ipucunun kaç kez gösterildiği.</dd>
+<dt>Neden</dt><dd>İpucu yeterince gösterildikten sonra susması için.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>İpucu gösterildiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-locale"><h3>Dil seçimin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Seçtiğin dilin kodu (tr, en ya da es); başka bir şey değil.</dd>
+<dt>Neden</dt><dd>Siteyi bir sonraki açışında seçtiğin dilde karşılaşmak için.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Dili Menü’den seçtiğinde ya da adresteki ?lang= ile açıldığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-locale-reload"><h3>Dil değişiminde tasarımı taşıyan geçici kayıt</h3><dl>
+<dt>Ne tutuyor</dt><dd>Dili değiştirirken sayfa yeniden açıldığında geri alma adımlarının ve açık menünün bir kopyası.</dd>
+<dt>Neden</dt><dd>Dil değişince tasarımın geri alma geçmişi kaybolmasın.</dd>
+<dt>Ne kadar</dt><dd>Yeniden açılışta okunup silinir; en geç bir dakika.</dd>
+<dt>Ne zaman yazılır</dt><dd>Yalnız dili değiştirdiğin anda.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-demos"><h3>Kısa gösterimler</h3><dl>
+<dt>Ne tutuyor</dt><dd>Hangi kısa gösterimlerin bir kez oynatıldığı ve tamamlandığı.</dd>
+<dt>Neden</dt><dd>Bir gösterim seni her ziyarette yeniden karşılamasın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Bir kısa gösterim oynatıldığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-atmosphere"><h3>Atmosfer Stüdyosu ayarların</h3><dl>
+<dt>Ne tutuyor</dt><dd>Atmosfer görünümünün ayarları ve adını verip kaydettiğin görünümler (ilgili tasarımın bir kopyasıyla).</dd>
+<dt>Neden</dt><dd>Atmosfer’de kurduğun sahne bir sonraki açılışta da aynı olsun.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Atmosfer’de bir ayarı kaydettiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-gravur-tier"><h3>Atmosfer kalite seçimin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Atmosfer çizimi için seçtiğin kalite düzeyi.</dd>
+<dt>Neden</dt><dd>Seçtiğin kalite sonraki açılışta da geçerli olsun.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Kalite düzeyini değiştirdiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-gravur-ladder"><h3>Cihazın akıcılık ölçümü</h3><dl>
+<dt>Ne tutuyor</dt><dd>Cihazının Atmosfer çizimini ne kadar akıcı sürdürebildiğinden çıkan bir kademe sayısı (iki kayıt: hareket ve sürükleme).</dd>
+<dt>Neden</dt><dd>Yavaş bir cihazda sahne baştan uygun kalitede açılsın, takılmasın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar; ölçüm değiştikçe güncellenir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Atmosfer çizimi cihaza göre kalite kademesini değiştirdiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-atmosfer-ayar"><h3>Atmosfer sahnesinin bu cihaza göre ayarı</h3><dl>
+<dt>Ne tutuyor</dt><dd>Atmosfer sahnesinin bu cihazda hangi hafifletmelerle akıcı çalıştığı (gölge, kırılma, piksel oranı düzeyleri) ve Atmosferin bu cihazda en son açılamadığı bilgisi.</dd>
+<dt>Neden</dt><dd>Sahne bir sonraki açılışta cihazına uygun düzeyde başlasın, telefonu yormasın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar; ölçüm değiştikçe güncellenir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Atmosfer sahnesi kendini bu cihaza göre ayarladığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-notice"><h3>Gizlilik satırını kapattığın bilgisi</h3><dl>
+<dt>Ne tutuyor</dt><dd>Ekranın altındaki gizlilik satırını kapattığını (ya da bir tasarım kaydettiğini) gösteren tek bir işaret.</dd>
+<dt>Neden</dt><dd>Satır seni bir daha karşılamasın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Satırı kapattığında ya da ilk tasarımını kaydettiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-analytics-consent"><h3>Ölçüm tercihin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Ölçüm sorusuna verdiğin cevap: “kabul” ya da “reddet” (tek bir kelime). Tasarım, ad ya da kişisel bilgi içermez.</dd>
+<dt>Neden</dt><dd>Cevabın hatırlansın, soru seni tekrar karşılamasın; kabul etmediysen hiçbir şey ölçülmesin.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Ölçüm sorusunu ya da Görünüm › Ölçüm satırını cevapladığında. Hiç cevaplamazsan hiçbir şey yazılmaz.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-home-screen"><h3>Ana ekran önerisi</h3><dl>
+<dt>Ne tutuyor</dt><dd>Ziyaret sayın (en çok 2), son ziyaret zamanı, bir tasarım kaydettiğin bilgisi ve ana ekran önerisini en son ne zaman kapattığın ya da uygulamayı eklediğin.</dd>
+<dt>Neden</dt><dd>Öneri ilk ekranda çıkmasın, kapattıktan sonra yedi gün sessiz kalsın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Siteyi her yeni açışında, bir tasarım kaydettiğinde ve öneriyi kapattığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-ilham-device"><h3>İlham galerisi (yalnız galeri açıksa)</h3><dl>
+<dt>Ne tutuyor</dt><dd>Bu cihaza ait rastgele, adsız bir kimlik; beğendiğin tasarımların kodları ve galeride paylaştığın tasarımları geri çekebilmen için gereken gizli anahtar.</dd>
+<dt>Neden</dt><dd>Aynı tasarımı iki kez beğenmemen ve paylaştığın tasarımı geri çekebilmen için.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Galeride bir tasarımı beğendiğinde ya da bir tasarımı paylaştığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-theme"><h3>Görünüm seçimin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Menü’deki Görünüm seçimin: sistem, gündüz ya da gece (tek bir sözcük).</dd>
+<dt>Neden</dt><dd>Sayfa her açılışta seçtiğin görünümle başlasın; seçmediysen cihazının görünümünü izler.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Menü’de Görünüm’ü değiştirdiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-stage-quality"><h3>Görüntü kalitesi seçimin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Sahnede «Yüksek» ya da «Dengeli» görüntü kalitesini kendin seçtiysen, yalnızca bu seçim.</dd>
+<dt>Neden</dt><dd>Gündüz ve gece sahnesinin yansımalı yüksek ya da hafif görünümü sonraki açılışta da senin seçtiğin gibi olsun. Otomatik seçersen hiçbir şey saklanmaz.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Görüntü kalitesini Yüksek ya da Dengeli yaptığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-stage-depth"><h3>Alan derinliği seçimin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Sahnede alan derinliğini kendin «Açık» ya da «Kapalı» yaptıysan, yalnızca bu seçim.</dd>
+<dt>Neden</dt><dd>Seçtiğin alan derinliği sonraki açılışta da geçerli olsun. Otomatik seçersen hiçbir şey saklanmaz.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Alan derinliğini Açık ya da Kapalı yaptığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-sigils"><h3>Sahne simgeleri tercihin</h3><dl>
+<dt>Ne tutuyor</dt><dd>Sahnenin solundaki simgelerin gösterilip gösterilmediği (tek bir işaret: 1 ya da 0).</dd>
+<dt>Neden</dt><dd>Simgeleri gizlediysen sayfa her açılışta gizli başlasın.</dd>
+<dt>Ne kadar</dt><dd>Sen değiştirene ya da silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Sahnedeki simge düğmesine dokunduğunda.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-modeller-position-session"><h3>Modeller konumu, bu sekme</h3><dl>
+<dt>Ne tutuyor</dt><dd>Modeller ekranında baktığın tema, takı türü, önündeki modelin sırası ve yüklenen model sayısı.</dd>
+<dt>Neden</dt><dd>Sayfa yenilenince ya da Modeller yeniden açılınca aynı yerden devam edesin.</dd>
+<dt>Ne kadar</dt><dd>Sekmeyi kapatınca silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Modeller ekranında gezinirken.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-chooser-budget-session"><h3>Modeller bütçe seçimi, bu sekme</h3><dl>
+<dt>Ne tutuyor</dt><dd>Modeller ekranında seçtiğin bütçe üst sınırı (dolar olarak tek bir sayı).</dd>
+<dt>Neden</dt><dd>Başka bir temaya geçince ya da Modeller yeniden açılınca aynı bütçeyle gezmeye devam edesin.</dd>
+<dt>Ne kadar</dt><dd>Sekmeyi kapatınca silinir; «Hepsi» seçilince hemen silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Bütçe seçtiğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-drag-hint-session"><h3>Sürükleme ipucu, bu sekme</h3><dl>
+<dt>Ne tutuyor</dt><dd>Sürükleme ipucunun bu sekmede sayıldığını gösteren işaret (1).</dd>
+<dt>Neden</dt><dd>Aynı sekmede ipucu birden çok oturum sayılmasın.</dd>
+<dt>Ne kadar</dt><dd>Sekmeyi kapatınca silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Düzenleme ekranı ilk açıldığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-privacy-notice-seen-session"><h3>Gizlilik notu görüldü, bu sekme</h3><dl>
+<dt>Ne tutuyor</dt><dd>Gizlilik notunun bu sekmede bir kez görüldüğünü gösteren işaret (1).</dd>
+<dt>Neden</dt><dd>Gizlilik sayfasından tasarıma dönünce not aynı ziyarette yeniden çıkmasın.</dd>
+<dt>Ne kadar</dt><dd>Sekmeyi kapatınca silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Not göründükten sonra başka bir yere dokunulunca.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-save-base-session"><h3>Kayıt tabanı, bu sekme</h3><dl>
+<dt>Ne tutuyor</dt><dd>Bu sekmenin açtığı veya kaydettiği tasarımların Tasarımlarım’daki sürüm numarası.</dd>
+<dt>Neden</dt><dd>Aynı tasarım iki sekmede açıkken bir sekmenin kaydı ötekinin kaydını ezmesin; çakışınca ikisi de saklansın.</dd>
+<dt>Ne kadar</dt><dd>Sekmeyi kapatınca silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Bir tasarımı Tasarımlarım’a kaydedince veya oradan açınca.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-account-base"><h3>Hesap eşitleme izi</h3><dl>
+<dt>Ne tutuyor</dt><dd>Hesabınla en son eşitlenen tasarımların numaraları ve kısa parmak izleri (tasarımın kendisi değil).</dd>
+<dt>Neden</dt><dd>Aynı tasarımı iki cihazda değiştirdiğinde hangisinin yeni olduğunu anlamak için; hiçbir tasarım gereksiz yere kopyalanmasın.</dd>
+<dt>Ne kadar</dt><dd>Hesabından çıkış yapsan da kalır; “Bu cihazdaki verileri sil” ile silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Yalnız giriş yaptıysan, her eşitlemeden sonra.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-account-session"><h3>Hesap oturumu, bu sekme</h3><dl>
+<dt>Ne tutuyor</dt><dd>Giriş yaptıysan Shopify’ın verdiği oturum bilgileri (erişim ve yenileme anahtarları).</dd>
+<dt>Neden</dt><dd>Giriş yaptığın sürece hesabındaki tasarımlara ulaşabilmek için.</dd>
+<dt>Ne kadar</dt><dd>Sekmeyi kapatınca silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>Hesabım sayfasında giriş tamamlanınca.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-account-attempt"><h3>Giriş denemesi, bu sekme</h3><dl>
+<dt>Ne tutuyor</dt><dd>Girişe başlarken üretilen tek kullanımlık doğrulama değerleri.</dd>
+<dt>Neden</dt><dd>Shopify’ın giriş sayfasından döndüğünde girişi doğrulamak için.</dd>
+<dt>Ne kadar</dt><dd>Giriş dönüşünde ya da sekmeyi kapatınca silinir.</dd>
+<dt>Ne zaman yazılır</dt><dd>“Giriş yap”a dokunulunca.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-draft-fallback"><h3>Taslak yedeği</h3><dl>
+<dt>Ne tutuyor</dt><dd>Taslağının yedek kopyası.</dd>
+<dt>Neden</dt><dd>Tarayıcının yerel kayıt alanı dolarsa taslağın kaybolmasın.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Yalnız yerel kayıt alanı dolduğunda içerik yazılır; açılışta boş veritabanı oluşabilir.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-lazer-photo-consent"><h3>Fotoğraf kullanım onayı</h3><dl>
+<dt>Ne tutuyor</dt><dd>Lazer stüdyosunda fotoğraf eklerken “Bu fotoğrafı kullanma hakkına sahibim” kutusunu işaretlediğin.</dd>
+<dt>Neden</dt><dd>Her fotoğrafta kutuyu yeniden işaretlemek zorunda kalmaman için.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Kutuyu işaretlediğinde.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-person-profile"><h3>Kişi bilgileri</h3><dl>
+<dt>Ne tutuyor</dt><dd>Hediye edeceğin kişinin adı ya da kısa mesajı, doğum tarihi, istersen doğum saati, doğum yeri ve sevdiği renk.</dd>
+<dt>Neden</dt><dd>Hediye bulucu, doğum tarihi, filtreler ve lazer gökyüzü her seferinde aynı bilgiyi yeniden sormasın diye.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar.</dd>
+<dt>Ne zaman yazılır</dt><dd>Bu bilgileri yazdığında ya da seçtiğinde. Yalnız bu cihazda durur; hiçbir yere gönderilmez.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-lazer-photos"><h3>Lazer stüdyosu fotoğrafları</h3><dl>
+<dt>Ne tutuyor</dt><dd>Gravür için eklediğin fotoğraflar (küçültülmüş kopya, küçük bir önizleme resmiyle), bunlardan hazırlanan gravür görselleri ve «Fotoğraflarım» listesi. Bir tasarım bağlantısıyla gelen gravür görseli de burada durur.</dd>
+<dt>Neden</dt><dd>Sayfayı yenilediğinde, tasarıma döndüğünde ya da başka bir ürüne geçtiğinde fotoğrafın yine orada olsun, yeniden işlenmeden seçebilesin. Fotoğraf, sipariş verene kadar cihazından çıkmaz; bir tasarımı paylaşırsan bağlantıya fotoğrafın kendisi değil, gravür görseli girer.</dd>
+<dt>Ne kadar</dt><dd>Sen silene kadar («Fotoğraflarım»dan tek tek silebilirsin). Safari, yedi gün açılmayan sitelerin kayıtlarını silebilir; bunun için yedek indirebilirsin.</dd>
+<dt>Ne zaman yazılır</dt><dd>Gravür için bir fotoğraf eklediğinde, düzenlediğinde ya da gravür görseli içeren bir bağlantı açtığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article><article class="item" id="kayit-history"><h3>Tarayıcı geçmişi girdileri</h3><dl>
+<dt>Ne tutuyor</dt><dd>Açık pencere ve sayfa katmanlarını sayan küçük bir durum (tasarım içeriği yok).</dd>
+<dt>Neden</dt><dd>Telefonda Geri düğmesi önce açık pencereyi kapatsın, sonra sayfadan çıksın; paylaşılan bir bağlantı açıldıktan sonra adresten tasarım kodu silinsin.</dd>
+<dt>Ne kadar</dt><dd>Sekmeyi kapatınca biter.</dd>
+<dt>Ne zaman yazılır</dt><dd>Pencere ya da katman açıldığında.</dd>
+<dt>Gerekli mi</dt><dd>Hayır: yalnız bir kolaylık.</dd></dl></article>
+<p class="note">Atölye sahibinin ya da otomatik testlerin kullandığı kayıtlar (Atölye görünümü işareti; Test oturumu kopyaları; Atölye stok denemesi numarası) alışveriş yapan kişinin cihazında bulunmaz; yalnız adreste özel bir parametre ya da gizli bir açılış yoluyla yazılırlar.</p>
+<h2 id="disari">Cihazdan dışarı çıkanlar</h2>
+<div class="hosts"><article class="item"><h3>tasarla.moryuna.com</h3><dl>
+<dt>Ne zaman</dt><dd>Sayfa açılırken ve parçalar, resimler, 3B modeller yüklenirken.</dd><dt>Ne görür</dt><dd>Her web sunucusunun gördüğü olağan veriler: IP adresin, tarayıcı türün, istenen dosya adı ve zaman. Tasarımın bu isteklerde yoktur.</dd><dt>Not</dt><dd>Siteyi GitHub Pages barındırır ve GitHub’ın kendi dağıtım ağından sunar; alan adının DNS kaydı Cloudflare’dedir.</dd></dl></article><article class="item"><h3>wa.me</h3><dl>
+<dt>Ne zaman</dt><dd>Yalnız “Soru sor”a dokunduğunda yeni sekmede açılır.</dd><dt>Ne görür</dt><dd>WhatsApp, o bağlantının hazırladığı kısa selamı ve tasarım bağlantını, mesajı sen gönderdiğinde görür.</dd></dl></article><article class="item"><h3>cihazın paylaş menüsü</h3><dl>
+<dt>Ne zaman</dt><dd>Yalnız “Diğer”e dokunduğunda.</dd><dt>Ne görür</dt><dd>Metni ve bağlantıyı cihazın kendi paylaş menüsüne verir; seçtiğin uygulama onu alır.</dd></dl></article><article class="item"><h3>moryuna-481ynk8j.myshopify.com</h3><dl>
+<dt>Ne zaman</dt><dd>Yalnız siparişler açıkken “Sipariş ver”e dokunduğunda; sayfa açılırken ya da tasarlarken hiçbir istek gitmez.</dd><dt>Ne görür</dt><dd>Mağaza, sepetteki parçaları ve tasarım bağlantını görür; ödemeyi onun sayfasında yaparsın.</dd></dl></article><article class="item"><h3>shopify.com</h3><dl>
+<dt>Ne zaman</dt><dd>Yalnız Hesabım sayfasında “Giriş yap”a dokunduğunda ve giriş yaptıktan sonra hesabını eşitlerken; tasarlarken hiçbir istek gitmez.</dd><dt>Ne görür</dt><dd>Shopify, giriş yaptığın e-postayı ve hesabına kaydettiğin tasarımları görür. Giriş bilgilerin bu sitede saklanmaz.</dd><dt>Not</dt><dd>Giriş, mağazanın Shopify hesabıyla yapılır; adres önce mağazanın kendi adresinden (myshopify.com) sorulur.</dd></dl></article><article class="item"><h3>api.moryuna.com</h3><dl>
+<dt>Ne zaman</dt><dd>Yalnız İlham galerisi açıksa ve sen galeriyi açtığında, bir tasarımı beğendiğinde ya da “Galeriye gönder”e dokunduğunda.</dd><dt>Ne görür</dt><dd>Galeri sunucusu IP adresini yalnız bir karma (hash) olarak saklar. Paylaştığın tasarımı, herkese açık adını ve notunu, onaydan sonra herkes görür. Tasarımda kazınmış fotoğraf varsa onun işlenmiş kazıma görüntüsü de gönderilir, ama galeride hiç gösterilmez; yalnızca MORYUNA üretim için saklar ve 1 yıl sonra siler. E-posta ya da hesap istenmez.</dd><dt>Not</dt><dd>Sunucu Cloudflare’dedir. Bot denetimi için Cloudflare Turnstile yalnız “Galeriye gönder” penceresi açıldığında yüklenir.</dd></dl></article><article class="item"><h3>go.moryuna.com</h3><dl>
+<dt>Ne zaman</dt><dd>Yalnız canlı sitede, bir tasarımı paylaşmak ya da bağlantısını kopyalamak için “Paylaş”a dokunduğunda (go.moryuna.com adresi api.moryuna.com üzerinden istenir).</dd><dt>Ne görür</dt><dd>Kısa bağlantının çalışması için tasarımın kendisi MORYUNA sunucusunda saklanır: parçalar, varsa kazıma yazısı ve kazınmış fotoğraf. IP adresin yalnız bir karma (hash) olarak tutulur; ad, e-posta ya da hesap yoktur. Kısa bağlantıyı açan herkes tasarımı görür.</dd><dt>Not</dt><dd>Kazınmış fotoğraflı tasarımların kısa bağlantıları oluşturulduktan 1 yıl sonra silinir; fotoğrafsız olanlar kalır. Sunucu Cloudflare’dedir. İstek yavaşsa ya da başarısız olursa uzun bağlantı kullanılır ve hiçbir şey saklanmaz.</dd></dl></article></div>
+<p class="note">Tasarımın bir bağlantıyla paylaşılırsa tasarım, bağlantının “#” işaretinden sonraki kısmında taşınır; tarayıcılar bu kısmı sunucuya göndermez. Bu stüdyoda şunlar yoktur: çerez, service worker, Cache API, üçüncü taraf yazı tipi, analiz hizmeti, reklam, üçüncü taraf betik.</p>
+<h2 id="sil">Bu cihazdaki verileri sil</h2>
+<p>Yukarıda sayılan tüm kayıtları bu cihazdan siler: taslağın, Tasarımlarım’a kaydettiklerin ve tercihlerin gider. Geri alınamaz. İstersen önce tasarımlarını indir.</p>
+<div class="delete" data-clear-root>
+<button type="button" class="btn" data-clear-start hidden>Bu cihazdaki verileri sil</button>
+<div class="confirm" data-clear-confirm hidden role="group" aria-label="Silmeyi onayla"><p><strong>Emin misin?</strong> Bu cihazdaki tüm stüdyo kayıtları silinecek.</p>
+<button type="button" class="btn btn-danger" data-clear-yes>Evet, hepsini sil</button> <button type="button" class="btn" data-clear-no>Vazgeç</button></div>
+<p class="result" data-clear-result role="status" aria-live="polite"></p>
+<noscript><p class="note">Silme düğmesi için JavaScript gerekir. Tarayıcının site verilerini silme ayarını da kullanabilirsin.</p></noscript></div>
+<details class="tech"><summary>Teknik ayrıntı: kayıt adları</summary><p class="note">Kayıt adları iç tanımlardır; hepsi bu sayfanın kaynağı olan listeden üretilir.</p><ul><li><code>jew-studio.recipe.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.recipe.v1.original</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.started.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.design-preferences.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.surukle-ipucu.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.tasi-sec-ipucu.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.locale.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.locale.reload.v1</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>moryuna.kisa-gosterim.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.atmosphere.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.gravur-tier.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.gravur-ladder.v1 ve jew-studio.gravur-ladder.v1.…</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.atmosfer-ayar.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.gizlilik-notu.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.olcum-izni.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.ana-ekran.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.ilham-cihaz.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.gorunum.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.sahne-kalite.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.sahne-derinlik.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.simgeler.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>jew-studio.owner-mode.v1</code> · Tarayıcının yerel kayıt alanı · yalnız atölye görünümü</li><li><code>jew-studio.drag-hint.v1</code> · Tarayıcının yerel kayıt alanı · ayrılmış, yazılmıyor · yalnız test</li><li><code>jew-studio.qa.</code> · Tarayıcının yerel kayıt alanı · yalnız test</li><li><code>jew-studio.modeller.position.v1</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>moryuna.chooser.budget.v1</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>moryuna.surukle-ipucu.oturum</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>moryuna.gizlilik-notu.v1.seen</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>moryuna.kayit-tabani.oturum</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>moryuna.hesap.eslesme.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.hesap.oturum.v1</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>moryuna.hesap.deneme.v1</code> · Sekme belleği (sekme kapanınca silinir)</li><li><code>jew.stock-trial:</code> · Sekme belleği (sekme kapanınca silinir) · yalnız atölye görünümü</li><li><code>jew-studio.design-library (designs, revisions)</code> · Tarayıcı veritabanı</li><li><code>jew-studio.draft-fallback (drafts)</code> · Tarayıcı veritabanı</li><li><code>moryuna.lazer.photoConsent</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna.kisi-bilgileri.v1</code> · Tarayıcının yerel kayıt alanı</li><li><code>moryuna-lazer (assets)</code> · Tarayıcı veritabanı</li><li><code>tarayıcı geçmişi girdileri</code> · Tarayıcı geçmişi</li></ul></details>
+<p class="note credits"><a href="/lisanslar/">Lisanslar ve emeği geçenler</a></p>
+<p class="back"><a href="/">Stüdyoya dön</a></p>
+<p class="note small">Bu sayfa, stüdyonun kodundaki kayıt listesinden otomatik üretilir.</p>
+</div>
+<div class="locale-body" data-locale-body="en" lang="en">
+<p class="back"><a href="/">← Back to your design</a></p>
+<p class="draft" role="note">DRAFT: pending legal review</p>
+<p class="brand"><a href="/">MORYUNA</a></p>
+<h1>Privacy: what do we store on this device?</h1>
+<p class="lead">The design studio does not use cookies. Your designs are stored only on this device, in your browser’s own storage. The studio itself does not send these records to a server. If anything is sent, you send it by tapping a button.</p>
+<ul class="facts"><li>No cookies: the studio does not write any cookies.</li><li>Your designs stay on this device. They do not leave it unless you send them.</li><li>When you open the site, your browser communicates only with the tasarla.moryuna.com server. There are no third-party fonts, analytics, ads or scripts.</li></ul>
+<h2 id="saklanan">What is stored on this device</h2>
+<h3 class="group">Records that store your designs</h3><article class="item" id="kayit-recipe"><h3>The design you are working on</h3><dl>
+<dt>What it stores</dt><dd>The design you are working on: which parts are arranged in which order, its size and its name.</dd>
+<dt>Why</dt><dd>So you can pick up where you left off when you refresh the page or close and reopen it.</dd>
+<dt>How long</dt><dd>Until you delete it; no time limit.</dd>
+<dt>When it is written</dt><dd>Every time you change the design.</dd>
+<dt>Is it needed?</dt><dd>Yes: this feature does not work without it.</dd></dl></article><article class="item" id="kayit-library"><h3>My designs (your saved designs)</h3><dl>
+<dt>What it stores</dt><dd>The designs and their versions that you save in My designs, plus an automatic backup of the previous design when you open another in its place (up to three backups).</dd>
+<dt>Why</dt><dd>So you can return to your saved designs later.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When you tap “Save this design”, and to make a backup when replacing a design.</dd>
+<dt>Is it needed?</dt><dd>Yes: this feature does not work without it.</dd></dl></article>
+<h3 class="group">Optional conveniences</h3><p class="note">Everything works without these, too. They just make things a little easier.</p><article class="item" id="kayit-recipe-original"><h3>Original copy of the old design format</h3><dl>
+<dt>What it stores</dt><dd>An exact copy of the original version of a design in the old storage format.</dd>
+<dt>Why</dt><dd>So the original design is not lost when switching to the new storage format.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>Only the first time a design in the old format is overwritten.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-started"><h3>“I started designing” flag</h3><dl>
+<dt>What it stores</dt><dd>A single flag (1) showing that you have started designing.</dd>
+<dt>Why</dt><dd>So your next visit opens the design you left off with instead of the first screen.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When you first edit or select a model.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-preferences"><h3>Your zodiac sign and color preference</h3><dl>
+<dt>What it stores</dt><dd>Your chosen zodiac sign and color preference; nothing else.</dd>
+<dt>Why</dt><dd>So stones that match your preferences appear first in the stone list and you do not have to choose again each time.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you save your zodiac sign and color preference.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-drag-hint"><h3>Drag hint counter</h3><dl>
+<dt>What it stores</dt><dd>How many sessions the drag hint has been shown in and whether you have dragged for the first time.</dd>
+<dt>Why</dt><dd>So the hint appears in no more than three sessions and never appears again after your first drag.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When the editing screen opens and on your first drag.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-move-tip"><h3>“Move or select” hint counter</h3><dl>
+<dt>What it stores</dt><dd>How many times the “Move or select” hint has been shown.</dd>
+<dt>Why</dt><dd>So the hint stops appearing once it has been shown enough times.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When the hint is shown.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-locale"><h3>Your language choice</h3><dl>
+<dt>What it stores</dt><dd>The code for your chosen language (tr, en or es); nothing else.</dd>
+<dt>Why</dt><dd>So the site opens in your chosen language the next time you visit.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you select the language from Menu or open the site with ?lang= in the URL.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-locale-reload"><h3>Temporary record that carries your design across a language change</h3><dl>
+<dt>What it stores</dt><dd>A copy of your undo steps and the open menu for when the page reopens as you change language.</dd>
+<dt>Why</dt><dd>So your design’s undo history is not lost when you change language.</dd>
+<dt>How long</dt><dd>Read and deleted when the page reopens; within one minute at most.</dd>
+<dt>When it is written</dt><dd>Only when you change language.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-demos"><h3>Quick demos</h3><dl>
+<dt>What it stores</dt><dd>Which quick demos have been played once and completed.</dd>
+<dt>Why</dt><dd>So a demo does not greet you again on every visit.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When a quick demo is played.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-atmosphere"><h3>Your Atmosphere Studio settings</h3><dl>
+<dt>What it stores</dt><dd>Atmosphere appearance settings and the looks you have named and saved (with a copy of the related design).</dd>
+<dt>Why</dt><dd>So the scene you set up in Atmosphere is the same the next time you open the studio.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When you save a setting in Atmosphere.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-gravur-tier"><h3>Your Atmosphere quality choice</h3><dl>
+<dt>What it stores</dt><dd>The quality level you chose for rendering Atmosphere.</dd>
+<dt>Why</dt><dd>So your chosen quality level still applies the next time you open the studio.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you change the quality level.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-gravur-ladder"><h3>Your device’s rendering performance measurement</h3><dl>
+<dt>What it stores</dt><dd>A tier number based on how smoothly your device can keep rendering Atmosphere (two records: motion and dragging).</dd>
+<dt>Why</dt><dd>So the scene opens at a suitable quality level from the start on a slow device, without stuttering.</dd>
+<dt>How long</dt><dd>Until you delete it; updated as the measurement changes.</dd>
+<dt>When it is written</dt><dd>When Atmosphere rendering changes the quality tier to suit the device.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-atmosfer-ayar"><h3>Atmosphere scene settings for this device</h3><dl>
+<dt>What it stores</dt><dd>Which settings reduce the rendering load so the Atmosphere scene runs smoothly on this device (shadow, refraction and pixel ratio levels), and whether Atmosphere failed to open on this device the last time.</dd>
+<dt>Why</dt><dd>So the scene starts at a level suited to your device the next time you open it, without straining your phone.</dd>
+<dt>How long</dt><dd>Until you delete it; updated as the measurement changes.</dd>
+<dt>When it is written</dt><dd>When the Atmosphere scene adjusts itself to this device.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-notice"><h3>Record that you dismissed the privacy notice</h3><dl>
+<dt>What it stores</dt><dd>A single flag showing that you dismissed the privacy notice at the bottom of the screen (or saved a design).</dd>
+<dt>Why</dt><dd>So the notice does not appear again to greet you.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When you dismiss the notice or save your first design.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-analytics-consent"><h3>Your measurement choice</h3><dl>
+<dt>What it stores</dt><dd>Your answer to the measurement question: “accept” or “decline” (one word). It holds no design, name or personal detail.</dd>
+<dt>Why</dt><dd>So your answer is remembered and the question does not come back; if you did not accept, nothing is measured.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you answer the measurement question or the Appearance › Measurement row. If you never answer, nothing is written.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-home-screen"><h3>Home screen suggestion</h3><dl>
+<dt>What it stores</dt><dd>Your visit count (up to 2), the time of your last visit, whether you have saved a design, and when you last dismissed the home screen suggestion or added the app.</dd>
+<dt>Why</dt><dd>So the suggestion does not appear on the first screen and stays hidden for seven days after you dismiss it.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>Each time you open the site anew, save a design or dismiss the suggestion.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-ilham-device"><h3>Inspiration gallery (only when the gallery is open)</h3><dl>
+<dt>What it stores</dt><dd>A random, nameless identifier for this device, the codes of the designs you liked, and the secret needed to withdraw designs you shared to the gallery.</dd>
+<dt>Why</dt><dd>So you cannot like the same design twice and can withdraw a design you shared.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When you like a design in the gallery or share a design.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-theme"><h3>Your Appearance choice</h3><dl>
+<dt>What it stores</dt><dd>Your Appearance choice in Menu: System, Day or Night (a single word).</dd>
+<dt>Why</dt><dd>So the page opens with your chosen appearance every time. If you have not made a choice, it follows your device’s appearance.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you change Appearance in Menu.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-stage-quality"><h3>Your image quality choice</h3><dl>
+<dt>What it stores</dt><dd>Only if you chose High or Balanced image quality on the stage yourself: that one choice.</dd>
+<dt>Why</dt><dd>So the day and night stage keeps the glossy-floor or the light look you picked the next time you open the studio. If you pick Automatic nothing is stored.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you set image quality to High or Balanced.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-stage-depth"><h3>Your depth of field choice</h3><dl>
+<dt>What it stores</dt><dd>Only if you set depth of field to On or Off on the stage yourself: that one choice.</dd>
+<dt>Why</dt><dd>So your chosen depth of field still applies the next time you open the studio. If you pick Automatic nothing is stored.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you set depth of field to On or Off.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-sigils"><h3>Your scene symbol preference</h3><dl>
+<dt>What it stores</dt><dd>Whether the symbols on the left of the scene are shown (a single flag: 1 or 0).</dd>
+<dt>Why</dt><dd>So the symbols stay hidden whenever the page opens if you have hidden them.</dd>
+<dt>How long</dt><dd>Until you change or delete it.</dd>
+<dt>When it is written</dt><dd>When you tap the symbol button on the scene.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-modeller-position-session"><h3>Position in Models, this tab</h3><dl>
+<dt>What it stores</dt><dd>The theme and jewelry type you are browsing in Models, the position of the model in front of you, and the number of models loaded.</dd>
+<dt>Why</dt><dd>So you can pick up where you left off when the page is refreshed or Models is reopened.</dd>
+<dt>How long</dt><dd>Deleted when you close the tab.</dd>
+<dt>When it is written</dt><dd>While you browse the Models screen.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-chooser-budget-session"><h3>Budget choice in Models, this tab</h3><dl>
+<dt>What it stores</dt><dd>The maximum budget you chose in Models (a single number in US dollars).</dd>
+<dt>Why</dt><dd>So you can keep browsing with the same budget when you switch themes or reopen Models.</dd>
+<dt>How long</dt><dd>Deleted when you close the tab; deleted immediately when you select “All”.</dd>
+<dt>When it is written</dt><dd>When you choose a budget.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-drag-hint-session"><h3>Drag hint, this tab</h3><dl>
+<dt>What it stores</dt><dd>A flag (1) showing that the drag hint has been counted in this tab.</dd>
+<dt>Why</dt><dd>So the hint is not counted as more than one session in the same tab.</dd>
+<dt>How long</dt><dd>Deleted when you close the tab.</dd>
+<dt>When it is written</dt><dd>When the editing screen first opens.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-privacy-notice-seen-session"><h3>Privacy notice seen, this tab</h3><dl>
+<dt>What it stores</dt><dd>A flag (1) showing that the privacy notice has been seen once in this tab.</dd>
+<dt>Why</dt><dd>So the notice does not appear again during the same visit when you return to your design from the privacy page.</dd>
+<dt>How long</dt><dd>Deleted when you close the tab.</dd>
+<dt>When it is written</dt><dd>When you tap somewhere else after the notice appears.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-save-base-session"><h3>Saved version reference, this tab</h3><dl>
+<dt>What it stores</dt><dd>The version number in My designs of designs opened or saved by this tab.</dd>
+<dt>Why</dt><dd>So when the same design is open in two tabs, saving in one does not overwrite the saved design from the other. If there is a conflict, both are kept.</dd>
+<dt>How long</dt><dd>Deleted when you close the tab.</dd>
+<dt>When it is written</dt><dd>When you save a design to My designs or open one from there.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-account-base"><h3>Account sync marker</h3><dl>
+<dt>What it stores</dt><dd>The numbers and short fingerprints of the designs last synced with your account (not the designs themselves).</dd>
+<dt>Why</dt><dd>To tell which version is newer when you changed the same design on two devices, so no design is copied needlessly.</dd>
+<dt>How long</dt><dd>Stays even after you sign out; deleted by “Delete the data on this device”.</dd>
+<dt>When it is written</dt><dd>Only if you signed in, after each sync.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-account-session"><h3>Account session, this tab</h3><dl>
+<dt>What it stores</dt><dd>If you signed in, the session details Shopify issued (access and refresh tokens).</dd>
+<dt>Why</dt><dd>So the designs in your account stay reachable while you are signed in.</dd>
+<dt>How long</dt><dd>Deleted when the tab closes.</dd>
+<dt>When it is written</dt><dd>When sign-in finishes on the My account page.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-account-attempt"><h3>Sign-in attempt, this tab</h3><dl>
+<dt>What it stores</dt><dd>One-time verification values made when sign-in starts.</dd>
+<dt>Why</dt><dd>To verify the sign-in when you return from Shopify’s sign-in page.</dd>
+<dt>How long</dt><dd>Deleted when you return from sign-in or when the tab closes.</dd>
+<dt>When it is written</dt><dd>When you tap “Sign in”.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-draft-fallback"><h3>Draft backup</h3><dl>
+<dt>What it stores</dt><dd>A backup copy of your draft.</dd>
+<dt>Why</dt><dd>So your draft is not lost if the browser’s local storage fills up.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>Content is written only when local storage is full. An empty database may be created when the studio opens.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-lazer-photo-consent"><h3>Photo permission checkbox</h3><dl>
+<dt>What it stores</dt><dd>That you checked “I have the right to use this photo” when adding a photo in the laser studio.</dd>
+<dt>Why</dt><dd>So you do not have to check it again for every photo.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When you check the box.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-person-profile"><h3>Personal details</h3><dl>
+<dt>What it stores</dt><dd>The name or short message, birth date, optional birth time, birth place and favorite color of the person the piece is for.</dd>
+<dt>Why</dt><dd>So the gift finder, the birth-date start, the filters and the laser sky do not ask the same thing again.</dd>
+<dt>How long</dt><dd>Until you delete it.</dd>
+<dt>When it is written</dt><dd>When you type or pick these details. It stays on this device only and is never sent anywhere.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-lazer-photos"><h3>Laser studio photos</h3><dl>
+<dt>What it stores</dt><dd>The photos you add for engraving (a reduced copy with a small preview picture), the engraving images made from them and the «My photos» list. An engraving image that arrives with a design link is kept here too.</dd>
+<dt>Why</dt><dd>So your photo is still there when you reload the page, return to the design or move to another piece, and you can pick it again without processing it again. The photo does not leave your device until you order; if you share a design, the link carries the engraving image, not the photo itself.</dd>
+<dt>How long</dt><dd>Until you delete it (one by one from «My photos»). Safari may clear a site&#39;s records after seven days without a visit; you can download a backup for that.</dd>
+<dt>When it is written</dt><dd>When you add or edit a photo for engraving, or open a link that carries an engraving image.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article><article class="item" id="kayit-history"><h3>Browser history entries</h3><dl>
+<dt>What it stores</dt><dd>A small piece of state that counts open dialogs and page layers (no design content).</dd>
+<dt>Why</dt><dd>So the Back button on your phone closes the open dialog first, then leaves the page, and so the design code is removed from the URL after a shared link is opened.</dd>
+<dt>How long</dt><dd>Ends when you close the tab.</dd>
+<dt>When it is written</dt><dd>When a dialog or layer opens.</dd>
+<dt>Is it needed?</dt><dd>No: it just makes things easier.</dd></dl></article>
+<p class="note">Records used by the workshop owner or automated tests (Workshop mode flag; Test session copies; Workshop stock test number) are not present on a shopper’s device. They are written only through a special parameter in the URL or a hidden way of opening the studio.</p>
+<h2 id="disari">What leaves the device</h2>
+<div class="hosts"><article class="item"><h3>tasarla.moryuna.com</h3><dl>
+<dt>When</dt><dd>When the page opens and parts, images and 3D models are loaded.</dd><dt>What it sees</dt><dd>The usual data any web server sees: your IP address, browser type, requested file name and time. Your design is not included in these requests.</dd><dt>Note</dt><dd>GitHub Pages hosts the site and serves it through GitHub’s own delivery network. The domain’s DNS record is with Cloudflare.</dd></dl></article><article class="item"><h3>wa.me</h3><dl>
+<dt>When</dt><dd>Opens in a new tab only when you tap “Ask a question”.</dd><dt>What it sees</dt><dd>WhatsApp sees the short greeting prepared by that link and your design link when you send the message.</dd></dl></article><article class="item"><h3>the device’s share menu</h3><dl>
+<dt>When</dt><dd>Only when you tap “More”.</dd><dt>What it sees</dt><dd>The studio passes the text and link to the device’s own share menu. The app you choose receives them.</dd></dl></article><article class="item"><h3>moryuna-481ynk8j.myshopify.com</h3><dl>
+<dt>When</dt><dd>Only when orders are open and you tap “Place order”. No requests are sent when the page opens or while you are designing.</dd><dt>What it sees</dt><dd>The store sees the parts in your cart and your design link. You pay on its page.</dd></dl></article><article class="item"><h3>shopify.com</h3><dl>
+<dt>When</dt><dd>Only when you tap “Sign in” on the My account page and, once signed in, while your account is synced; nothing is requested while you design.</dd><dt>What it sees</dt><dd>Shopify sees the e-mail you sign in with and the designs you saved to your account. Your sign-in details are not kept on this site.</dd><dt>Note</dt><dd>Sign-in uses our store’s Shopify account; the address is first looked up at the store’s own address (myshopify.com).</dd></dl></article><article class="item"><h3>api.moryuna.com</h3><dl>
+<dt>When</dt><dd>Only when the Inspiration gallery is open and you open it, like a design or tap “Send to the gallery”.</dd><dt>What it sees</dt><dd>The gallery server keeps your IP address only as a hash. The design you share, your public name and note are visible to everyone once approved. If the design has an engraved photo, its processed engraving image is sent too, but it is never shown in the gallery; MORYUNA keeps it only for production and deletes it after 1 year. No e-mail or account is asked for.</dd><dt>Note</dt><dd>The server is on Cloudflare. Cloudflare Turnstile, the bot check, is loaded only when the “Send to the gallery” window opens.</dd></dl></article><article class="item"><h3>go.moryuna.com</h3><dl>
+<dt>When</dt><dd>Only on the live site, when you tap “Share” to share a design or copy its link (go.moryuna.com is requested through api.moryuna.com).</dd><dt>What it sees</dt><dd>For the short link to work, the design itself is stored on MORYUNA’s server: the parts, any engraved text and the engraved photo. Your IP address is kept only as a hash; there is no name, e-mail or account. Anyone who opens the short link sees the design.</dd><dt>Note</dt><dd>Short links of designs with an engraved photo are deleted 1 year after they are created; links without a photo stay. The server is on Cloudflare. If the request is slow or fails, the long link is used and nothing is stored.</dd></dl></article></div>
+<p class="note">If your design is shared through a link, the design is carried in the part of the link after the “#” sign. Browsers do not send this part to the server. This studio has none of the following: cookies, service worker, Cache API, third-party fonts, an analytics service, ads, third-party scripts.</p>
+<h2 id="sil">Delete data on this device</h2>
+<p>This deletes all the records listed above from this device: your draft, what you have saved in My designs, and your preferences. This cannot be undone. You can download your designs first if you want.</p>
+<div class="delete" data-clear-root>
+<button type="button" class="btn" data-clear-start hidden>Delete data on this device</button>
+<div class="confirm" data-clear-confirm hidden role="group" aria-label="Confirm deletion"><p><strong>Are you sure?</strong> All studio records on this device will be deleted.</p>
+<button type="button" class="btn btn-danger" data-clear-yes>Yes, delete everything</button> <button type="button" class="btn" data-clear-no>Cancel</button></div>
+<p class="result" data-clear-result role="status" aria-live="polite"></p>
+<noscript><p class="note">The delete button requires JavaScript. You can also use your browser’s setting for deleting site data.</p></noscript></div>
+<details class="tech"><summary>Technical details: record names</summary><p class="note">Record names are internal identifiers. They all come from the list used to generate this page.</p><ul><li><code>jew-studio.recipe.v1</code> · Browser’s local storage</li><li><code>jew-studio.recipe.v1.original</code> · Browser’s local storage</li><li><code>jew-studio.started.v1</code> · Browser’s local storage</li><li><code>jew-studio.design-preferences.v1</code> · Browser’s local storage</li><li><code>moryuna.surukle-ipucu.v1</code> · Browser’s local storage</li><li><code>moryuna.tasi-sec-ipucu.v1</code> · Browser’s local storage</li><li><code>moryuna.locale.v1</code> · Browser’s local storage</li><li><code>moryuna.locale.reload.v1</code> · Tab memory (deleted when the tab closes)</li><li><code>moryuna.kisa-gosterim.v1</code> · Browser’s local storage</li><li><code>jew-studio.atmosphere.v1</code> · Browser’s local storage</li><li><code>jew-studio.gravur-tier.v1</code> · Browser’s local storage</li><li><code>jew-studio.gravur-ladder.v1 and jew-studio.gravur-ladder.v1.…</code> · Browser’s local storage</li><li><code>jew-studio.atmosfer-ayar.v1</code> · Browser’s local storage</li><li><code>moryuna.gizlilik-notu.v1</code> · Browser’s local storage</li><li><code>moryuna.olcum-izni.v1</code> · Browser’s local storage</li><li><code>moryuna.ana-ekran.v1</code> · Browser’s local storage</li><li><code>moryuna.ilham-cihaz.v1</code> · Browser’s local storage</li><li><code>moryuna.gorunum.v1</code> · Browser’s local storage</li><li><code>moryuna.sahne-kalite.v1</code> · Browser’s local storage</li><li><code>moryuna.sahne-derinlik.v1</code> · Browser’s local storage</li><li><code>moryuna.simgeler.v1</code> · Browser’s local storage</li><li><code>jew-studio.owner-mode.v1</code> · Browser’s local storage · workshop mode only</li><li><code>jew-studio.drag-hint.v1</code> · Browser’s local storage · reserved, not written · tests only</li><li><code>jew-studio.qa.</code> · Browser’s local storage · tests only</li><li><code>jew-studio.modeller.position.v1</code> · Tab memory (deleted when the tab closes)</li><li><code>moryuna.chooser.budget.v1</code> · Tab memory (deleted when the tab closes)</li><li><code>moryuna.surukle-ipucu.oturum</code> · Tab memory (deleted when the tab closes)</li><li><code>moryuna.gizlilik-notu.v1.seen</code> · Tab memory (deleted when the tab closes)</li><li><code>moryuna.kayit-tabani.oturum</code> · Tab memory (deleted when the tab closes)</li><li><code>moryuna.hesap.eslesme.v1</code> · Browser’s local storage</li><li><code>moryuna.hesap.oturum.v1</code> · Tab memory (deleted when the tab closes)</li><li><code>moryuna.hesap.deneme.v1</code> · Tab memory (deleted when the tab closes)</li><li><code>jew.stock-trial:</code> · Tab memory (deleted when the tab closes) · workshop mode only</li><li><code>jew-studio.design-library (designs, revisions)</code> · Browser database</li><li><code>jew-studio.draft-fallback (drafts)</code> · Browser database</li><li><code>moryuna.lazer.photoConsent</code> · Browser’s local storage</li><li><code>moryuna.kisi-bilgileri.v1</code> · Browser’s local storage</li><li><code>moryuna-lazer (assets)</code> · Browser database</li><li><code>browser history entries</code> · Browser history</li></ul></details>
+<p class="note credits"><a href="/en/licenses/">Licenses and credits</a></p>
+<p class="back"><a href="/">Back to the studio</a></p>
+<p class="note small">This page is generated automatically from the list of records in the studio’s code.</p>
+</div>
+<div class="locale-body" data-locale-body="es" lang="es" hidden>
+<p class="back"><a href="/">← Volver a tu diseño</a></p>
+<p class="draft" role="note">BORRADOR: pendiente de revisión legal</p>
+<p class="brand"><a href="/">MORYUNA</a></p>
+<h1>Privacidad: ¿qué guardamos en este dispositivo?</h1>
+<p class="lead">El estudio de diseño no usa cookies. Tus diseños se guardan solo en este dispositivo, en el almacenamiento del propio navegador. El estudio no envía estos registros a ningún servidor por sí mismo. Si se envía algo, lo envías tú al tocar un botón.</p>
+<ul class="facts"><li>Sin cookies: el estudio no escribe ninguna cookie.</li><li>Tus diseños se quedan en este dispositivo. No salen de él a menos que tú los envíes.</li><li>Cuando abres el sitio, tu navegador solo se comunica con el servidor tasarla.moryuna.com. No hay fuentes, servicios de análisis, publicidad ni scripts de terceros.</li></ul>
+<h2 id="saklanan">Lo que se guarda en este dispositivo</h2>
+<h3 class="group">Registros que guardan tus diseños</h3><article class="item" id="kayit-recipe"><h3>El diseño en el que estás trabajando</h3><dl>
+<dt>Qué guarda</dt><dd>El diseño en el que estás trabajando: qué piezas lo componen, en qué orden están, su tamaño y su nombre.</dd>
+<dt>Por qué</dt><dd>Para que puedas retomar tu diseño donde lo dejaste al recargar la página o cerrarla y volver a abrirla.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres; sin límite de tiempo.</dd>
+<dt>Cuándo se escribe</dt><dd>Cada vez que modificas el diseño.</dd>
+<dt>¿Es necesario?</dt><dd>Sí: sin este registro, la función no funciona.</dd></dl></article><article class="item" id="kayit-library"><h3>Mis diseños (tus diseños guardados)</h3><dl>
+<dt>Qué guarda</dt><dd>Los diseños que guardas en Mis diseños y sus versiones, además de una copia de respaldo automática del diseño anterior cuando abres otro en su lugar (hasta tres copias).</dd>
+<dt>Por qué</dt><dd>Para que puedas volver a tus diseños guardados más adelante.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando tocas «Guardar este diseño» y para crear una copia de respaldo al reemplazar un diseño.</dd>
+<dt>¿Es necesario?</dt><dd>Sí: sin este registro, la función no funciona.</dd></dl></article>
+<h3 class="group">Funciones opcionales</h3><p class="note">Todo funciona también sin ellas; solo te facilitan un poco las cosas.</p><article class="item" id="kayit-recipe-original"><h3>Copia original del diseño en el formato anterior</h3><dl>
+<dt>Qué guarda</dt><dd>Una copia exacta de la versión original de un diseño en el formato de guardado anterior.</dd>
+<dt>Por qué</dt><dd>Para que no se pierda el diseño original al pasar al nuevo formato de guardado.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Solo la primera vez que se sobrescribe un diseño en el formato anterior.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-started"><h3>Indicador «Empecé a diseñar»</h3><dl>
+<dt>Qué guarda</dt><dd>Un único indicador (1) que señala que empezaste a diseñar.</dd>
+<dt>Por qué</dt><dd>Para que en tu próxima visita se abra el diseño que dejaste, en lugar de la pantalla inicial.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando editas o eliges un modelo por primera vez.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-preferences"><h3>Tu preferencia de signo zodiacal y color</h3><dl>
+<dt>Qué guarda</dt><dd>El signo zodiacal y el color que elegiste; nada más.</dd>
+<dt>Por qué</dt><dd>Para que las piedras que coinciden con tus preferencias aparezcan primero en la lista y no tengas que elegir de nuevo cada vez.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo cambies o lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando guardas tu preferencia de signo zodiacal y color.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-drag-hint"><h3>Contador del consejo de arrastre</h3><dl>
+<dt>Qué guarda</dt><dd>En cuántas sesiones se ha mostrado el consejo de arrastre y si ya hiciste el primer arrastre.</dd>
+<dt>Por qué</dt><dd>Para que el consejo aparezca en un máximo de tres sesiones y no vuelva a aparecer después de tu primer arrastre.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando se abre la pantalla de edición y cuando arrastras por primera vez.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-move-tip"><h3>Contador del consejo «Mover o seleccionar»</h3><dl>
+<dt>Qué guarda</dt><dd>Cuántas veces se ha mostrado el consejo «Mover o seleccionar».</dd>
+<dt>Por qué</dt><dd>Para que el consejo deje de aparecer una vez que se haya mostrado suficientes veces.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando se muestra el consejo.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-locale"><h3>Tu elección de idioma</h3><dl>
+<dt>Qué guarda</dt><dd>El código del idioma que elegiste (tr, en o es); nada más.</dd>
+<dt>Por qué</dt><dd>Para que el sitio se abra en el idioma que elegiste la próxima vez que lo visites.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo cambies o lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando eliges el idioma desde Menú o abres el sitio con ?lang= en la URL.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-locale-reload"><h3>Registro temporal que conserva tu diseño al cambiar de idioma</h3><dl>
+<dt>Qué guarda</dt><dd>Una copia de los pasos que puedes deshacer y del menú abierto, para cuando la página se vuelva a abrir al cambiar de idioma.</dd>
+<dt>Por qué</dt><dd>Para que no se pierda el historial de acciones que puedes deshacer en tu diseño al cambiar de idioma.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se lee y se borra al volver a abrir la página; en un minuto como máximo.</dd>
+<dt>Cuándo se escribe</dt><dd>Solo en el momento en que cambias de idioma.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-demos"><h3>Demostraciones breves</h3><dl>
+<dt>Qué guarda</dt><dd>Qué demostraciones breves se han reproducido una vez y se han completado.</dd>
+<dt>Por qué</dt><dd>Para que una demostración no vuelva a aparecer cada vez que visitas el sitio.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando se reproduce una demostración breve.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-atmosphere"><h3>Tus ajustes del estudio de Atmósfera</h3><dl>
+<dt>Qué guarda</dt><dd>Los ajustes de apariencia de Atmósfera y las apariencias que nombraste y guardaste (con una copia del diseño correspondiente).</dd>
+<dt>Por qué</dt><dd>Para que la escena que preparaste en Atmósfera sea la misma la próxima vez que abras el estudio.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando guardas un ajuste en Atmósfera.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-gravur-tier"><h3>Tu elección de calidad de Atmósfera</h3><dl>
+<dt>Qué guarda</dt><dd>El nivel de calidad que elegiste para el renderizado de Atmósfera.</dd>
+<dt>Por qué</dt><dd>Para que el nivel de calidad que elegiste siga activo la próxima vez que abras el estudio.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo cambies o lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando cambias el nivel de calidad.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-gravur-ladder"><h3>Medición de la fluidez de tu dispositivo</h3><dl>
+<dt>Qué guarda</dt><dd>Un número de nivel que resulta de medir con qué fluidez tu dispositivo puede seguir renderizando Atmósfera (dos registros: movimiento y arrastre).</dd>
+<dt>Por qué</dt><dd>Para que la escena se abra desde el principio con una calidad adecuada en un dispositivo lento, sin trabarse.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres; se actualiza a medida que cambia la medición.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando el renderizado de Atmósfera cambia el nivel de calidad según el dispositivo.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-atmosfer-ayar"><h3>Ajustes de la escena de Atmósfera para este dispositivo</h3><dl>
+<dt>Qué guarda</dt><dd>Qué ajustes reducen la carga de renderizado para que la escena de Atmósfera funcione con fluidez en este dispositivo (niveles de sombras, refracción y relación de píxeles) y si Atmósfera no pudo abrirse en este dispositivo la última vez.</dd>
+<dt>Por qué</dt><dd>Para que la escena se inicie con un nivel adecuado para tu dispositivo la próxima vez que la abras, sin sobrecargar el teléfono.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres; se actualiza a medida que cambia la medición.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando la escena de Atmósfera se ajusta a este dispositivo.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-notice"><h3>Registro de que cerraste el aviso de privacidad</h3><dl>
+<dt>Qué guarda</dt><dd>Un único indicador que señala que cerraste el aviso de privacidad de la parte inferior de la pantalla (o que guardaste un diseño).</dd>
+<dt>Por qué</dt><dd>Para que el aviso no vuelva a aparecer al entrar.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando cierras el aviso o guardas tu primer diseño.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-analytics-consent"><h3>Tu preferencia de medición</h3><dl>
+<dt>Qué guarda</dt><dd>Tu respuesta a la pregunta de medición: «aceptar» o «rechazar» (una sola palabra). No contiene ningún diseño, nombre ni dato personal.</dd>
+<dt>Por qué</dt><dd>Para recordar tu respuesta y que la pregunta no vuelva; si no aceptaste, no se mide nada.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que la cambies o la borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando respondes a la pregunta de medición o a la fila Apariencia › Medición. Si nunca respondes, no se escribe nada.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-home-screen"><h3>Sugerencia de añadir a la pantalla de inicio</h3><dl>
+<dt>Qué guarda</dt><dd>Tu número de visitas (hasta 2), el momento de tu última visita, si guardaste un diseño y cuándo cerraste por última vez la sugerencia de añadir a la pantalla de inicio o añadiste la aplicación.</dd>
+<dt>Por qué</dt><dd>Para que la sugerencia no aparezca en la pantalla inicial y no vuelva a mostrarse durante siete días después de cerrarla.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cada vez que vuelves a abrir el sitio, guardas un diseño o cierras la sugerencia.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-ilham-device"><h3>Galería Inspiración (solo si la galería está abierta)</h3><dl>
+<dt>Qué guarda</dt><dd>Un identificador aleatorio y sin nombre de este dispositivo, los códigos de los diseños que te han gustado y el secreto necesario para retirar los diseños que compartiste en la galería.</dd>
+<dt>Por qué</dt><dd>Para que no puedas dar me gusta dos veces al mismo diseño y puedas retirar un diseño compartido.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando das me gusta a un diseño de la galería o compartes un diseño.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-theme"><h3>Tu elección de Apariencia</h3><dl>
+<dt>Qué guarda</dt><dd>Tu elección de Apariencia en Menú: Sistema, Día o Noche (una sola palabra).</dd>
+<dt>Por qué</dt><dd>Para que la página se abra siempre con la apariencia que elegiste. Si no has elegido ninguna, sigue la apariencia de tu dispositivo.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo cambies o lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando cambias Apariencia en Menú.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-stage-quality"><h3>Tu elección de calidad de imagen</h3><dl>
+<dt>Qué guarda</dt><dd>Solo si elegiste tú mismo la calidad de imagen Alta o Equilibrada en el escenario: esa única elección.</dd>
+<dt>Por qué</dt><dd>Para que el escenario de día y de noche conserve el aspecto con suelo brillante o el ligero que elegiste la próxima vez que abras el estudio. Si eliges Automática no se guarda nada.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que la cambies o la borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando pones la calidad de imagen en Alta o Equilibrada.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-stage-depth"><h3>Tu elección de profundidad de campo</h3><dl>
+<dt>Qué guarda</dt><dd>Solo si pusiste tú mismo la profundidad de campo en Activada o Desactivada en el escenario: esa única elección.</dd>
+<dt>Por qué</dt><dd>Para que tu profundidad de campo siga aplicándose la próxima vez que abras el estudio. Si eliges Automática no se guarda nada.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que la cambies o la borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando pones la profundidad de campo en Activada o Desactivada.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-sigils"><h3>Tu preferencia de símbolos de la escena</h3><dl>
+<dt>Qué guarda</dt><dd>Si se muestran los símbolos de la izquierda de la escena (un único indicador: 1 o 0).</dd>
+<dt>Por qué</dt><dd>Para que los símbolos estén ocultos cada vez que abres la página si los ocultaste.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo cambies o lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando tocas el botón de símbolos de la escena.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-modeller-position-session"><h3>Posición en Modelos, en esta pestaña</h3><dl>
+<dt>Qué guarda</dt><dd>El tema y el tipo de joya que estás viendo en Modelos, la posición del modelo que tienes delante y la cantidad de modelos cargados.</dd>
+<dt>Por qué</dt><dd>Para que puedas seguir donde lo dejaste al recargar la página o volver a abrir Modelos.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se borra cuando cierras la pestaña.</dd>
+<dt>Cuándo se escribe</dt><dd>Mientras exploras la pantalla de Modelos.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-chooser-budget-session"><h3>Elección de presupuesto en Modelos, en esta pestaña</h3><dl>
+<dt>Qué guarda</dt><dd>El límite máximo de presupuesto que elegiste en Modelos (un solo número en dólares).</dd>
+<dt>Por qué</dt><dd>Para que puedas seguir explorando con el mismo presupuesto al cambiar de tema o volver a abrir Modelos.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se borra cuando cierras la pestaña; se borra de inmediato cuando eliges «Todos».</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando eliges un presupuesto.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-drag-hint-session"><h3>Consejo de arrastre, en esta pestaña</h3><dl>
+<dt>Qué guarda</dt><dd>Un indicador (1) que señala que el consejo de arrastre ya se contabilizó en esta pestaña.</dd>
+<dt>Por qué</dt><dd>Para que el consejo no se contabilice como más de una sesión en la misma pestaña.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se borra cuando cierras la pestaña.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando se abre la pantalla de edición por primera vez.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-privacy-notice-seen-session"><h3>Aviso de privacidad visto, en esta pestaña</h3><dl>
+<dt>Qué guarda</dt><dd>Un indicador (1) que señala que el aviso de privacidad se ha visto una vez en esta pestaña.</dd>
+<dt>Por qué</dt><dd>Para que el aviso no vuelva a aparecer en la misma visita cuando regresas a tu diseño desde la página de privacidad.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se borra cuando cierras la pestaña.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando tocas otro lugar después de que aparece el aviso.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-save-base-session"><h3>Versión de guardado de referencia, en esta pestaña</h3><dl>
+<dt>Qué guarda</dt><dd>El número de versión en Mis diseños de los diseños que se abren o guardan en esta pestaña.</dd>
+<dt>Por qué</dt><dd>Para que, si el mismo diseño está abierto en dos pestañas, lo que guardas en una no sobrescriba lo guardado en la otra. Si hay un conflicto, se conservan ambos.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se borra cuando cierras la pestaña.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando guardas un diseño en Mis diseños o abres uno desde allí.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-account-base"><h3>Marca de sincronización de la cuenta</h3><dl>
+<dt>Qué guarda</dt><dd>Los números y las huellas cortas de los diseños sincronizados por última vez con tu cuenta (no los diseños en sí).</dd>
+<dt>Por qué</dt><dd>Para saber qué versión es más nueva cuando cambiaste el mismo diseño en dos dispositivos, y no copiar ningún diseño sin necesidad.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se conserva aunque cierres sesión; se borra con «Borrar los datos de este dispositivo».</dd>
+<dt>Cuándo se escribe</dt><dd>Solo si iniciaste sesión, después de cada sincronización.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-account-session"><h3>Sesión de la cuenta, esta pestaña</h3><dl>
+<dt>Qué guarda</dt><dd>Si iniciaste sesión, los datos de sesión que entregó Shopify (claves de acceso y de renovación).</dd>
+<dt>Por qué</dt><dd>Para que los diseños de tu cuenta sigan al alcance mientras estás conectado.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se borra al cerrar la pestaña.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando termina el inicio de sesión en la página Mi cuenta.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-account-attempt"><h3>Intento de inicio de sesión, esta pestaña</h3><dl>
+<dt>Qué guarda</dt><dd>Valores de verificación de un solo uso creados al empezar el inicio de sesión.</dd>
+<dt>Por qué</dt><dd>Para comprobar el inicio de sesión al volver de la página de Shopify.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Se borra al volver del inicio de sesión o al cerrar la pestaña.</dd>
+<dt>Cuándo se escribe</dt><dd>Al tocar «Iniciar sesión».</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-draft-fallback"><h3>Copia de respaldo del borrador</h3><dl>
+<dt>Qué guarda</dt><dd>Una copia de respaldo de tu borrador.</dd>
+<dt>Por qué</dt><dd>Para que no se pierda tu borrador si se llena el almacenamiento local del navegador.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Solo se escribe contenido cuando se llena el almacenamiento local. Al abrir el estudio, puede crearse una base de datos vacía.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-lazer-photo-consent"><h3>Confirmación de derechos sobre la foto</h3><dl>
+<dt>Qué guarda</dt><dd>Que marcaste «Tengo derecho a usar esta foto» al añadir una foto en el estudio láser.</dd>
+<dt>Por qué</dt><dd>Para que no tengas que marcarlo de nuevo con cada foto.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando marcas la casilla.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-person-profile"><h3>Datos de la persona</h3><dl>
+<dt>Qué guarda</dt><dd>El nombre o mensaje corto, la fecha de nacimiento, la hora y el lugar de nacimiento (opcionales) y el color favorito de la persona a quien va dirigida la pieza.</dd>
+<dt>Por qué</dt><dd>Para que el buscador de regalos, el inicio por fecha de nacimiento, los filtros y el cielo láser no vuelvan a preguntar lo mismo.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que lo borres.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando escribes o eliges estos datos. Se queda solo en este dispositivo y nunca se envía a ningún sitio.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-lazer-photos"><h3>Fotos del estudio láser</h3><dl>
+<dt>Qué guarda</dt><dd>Las fotos que añades para grabar (una copia reducida con una pequeña vista previa), las imágenes de grabado hechas con ellas y la lista «Mis fotos». Una imagen de grabado que llega con un enlace de diseño también se guarda aquí.</dd>
+<dt>Por qué</dt><dd>Para que tu foto siga ahí al recargar la página, volver al diseño o pasar a otra pieza, y puedas elegirla otra vez sin procesarla de nuevo. La foto no sale de tu dispositivo hasta que hagas el pedido; si compartes un diseño, el enlace lleva la imagen de grabado, no la foto misma.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Hasta que la borres (una a una desde «Mis fotos»). Safari puede borrar los datos de un sitio tras siete días sin visitarlo; para eso puedes descargar una copia.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando añades o editas una foto para grabar, o abres un enlace que lleva una imagen de grabado.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article><article class="item" id="kayit-history"><h3>Entradas del historial del navegador</h3><dl>
+<dt>Qué guarda</dt><dd>Un pequeño registro de estado que cuenta las ventanas abiertas y las capas de la página (sin contenido del diseño).</dd>
+<dt>Por qué</dt><dd>Para que el botón Atrás de tu teléfono cierre primero la ventana abierta y luego salga de la página, y para que el código del diseño se elimine de la URL después de abrir un enlace compartido.</dd>
+<dt>Durante cuánto tiempo</dt><dd>Termina cuando cierras la pestaña.</dd>
+<dt>Cuándo se escribe</dt><dd>Cuando se abre una ventana o una capa.</dd>
+<dt>¿Es necesario?</dt><dd>No: solo facilita las cosas.</dd></dl></article>
+<p class="note">Los registros que usa el propietario del taller o que usan las pruebas automatizadas (Indicador del modo taller; Copias de sesiones de prueba; Número de prueba de inventario del taller) no están presentes en el dispositivo de quien compra. Solo se escriben mediante un parámetro especial en la URL o una forma oculta de abrir el estudio.</p>
+<h2 id="disari">Lo que sale del dispositivo</h2>
+<div class="hosts"><article class="item"><h3>tasarla.moryuna.com</h3><dl>
+<dt>Cuándo</dt><dd>Cuando se abre la página y se cargan las piezas, las imágenes y los modelos 3D.</dd><dt>Qué ve</dt><dd>Los datos habituales que ve cualquier servidor web: tu dirección IP, el tipo de navegador, el nombre del archivo solicitado y la hora. Tu diseño no está incluido en estas solicitudes.</dd><dt>Nota</dt><dd>GitHub Pages aloja el sitio y lo sirve a través de la propia red de distribución de GitHub. El registro DNS del dominio está en Cloudflare.</dd></dl></article><article class="item"><h3>wa.me</h3><dl>
+<dt>Cuándo</dt><dd>Se abre en una pestaña nueva solo cuando tocas «Hacer una pregunta».</dd><dt>Qué ve</dt><dd>WhatsApp ve el saludo breve preparado por ese enlace y el enlace de tu diseño cuando tú envías el mensaje.</dd></dl></article><article class="item"><h3>el menú de compartir del dispositivo</h3><dl>
+<dt>Cuándo</dt><dd>Solo cuando tocas «Más».</dd><dt>Qué ve</dt><dd>El estudio entrega el texto y el enlace al menú de compartir del propio dispositivo. La aplicación que eliges los recibe.</dd></dl></article><article class="item"><h3>moryuna-481ynk8j.myshopify.com</h3><dl>
+<dt>Cuándo</dt><dd>Solo cuando los pedidos están abiertos y tocas «Hacer pedido». No se envía ninguna solicitud al abrir la página ni mientras diseñas.</dd><dt>Qué ve</dt><dd>La tienda ve las piezas de tu carrito y el enlace de tu diseño. Pagas en su página.</dd></dl></article><article class="item"><h3>shopify.com</h3><dl>
+<dt>Cuándo</dt><dd>Solo cuando tocas «Iniciar sesión» en la página Mi cuenta y, ya conectado, mientras se sincroniza tu cuenta; al diseñar no se pide nada.</dd><dt>Qué ve</dt><dd>Shopify ve el correo con el que inicias sesión y los diseños que guardaste en tu cuenta. Tus datos de acceso no se guardan en este sitio.</dd><dt>Nota</dt><dd>El inicio usa la cuenta de Shopify de la tienda; la dirección se consulta primero en la propia dirección de la tienda (myshopify.com).</dd></dl></article><article class="item"><h3>api.moryuna.com</h3><dl>
+<dt>Cuándo</dt><dd>Solo cuando la galería Inspiración está abierta y la abres, das me gusta a un diseño o tocas “Enviar a la galería”.</dd><dt>Qué ve</dt><dd>El servidor de la galería guarda tu dirección IP solo como un hash. El diseño que compartes, tu nombre público y tu nota los ve todo el mundo una vez aprobados. Si el diseño tiene una foto grabada, su imagen de grabado procesada también se envía, pero nunca se muestra en la galería; MORYUNA solo la guarda para la producción y la elimina después de 1 año. No se pide correo ni cuenta.</dd><dt>Nota</dt><dd>El servidor está en Cloudflare. Cloudflare Turnstile, la verificación contra bots, solo se carga cuando se abre la ventana “Enviar a la galería”.</dd></dl></article><article class="item"><h3>go.moryuna.com</h3><dl>
+<dt>Cuándo</dt><dd>Solo en el sitio en vivo, cuando tocas “Compartir” para compartir un diseño o copiar su enlace (go.moryuna.com se solicita a través de api.moryuna.com).</dd><dt>Qué ve</dt><dd>Para que el enlace corto funcione, el propio diseño se guarda en el servidor de MORYUNA: las piezas, el texto grabado si lo hay y la foto grabada. Tu dirección IP se guarda solo como un hash; no hay nombre, correo ni cuenta. Quien abra el enlace corto ve el diseño.</dd><dt>Nota</dt><dd>Los enlaces cortos de diseños con foto grabada se eliminan 1 año después de crearse; los enlaces sin foto permanecen. El servidor está en Cloudflare. Si la solicitud es lenta o falla, se usa el enlace largo y no se guarda nada.</dd></dl></article></div>
+<p class="note">Si tu diseño se comparte mediante un enlace, el diseño va en la parte del enlace que sigue al signo «#». Los navegadores no envían esa parte al servidor. En este estudio no hay nada de lo siguiente: cookies, service worker, Cache API, fuentes de terceros, un servicio de análisis, publicidad, scripts de terceros.</p>
+<h2 id="sil">Borrar los datos de este dispositivo</h2>
+<p>Esto borra de este dispositivo todos los registros indicados arriba: tu borrador, lo que guardaste en Mis diseños y tus preferencias. No se puede deshacer. Si quieres, puedes descargar tus diseños primero.</p>
+<div class="delete" data-clear-root>
+<button type="button" class="btn" data-clear-start hidden>Borrar los datos de este dispositivo</button>
+<div class="confirm" data-clear-confirm hidden role="group" aria-label="Confirmar el borrado"><p><strong>¿Confirmas?</strong> Se borrarán todos los registros del estudio en este dispositivo.</p>
+<button type="button" class="btn btn-danger" data-clear-yes>Sí, borrar todo</button> <button type="button" class="btn" data-clear-no>Cancelar</button></div>
+<p class="result" data-clear-result role="status" aria-live="polite"></p>
+<noscript><p class="note">El botón de borrado requiere JavaScript. También puedes usar la opción de tu navegador para borrar los datos del sitio.</p></noscript></div>
+<details class="tech"><summary>Detalles técnicos: nombres de los registros</summary><p class="note">Los nombres de los registros son identificadores internos. Todos se generan a partir de la lista que sirve de fuente para esta página.</p><ul><li><code>jew-studio.recipe.v1</code> · Almacenamiento local del navegador</li><li><code>jew-studio.recipe.v1.original</code> · Almacenamiento local del navegador</li><li><code>jew-studio.started.v1</code> · Almacenamiento local del navegador</li><li><code>jew-studio.design-preferences.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.surukle-ipucu.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.tasi-sec-ipucu.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.locale.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.locale.reload.v1</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>moryuna.kisa-gosterim.v1</code> · Almacenamiento local del navegador</li><li><code>jew-studio.atmosphere.v1</code> · Almacenamiento local del navegador</li><li><code>jew-studio.gravur-tier.v1</code> · Almacenamiento local del navegador</li><li><code>jew-studio.gravur-ladder.v1 y jew-studio.gravur-ladder.v1.…</code> · Almacenamiento local del navegador</li><li><code>jew-studio.atmosfer-ayar.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.gizlilik-notu.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.olcum-izni.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.ana-ekran.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.ilham-cihaz.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.gorunum.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.sahne-kalite.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.sahne-derinlik.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.simgeler.v1</code> · Almacenamiento local del navegador</li><li><code>jew-studio.owner-mode.v1</code> · Almacenamiento local del navegador · solo modo taller</li><li><code>jew-studio.drag-hint.v1</code> · Almacenamiento local del navegador · reservado, no se escribe · solo pruebas</li><li><code>jew-studio.qa.</code> · Almacenamiento local del navegador · solo pruebas</li><li><code>jew-studio.modeller.position.v1</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>moryuna.chooser.budget.v1</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>moryuna.surukle-ipucu.oturum</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>moryuna.gizlilik-notu.v1.seen</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>moryuna.kayit-tabani.oturum</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>moryuna.hesap.eslesme.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna.hesap.oturum.v1</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>moryuna.hesap.deneme.v1</code> · Memoria de la pestaña (se borra al cerrarla)</li><li><code>jew.stock-trial:</code> · Memoria de la pestaña (se borra al cerrarla) · solo modo taller</li><li><code>jew-studio.design-library (designs, revisions)</code> · Base de datos del navegador</li><li><code>jew-studio.draft-fallback (drafts)</code> · Base de datos del navegador</li><li><code>moryuna.lazer.photoConsent</code> · Almacenamiento local del navegador</li><li><code>moryuna.kisi-bilgileri.v1</code> · Almacenamiento local del navegador</li><li><code>moryuna-lazer (assets)</code> · Base de datos del navegador</li><li><code>entradas del historial del navegador</code> · Historial del navegador</li></ul></details>
+<p class="note credits"><a href="/es/licencias/">Licencias y créditos</a></p>
+<p class="back"><a href="/">Volver al estudio</a></p>
+<p class="note small">Esta página se genera automáticamente a partir de la lista de registros del código del estudio.</p>
+</div>
+<div class="locale-body" data-locale-body="de" lang="de" hidden>
+<p class="back"><a href="/">← Zurück zu Ihrem Entwurf</a></p>
+<p class="draft" role="note">ENTWURF: rechtliche Prüfung steht noch aus</p>
+<p class="brand"><a href="/">MORYUNA</a></p>
+<h1>Datenschutz: Was speichern wir auf diesem Gerät?</h1>
+<p class="lead">Das Designstudio verwendet keine Cookies. Ihre Entwürfe werden ausschließlich auf diesem Gerät im Speicher Ihres Browsers gespeichert. Das Studio selbst übermittelt diese Einträge nicht an einen Server. Wenn etwas übermittelt wird, veranlassen Sie dies durch Antippen einer Schaltfläche.</p>
+<ul class="facts"><li>Keine Cookies: Das Studio speichert keine Cookies.</li><li>Ihre Entwürfe bleiben auf diesem Gerät. Sie verlassen es nur, wenn Sie sie selbst übermitteln.</li><li>Beim Aufrufen der Website kommuniziert Ihr Browser ausschließlich mit dem Server tasarla.moryuna.com. Es gibt keine Schriftarten von Drittanbietern, keine Analyse, keine Werbung und keine Skripte von Drittanbietern.</li></ul>
+<h2 id="saklanan">Was auf diesem Gerät gespeichert wird</h2>
+<h3 class="group">Einträge zur Speicherung Ihrer Entwürfe</h3><article class="item" id="kayit-recipe"><h3>Ihr aktueller Entwurf</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Der Entwurf, an dem Sie gerade arbeiten: welche Teile in welcher Reihenfolge angeordnet sind, seine Länge und sein Name.</dd>
+<dt>Warum?</dt><dd>Damit Sie nach dem Neuladen oder nach dem Schließen und erneuten Öffnen der Seite an Ihrem Entwurf weiterarbeiten können.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen; ohne zeitliche Begrenzung.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Bei jeder Änderung am Entwurf.</dd>
+<dt>Erforderlich?</dt><dd>Ja: Ohne diesen Eintrag funktioniert die betreffende Funktion nicht.</dd></dl></article><article class="item" id="kayit-library"><h3>Meine Entwürfe (Ihre gespeicherten Entwürfe)</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die unter „Meine Entwürfe„ gespeicherten Entwürfe und ihre Versionen sowie eine automatische Sicherungskopie des vorherigen Entwurfs, wenn Sie an seiner Stelle einen anderen öffnen (höchstens drei Sicherungskopien).</dd>
+<dt>Warum?</dt><dd>Damit Sie später auf Ihre gespeicherten Entwürfe zurückgreifen können.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie „Diesen Entwurf speichern“ antippen und zur Sicherung beim Ersetzen eines Entwurfs.</dd>
+<dt>Erforderlich?</dt><dd>Ja: Ohne diesen Eintrag funktioniert die betreffende Funktion nicht.</dd></dl></article>
+<h3 class="group">Optionale Komfortfunktionen</h3><p class="note">Auch ohne diese Einträge funktioniert alles. Sie erleichtern lediglich die Nutzung.</p><article class="item" id="kayit-recipe-original"><h3>Originalkopie im alten Entwurfsformat</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Eine unveränderte Kopie der ursprünglichen Fassung eines Entwurfs im alten Speicherformat.</dd>
+<dt>Warum?</dt><dd>Damit der ursprüngliche Entwurf beim Wechsel zum neuen Speicherformat nicht verloren geht.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Nur beim erstmaligen Überschreiben eines Entwurfs im alten Format.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-started"><h3>Kennzeichen „Entwurf begonnen“</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ein einzelnes Kennzeichen (1), das angibt, dass Sie mit dem Entwerfen begonnen haben.</dd>
+<dt>Warum?</dt><dd>Damit sich bei Ihrem nächsten Besuch anstelle des Startbildschirms Ihr zuletzt bearbeiteter Entwurf öffnet.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie erstmals ein Modell bearbeiten oder auswählen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-preferences"><h3>Ihr Sternzeichen und Ihre Farbvorliebe</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Das von Ihnen gewählte Sternzeichen und Ihre Farbvorliebe; sonst nichts.</dd>
+<dt>Warum?</dt><dd>Damit passende Steine in der Steinliste zuerst erscheinen und Sie Ihre Auswahl nicht jedes Mal erneut treffen müssen.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie Ihr Sternzeichen und Ihre Farbvorliebe speichern.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-drag-hint"><h3>Zähler für den Hinweis zum Ziehen</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>In wie vielen Sitzungen der Hinweis zum Ziehen angezeigt wurde und ob Sie bereits zum ersten Mal etwas gezogen haben.</dd>
+<dt>Warum?</dt><dd>Damit der Hinweis in höchstens drei Sitzungen angezeigt wird und nach dem ersten Ziehen nicht mehr erscheint.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Beim Öffnen der Bearbeitungsansicht und beim ersten Ziehen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-move-tip"><h3>Zähler für den Hinweis „Verschieben oder auswählen“</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Wie oft der Hinweis „Verschieben oder auswählen“ angezeigt wurde.</dd>
+<dt>Warum?</dt><dd>Damit der Hinweis nicht mehr erscheint, nachdem er oft genug angezeigt wurde.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn der Hinweis angezeigt wird.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-locale"><h3>Ihre Sprachwahl</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Der Code der von Ihnen gewählten Sprache (tr, en oder es); sonst nichts.</dd>
+<dt>Warum?</dt><dd>Damit sich die Website bei Ihrem nächsten Besuch in der gewählten Sprache öffnet.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie die Sprache im Menü auswählen oder die Website mit ?lang= in der URL öffnen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-locale-reload"><h3>Temporärer Eintrag zur Übernahme Ihres Entwurfs beim Sprachwechsel</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Eine Kopie der Rückgängig-Schritte und des geöffneten Menüs für das Neuladen der Seite beim Sprachwechsel.</dd>
+<dt>Warum?</dt><dd>Damit der Rückgängig-Verlauf Ihres Entwurfs beim Sprachwechsel nicht verloren geht.</dd>
+<dt>Wie lange?</dt><dd>Wird beim erneuten Öffnen gelesen und gelöscht; spätestens nach einer Minute.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Nur beim Sprachwechsel.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-demos"><h3>Kurze Vorführungen</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Welche kurzen Vorführungen einmal abgespielt und abgeschlossen wurden.</dd>
+<dt>Warum?</dt><dd>Damit Ihnen eine Vorführung nicht bei jedem Besuch erneut angezeigt wird.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn eine kurze Vorführung abgespielt wird.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-atmosphere"><h3>Ihre Einstellungen im Atmosphärenstudio</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die Einstellungen der Atmosphärenansicht und die von Ihnen benannten und gespeicherten Ansichten (mit einer Kopie des zugehörigen Entwurfs).</dd>
+<dt>Warum?</dt><dd>Damit die von Ihnen unter Atmosphäre eingerichtete Szene beim nächsten Öffnen unverändert bleibt.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie unter Atmosphäre eine Einstellung speichern.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-gravur-tier"><h3>Ihre Wahl der Atmosphärenqualität</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die von Ihnen gewählte Qualitätsstufe für die Berechnung der Atmosphärendarstellung.</dd>
+<dt>Warum?</dt><dd>Damit die gewählte Qualitätsstufe auch beim nächsten Öffnen gilt.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie die Qualitätsstufe ändern.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-gravur-ladder"><h3>Messung der Darstellungsleistung Ihres Geräts</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Eine Stufenzahl, die sich daraus ergibt, wie flüssig Ihr Gerät die Atmosphärendarstellung berechnen kann (zwei Einträge: Bewegung und Ziehen).</dd>
+<dt>Warum?</dt><dd>Damit die Szene auf einem langsameren Gerät von Anfang an in einer geeigneten Qualitätsstufe und ohne Ruckeln dargestellt wird.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen; er wird bei Änderungen des Messergebnisses aktualisiert.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn die Atmosphärendarstellung die Qualitätsstufe an das Gerät anpasst.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-atmosfer-ayar"><h3>Einstellungen der Atmosphärenszene für dieses Gerät</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Welche Einstellungen die Rechenlast verringern, damit die Atmosphärenszene auf diesem Gerät flüssig läuft (Stufen für Schatten, Lichtbrechung und Pixelverhältnis), und ob sich die Atmosphärenansicht auf diesem Gerät zuletzt nicht öffnen ließ.</dd>
+<dt>Warum?</dt><dd>Damit die Szene beim nächsten Öffnen mit einer für Ihr Gerät geeigneten Einstellung startet, ohne Ihr Mobiltelefon zu belasten.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen; er wird bei Änderungen des Messergebnisses aktualisiert.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn sich die Atmosphärenszene an dieses Gerät anpasst.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-notice"><h3>Eintrag zum Schließen des Datenschutzhinweises</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ein einzelnes Kennzeichen, das angibt, dass Sie den Datenschutzhinweis am unteren Bildschirmrand geschlossen (oder einen Entwurf gespeichert) haben.</dd>
+<dt>Warum?</dt><dd>Damit der Hinweis beim Aufrufen der Website nicht erneut erscheint.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie den Hinweis schließen oder Ihren ersten Entwurf speichern.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-analytics-consent"><h3>Ihre Entscheidung zur Messung</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ihre Antwort auf die Frage zur Messung: „Akzeptieren“ oder „Ablehnen“ (ein einzelnes Wort). Der Eintrag enthält weder einen Entwurf noch einen Namen oder personenbezogene Angaben.</dd>
+<dt>Warum?</dt><dd>Damit Ihre Antwort gespeichert bleibt und die Frage nicht erneut erscheint; wenn Sie nicht zugestimmt haben, wird nichts gemessen.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie die Frage zur Messung beantworten oder unter Darstellung › Messung eine Antwort auswählen. Wenn Sie nie antworten, wird nichts gespeichert.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-home-screen"><h3>Vorschlag zum Hinzufügen zum Startbildschirm</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die Anzahl Ihrer Besuche (bis zu 2), der Zeitpunkt Ihres letzten Besuchs, ob Sie einen Entwurf gespeichert haben und wann Sie den Vorschlag zum Hinzufügen zum Startbildschirm zuletzt geschlossen oder die Anwendung hinzugefügt haben.</dd>
+<dt>Warum?</dt><dd>Damit der Vorschlag nicht auf dem ersten Bildschirm erscheint und nach dem Schließen sieben Tage lang ausgeblendet bleibt.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Bei jedem erneuten Öffnen der Website, beim Speichern eines Entwurfs oder beim Schließen des Vorschlags.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-ilham-device"><h3>Galerie Inspiration (nur wenn die Galerie geöffnet ist)</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Eine zufällige, namenlose Kennung für dieses Gerät, die Codes der Designs, die Ihnen gefallen haben, und das Geheimnis, mit dem Sie in der Galerie geteilte Designs zurückziehen können.</dd>
+<dt>Warum?</dt><dd>Damit Sie dasselbe Design nicht zweimal mit „Gefällt mir“ markieren und ein geteiltes Design zurückziehen können.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie es löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie in der Galerie ein Design markieren oder ein Design teilen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-theme"><h3>Ihre Wahl der Darstellung</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ihre Auswahl unter Darstellung im Menü: System, Tag oder Nacht (ein einzelnes Wort).</dd>
+<dt>Warum?</dt><dd>Damit die Seite bei jedem Öffnen in der von Ihnen gewählten Darstellung erscheint. Ohne eigene Auswahl richtet sie sich nach der Darstellung Ihres Geräts.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie die Darstellung im Menü ändern.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-stage-quality"><h3>Ihre Wahl der Bildqualität</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Wenn Sie die Bildqualität der Szene selbst auf „Hoch„ oder „Ausgewogen„ eingestellt haben: ausschließlich diese Auswahl.</dd>
+<dt>Warum?</dt><dd>Damit die Tages- und Nachtszene beim nächsten Öffnen wieder in der gewählten Darstellung mit Spiegelungen oder mit geringerer Rechenlast erscheint. Bei der Auswahl „Automatisch„ wird nichts gespeichert.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie die Bildqualität auf Hoch oder Ausgewogen einstellen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-stage-depth"><h3>Ihre Einstellung der Schärfentiefe</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Wenn Sie die Schärfentiefe der Szene selbst auf „Ein„ oder „Aus„ eingestellt haben: ausschließlich diese Auswahl.</dd>
+<dt>Warum?</dt><dd>Damit die gewählte Einstellung der Schärfentiefe auch beim nächsten Öffnen gilt. Bei der Auswahl „Automatisch„ wird nichts gespeichert.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie die Schärfentiefe ein- oder ausschalten.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-sigils"><h3>Ihre Einstellung für die Szenensymbole</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ob die Symbole auf der linken Seite der Szene angezeigt werden (ein einzelnes Kennzeichen: 1 oder 0).</dd>
+<dt>Warum?</dt><dd>Damit die Symbole bei jedem Öffnen der Seite ausgeblendet bleiben, wenn Sie sie ausgeblendet haben.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag ändern oder löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie die Schaltfläche für die Szenensymbole antippen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-modeller-position-session"><h3>Position in der Modellübersicht, dieser Tab</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Das Thema und die Schmuckart, die Sie in der Modellübersicht betrachten, die Position des gerade angezeigten Modells und die Anzahl der geladenen Modelle.</dd>
+<dt>Warum?</dt><dd>Damit Sie nach dem Neuladen der Seite oder dem erneuten Öffnen der Modellübersicht an derselben Stelle fortfahren können.</dd>
+<dt>Wie lange?</dt><dd>Wird beim Schließen des Tabs gelöscht.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Während Sie die Modellübersicht durchstöbern.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-chooser-budget-session"><h3>Budgetwahl in der Modellübersicht, dieser Tab</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die von Ihnen in der Modellübersicht gewählte Budgetobergrenze (eine einzelne Zahl in Lira).</dd>
+<dt>Warum?</dt><dd>Damit Sie beim Wechsel des Themas oder beim erneuten Öffnen der Modellübersicht mit demselben Budget weitersuchen können.</dd>
+<dt>Wie lange?</dt><dd>Wird beim Schließen des Tabs gelöscht; bei der Auswahl „Alle“ sofort.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie ein Budget auswählen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-drag-hint-session"><h3>Hinweis zum Ziehen in diesem Tab</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ein Kennzeichen (1), das angibt, dass der Hinweis zum Ziehen in diesem Tab bereits gezählt wurde.</dd>
+<dt>Warum?</dt><dd>Damit der Hinweis im selben Tab nicht für mehrere Sitzungen gezählt wird.</dd>
+<dt>Wie lange?</dt><dd>Wird beim Schließen des Tabs gelöscht.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Beim erstmaligen Öffnen der Bearbeitungsansicht.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-privacy-notice-seen-session"><h3>Datenschutzhinweis in diesem Tab gesehen</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ein Kennzeichen (1), das angibt, dass der Datenschutzhinweis in diesem Tab bereits einmal gesehen wurde.</dd>
+<dt>Warum?</dt><dd>Damit der Hinweis während desselben Besuchs nicht erneut erscheint, wenn Sie von der Datenschutzseite zu Ihrem Entwurf zurückkehren.</dd>
+<dt>Wie lange?</dt><dd>Wird beim Schließen des Tabs gelöscht.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie nach dem Erscheinen des Hinweises eine andere Stelle antippen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-save-base-session"><h3>Referenz der gespeicherten Version in diesem Tab</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die Versionsnummer unter „Meine Entwürfe„ für Entwürfe, die in diesem Tab geöffnet oder gespeichert werden.</dd>
+<dt>Warum?</dt><dd>Damit beim Speichern eines Entwurfs, der in zwei Tabs geöffnet ist, der in einem Tab gespeicherte Stand nicht den Stand des anderen überschreibt. Bei einem Konflikt werden beide gespeichert.</dd>
+<dt>Wie lange?</dt><dd>Wird beim Schließen des Tabs gelöscht.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie einen Entwurf unter „Meine Entwürfe„ speichern oder von dort öffnen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-account-base"><h3>Abgleichmarke des Kontos</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die Nummern und kurzen Fingerabdrücke der Entwürfe, die zuletzt mit Ihrem Konto abgeglichen wurden (nicht die Entwürfe selbst).</dd>
+<dt>Warum?</dt><dd>Um zu erkennen, welche Version neuer ist, wenn Sie denselben Entwurf auf zwei Geräten geändert haben, damit kein Entwurf unnötig kopiert wird.</dd>
+<dt>Wie lange?</dt><dd>Bleibt auch nach dem Abmelden; wird mit „Daten auf diesem Gerät löschen“ entfernt.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Nur wenn Sie angemeldet waren, nach jedem Abgleich.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-account-session"><h3>Kontositzung, dieser Tab</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Wenn Sie angemeldet sind, die von Shopify ausgestellten Sitzungsdaten (Zugriffs- und Erneuerungsschlüssel).</dd>
+<dt>Warum?</dt><dd>Damit die Entwürfe in Ihrem Konto erreichbar bleiben, solange Sie angemeldet sind.</dd>
+<dt>Wie lange?</dt><dd>Wird beim Schließen des Tabs gelöscht.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn die Anmeldung auf der Seite Mein Konto abgeschlossen ist.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-account-attempt"><h3>Anmeldeversuch, dieser Tab</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Einmalige Prüfwerte, die beim Start der Anmeldung entstehen.</dd>
+<dt>Warum?</dt><dd>Um die Anmeldung zu prüfen, wenn Sie von der Anmeldeseite von Shopify zurückkehren.</dd>
+<dt>Wie lange?</dt><dd>Wird nach der Rückkehr oder beim Schließen des Tabs gelöscht.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie auf „Anmelden“ tippen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-draft-fallback"><h3>Sicherungskopie des aktuellen Entwurfs</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Eine Sicherungskopie Ihres aktuellen Entwurfs.</dd>
+<dt>Warum?</dt><dd>Damit Ihr Entwurf nicht verloren geht, wenn der lokale Browserspeicher voll ist.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Inhalte werden nur gespeichert, wenn der lokale Browserspeicher voll ist. Beim Öffnen des Studios kann eine leere Datenbank erstellt werden.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-lazer-photo-consent"><h3>Bestätigung der Fotorechte</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Dass Sie beim Hinzufügen eines Fotos im Laserstudio „Ich darf dieses Foto verwenden“ angekreuzt haben.</dd>
+<dt>Warum?</dt><dd>Damit Sie das Kästchen nicht bei jedem Foto erneut ankreuzen müssen.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie den Eintrag löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie das Kästchen ankreuzen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-person-profile"><h3>Angaben zur Person</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Name oder kurze Nachricht, Geburtsdatum, auf Wunsch Geburtszeit, Geburtsort und Lieblingsfarbe der Person, für die das Stück ist.</dd>
+<dt>Warum?</dt><dd>Damit der Geschenkfinder, der Start über das Geburtsdatum, die Filter und der Laser-Himmel nicht noch einmal dasselbe fragen.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie es löschen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie diese Angaben eingeben oder wählen. Sie bleiben nur auf diesem Gerät und werden nirgendwohin gesendet.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-lazer-photos"><h3>Fotos des Laserstudios</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Die Fotos, die Sie für die Gravur hinzufügen (eine verkleinerte Kopie mit einem kleinen Vorschaubild), die daraus erstellten Gravurbilder und die Liste «Meine Fotos». Ein Gravurbild, das mit einem Entwurfslink ankommt, wird hier ebenfalls gespeichert.</dd>
+<dt>Warum?</dt><dd>Damit Ihr Foto nach dem Neuladen, der Rückkehr zum Entwurf oder dem Wechsel zu einem anderen Teil noch da ist und Sie es ohne neue Verarbeitung wieder wählen können. Das Foto verlässt Ihr Gerät erst mit der Bestellung; teilen Sie einen Entwurf, enthält der Link das Gravurbild, nicht das Foto selbst.</dd>
+<dt>Wie lange?</dt><dd>Bis Sie es löschen (einzeln unter «Meine Fotos»). Safari kann die Daten einer Seite nach sieben Tagen ohne Besuch löschen; dafür können Sie eine Sicherung herunterladen.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Wenn Sie ein Foto für die Gravur hinzufügen oder bearbeiten oder einen Link mit Gravurbild öffnen.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article><article class="item" id="kayit-history"><h3>Einträge im Browserverlauf</h3><dl>
+<dt>Was wird gespeichert?</dt><dd>Ein kleiner Statuseintrag, der geöffnete Dialogfenster und Seitenebenen zählt (ohne Entwurfsinhalte).</dd>
+<dt>Warum?</dt><dd>Damit die Zurück-Taste Ihres Mobiltelefons zuerst das geöffnete Dialogfenster schließt und erst danach die Seite verlässt und damit der Entwurfscode nach dem Öffnen eines geteilten Links aus der URL entfernt wird.</dd>
+<dt>Wie lange?</dt><dd>Endet beim Schließen des Tabs.</dd>
+<dt>Wann wird gespeichert?</dt><dd>Beim Öffnen eines Dialogfensters oder einer Ebene.</dd>
+<dt>Erforderlich?</dt><dd>Nein: Er erleichtert lediglich die Nutzung.</dd></dl></article>
+<p class="note">Einträge, die der Werkstattinhaber oder automatisierte Tests verwenden (Kennzeichen für den Werkstattmodus; Kopien für Testsitzungen; Vorgangsnummer für den Bestandstest der Werkstatt), befinden sich nicht auf dem Gerät der Kundschaft. Sie werden nur über einen besonderen Parameter in der URL oder einen verborgenen Aufruf des Studios gespeichert.</p>
+<h2 id="disari">Welche Daten das Gerät verlassen</h2>
+<div class="hosts"><article class="item"><h3>tasarla.moryuna.com</h3><dl>
+<dt>Wann</dt><dd>Beim Öffnen der Seite und beim Laden von Teilen, Bildern und 3D-Modellen.</dd><dt>Welche Daten sind sichtbar?</dt><dd>Die üblichen Daten, die jeder Webserver sieht: Ihre IP-Adresse, den Browsertyp, den Namen der angeforderten Datei und den Zeitpunkt. Ihr Entwurf ist in diesen Anfragen nicht enthalten.</dd><dt>Hinweis</dt><dd>Die Website wird von GitHub Pages gehostet und über das eigene Auslieferungsnetz von GitHub bereitgestellt. Der DNS-Eintrag der Domain liegt bei Cloudflare.</dd></dl></article><article class="item"><h3>wa.me</h3><dl>
+<dt>Wann</dt><dd>Öffnet sich nur dann in einem neuen Tab, wenn Sie „Frage stellen“ antippen.</dd><dt>Welche Daten sind sichtbar?</dt><dd>WhatsApp sieht die kurze, durch den Link vorbereitete Begrüßung und den Link zu Ihrem Entwurf, wenn Sie die Nachricht absenden.</dd></dl></article><article class="item"><h3>das Teilen-Menü Ihres Geräts</h3><dl>
+<dt>Wann</dt><dd>Nur wenn Sie „Mehr“ antippen.</dd><dt>Welche Daten sind sichtbar?</dt><dd>Das Studio übergibt den Text und den Link an das geräteeigene Teilen-Menü. Die von Ihnen ausgewählte Anwendung erhält beides.</dd></dl></article><article class="item"><h3>moryuna-481ynk8j.myshopify.com</h3><dl>
+<dt>Wann</dt><dd>Nur wenn Bestellungen möglich sind und Sie „Bestellen“ antippen. Beim Öffnen der Seite oder während des Entwerfens wird keine Anfrage übermittelt.</dd><dt>Welche Daten sind sichtbar?</dt><dd>Der Shop sieht die Teile in Ihrem Warenkorb und den Link zu Ihrem Entwurf. Sie bezahlen auf der Website des Shops.</dd></dl></article><article class="item"><h3>shopify.com</h3><dl>
+<dt>Wann</dt><dd>Nur wenn Sie auf der Seite Mein Konto auf „Anmelden“ tippen und, nach der Anmeldung, beim Abgleich Ihres Kontos; beim Gestalten wird nichts angefragt.</dd><dt>Welche Daten sind sichtbar?</dt><dd>Shopify sieht die E-Mail, mit der Sie sich anmelden, und die Entwürfe, die Sie in Ihrem Konto gespeichert haben. Ihre Anmeldedaten werden auf dieser Seite nicht gespeichert.</dd><dt>Hinweis</dt><dd>Die Anmeldung nutzt das Shopify-Konto des Shops; die Adresse wird zuerst unter der eigenen Adresse des Shops (myshopify.com) abgefragt.</dd></dl></article><article class="item"><h3>api.moryuna.com</h3><dl>
+<dt>Wann</dt><dd>Nur wenn die Galerie Inspiration geöffnet ist und Sie sie öffnen, ein Design markieren oder „An die Galerie senden“ antippen.</dd><dt>Welche Daten sind sichtbar?</dt><dd>Der Galerie-Server speichert Ihre IP-Adresse nur als Hash. Das geteilte Design, Ihr öffentlicher Name und Ihre Notiz sind nach der Freigabe für alle sichtbar. Hat das Design ein graviertes Foto, wird sein aufbereitetes Gravurbild mitgesendet, aber in der Galerie nie gezeigt; MORYUNA speichert es nur für die Fertigung und löscht es nach 1 Jahr. Es werden weder E-Mail noch Konto verlangt.</dd><dt>Hinweis</dt><dd>Der Server liegt bei Cloudflare. Cloudflare Turnstile, die Bot-Prüfung, wird nur geladen, wenn das Fenster „An die Galerie senden“ geöffnet wird.</dd></dl></article><article class="item"><h3>go.moryuna.com</h3><dl>
+<dt>Wann</dt><dd>Nur auf der Live-Seite, wenn Sie „Teilen“ antippen, um einen Entwurf zu teilen oder seinen Link zu kopieren (go.moryuna.com wird über api.moryuna.com angefragt).</dd><dt>Welche Daten sind sichtbar?</dt><dd>Damit der Kurzlink funktioniert, wird der Entwurf selbst auf dem Server von MORYUNA gespeichert: die Teile, eine eventuelle Gravur und das gravierte Foto. Ihre IP-Adresse wird nur als Hash gespeichert; es gibt keinen Namen, keine E-Mail und kein Konto. Wer den Kurzlink öffnet, sieht den Entwurf.</dd><dt>Hinweis</dt><dd>Kurzlinks von Entwürfen mit graviertem Foto werden 1 Jahr nach ihrer Erstellung gelöscht; Links ohne Foto bleiben bestehen. Der Server liegt bei Cloudflare. Ist die Anfrage langsam oder schlägt sie fehl, wird der lange Link verwendet und nichts gespeichert.</dd></dl></article></div>
+<p class="note">Wenn Sie Ihren Entwurf über einen Link teilen, ist der Entwurf im Teil des Links nach dem „#“-Zeichen enthalten. Browser übermitteln diesen Teil nicht an den Server. Folgendes gibt es in diesem Studio nicht: Cookies, Service Worker, Cache API, Schriftarten von Drittanbietern, Analysedienst, Werbung, Skripte von Drittanbietern.</p>
+<h2 id="sil">Daten auf diesem Gerät löschen</h2>
+<p>Damit löschen Sie alle oben aufgeführten Einträge von diesem Gerät: Ihren aktuellen Entwurf, Ihre unter „Meine Entwürfe„ gespeicherten Entwürfe und Ihre Einstellungen. Dies lässt sich nicht rückgängig machen. Wenn Sie möchten, können Sie Ihre Entwürfe vorher herunterladen.</p>
+<div class="delete" data-clear-root>
+<button type="button" class="btn" data-clear-start hidden>Daten auf diesem Gerät löschen</button>
+<div class="confirm" data-clear-confirm hidden role="group" aria-label="Löschen bestätigen"><p><strong>Sind Sie sicher?</strong> Alle Einträge des Studios auf diesem Gerät werden gelöscht.</p>
+<button type="button" class="btn btn-danger" data-clear-yes>Ja, alles löschen</button> <button type="button" class="btn" data-clear-no>Abbrechen</button></div>
+<p class="result" data-clear-result role="status" aria-live="polite"></p>
+<noscript><p class="note">Die Schaltfläche zum Löschen benötigt JavaScript. Sie können die Websitedaten auch über die Einstellungen Ihres Browsers löschen.</p></noscript></div>
+<details class="tech"><summary>Technische Details: Namen der Einträge</summary><p class="note">Die Namen der Einträge sind interne Bezeichner. Sie stammen alle aus der Liste, aus der diese Seite erstellt wird.</p><ul><li><code>jew-studio.recipe.v1</code> · Lokaler Browserspeicher</li><li><code>jew-studio.recipe.v1.original</code> · Lokaler Browserspeicher</li><li><code>jew-studio.started.v1</code> · Lokaler Browserspeicher</li><li><code>jew-studio.design-preferences.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.surukle-ipucu.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.tasi-sec-ipucu.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.locale.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.locale.reload.v1</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>moryuna.kisa-gosterim.v1</code> · Lokaler Browserspeicher</li><li><code>jew-studio.atmosphere.v1</code> · Lokaler Browserspeicher</li><li><code>jew-studio.gravur-tier.v1</code> · Lokaler Browserspeicher</li><li><code>jew-studio.gravur-ladder.v1 und jew-studio.gravur-ladder.v1.…</code> · Lokaler Browserspeicher</li><li><code>jew-studio.atmosfer-ayar.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.gizlilik-notu.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.olcum-izni.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.ana-ekran.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.ilham-cihaz.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.gorunum.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.sahne-kalite.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.sahne-derinlik.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.simgeler.v1</code> · Lokaler Browserspeicher</li><li><code>jew-studio.owner-mode.v1</code> · Lokaler Browserspeicher · nur im Werkstattmodus</li><li><code>jew-studio.drag-hint.v1</code> · Lokaler Browserspeicher · reserviert, keine Speicherung · nur für Tests</li><li><code>jew-studio.qa.</code> · Lokaler Browserspeicher · nur für Tests</li><li><code>jew-studio.modeller.position.v1</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>moryuna.chooser.budget.v1</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>moryuna.surukle-ipucu.oturum</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>moryuna.gizlilik-notu.v1.seen</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>moryuna.kayit-tabani.oturum</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>moryuna.hesap.eslesme.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna.hesap.oturum.v1</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>moryuna.hesap.deneme.v1</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht)</li><li><code>jew.stock-trial:</code> · Speicher des Tabs (wird beim Schließen des Tabs gelöscht) · nur im Werkstattmodus</li><li><code>jew-studio.design-library (designs, revisions)</code> · Browserdatenbank</li><li><code>jew-studio.draft-fallback (drafts)</code> · Browserdatenbank</li><li><code>moryuna.lazer.photoConsent</code> · Lokaler Browserspeicher</li><li><code>moryuna.kisi-bilgileri.v1</code> · Lokaler Browserspeicher</li><li><code>moryuna-lazer (assets)</code> · Browserdatenbank</li><li><code>Einträge im Browserverlauf</code> · Browserverlauf</li></ul></details>
+<p class="note credits"><a href="/de/lizenzen/">Lizenzen und Danksagungen</a></p>
+<p class="back"><a href="/">Zurück zum Studio</a></p>
+<p class="note small">Diese Seite wird automatisch aus der Liste der Speichereinträge im Code des Studios erstellt.</p>
+</div>
+    </main>
+  </body>
+</html>
