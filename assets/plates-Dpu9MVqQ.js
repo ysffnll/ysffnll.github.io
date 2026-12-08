@@ -1,0 +1,1 @@
+export{t as FIXED_SCENES}from"./plates-DIr_nr97.js";
