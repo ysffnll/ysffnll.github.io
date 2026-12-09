@@ -2596,6 +2596,30 @@
   ],
   "note": "A link adds the round silver-tone disc at the front. Text the face cannot take is never cut."
  },
+ "birthstones": {
+  "note": "Tradition, not a property or effect. «modern» lists the widely used modern birthstones that are in this catalog; every other tradition.birthMonth association of a stone is a traditional alternative.",
+  "modern": {
+   "january": [
+    "garnet"
+   ],
+   "february": [
+    "amethyst"
+   ],
+   "june": [
+    "pearl",
+    "moonstone"
+   ],
+   "october": [
+    "opal"
+   ],
+   "november": [
+    "citrine"
+   ],
+   "december": [
+    "turquoise"
+   ]
+  }
+ },
  "designs": [
   {
    "id": "onyx-tigers-eye-bracelet",
