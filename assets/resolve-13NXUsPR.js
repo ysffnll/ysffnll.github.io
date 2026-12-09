@@ -1,0 +1,1 @@
+export{r as designFromLink}from"./resolve-DnmTOa9Z.js";
