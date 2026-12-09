@@ -118,7 +118,7 @@
     <!-- Fit and finish round 2: the shared rules (stage control row, sheet header, one primary, text fields). Loaded after the rings. -->
     <!-- Görünüm: the night palette (html[data-theme="dark"]) over the tokens above, and the Menü's Görünüm row. Loaded after every sheet that declares a token (src/theme.js, docs/guides/gorunum.md). -->
     <!-- Desktop audit (2026-12-01): rules that exist only at >= 761 / >= 900 / >= 1600 px; the phone layout is untouched. Loaded last. -->
-    <script type="module" fetchpriority="low" crossorigin src="/assets/workshop-BgqRQoot.js"></script>
+    <script type="module" fetchpriority="low" crossorigin src="/assets/workshop-DrN0tWWi.js"></script>
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/parts-BB2h7u-V.js">
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/catalog-admitted-CGak-H9k.js">
@@ -164,7 +164,7 @@
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/mood-DIibgSsV.js">
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/first-texture-prefetch-CAAzRRb0.js">
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/face-view-Dimy7ATT.js">
-    <link rel="stylesheet" crossorigin href="/assets/workshop-DVANiRIo.css">
+    <link rel="stylesheet" crossorigin href="/assets/workshop-LiQjODY9.css">
     <link rel="stylesheet" crossorigin href="/assets/brand-font-ClQOCUaS.css">
     <link rel="stylesheet" crossorigin href="/assets/shell-nav-C0hghgKl.css">
     <link rel="stylesheet" crossorigin href="/assets/theme-night-DHBm9ooM.css">
@@ -381,7 +381,7 @@
                 <p id="controlled-preference-summary" class="help-text" hidden></p>
                 <button id="controlled-motif" class="text-button" type="button">Suggest similar motif</button>
                 <p class="help-text">Theme, element, zodiac sign and color affect option ranking. The palette, size, selected parts and their mirrored counterparts are preserved.</p>
-                <details id="controlled-stock-options" class="info-disclosure" data-owner-gate hidden>
+                <div data-nosnippet><details id="controlled-stock-options" class="info-disclosure" data-owner-gate hidden>
                   <summary>Find candidates by batch and dimensions</summary>
                   <p class="help-text">Available batches in the same compatibility group are retrieved. The optional range applies only to the sum of the recorded bead Y dimensions. Reservations are made in the production sheet.</p>
                   <label class="setting-field">Compatibility group <input id="controlled-stock-group" maxlength="100" autocomplete="off" /></label>
@@ -392,7 +392,7 @@
                   <label class="setting-field">Local inventory operator key <input id="controlled-stock-key" type="password" maxlength="43" autocomplete="off" spellcheck="false" /></label>
                   <button id="controlled-stock-start" class="text-button" type="button" disabled>Retrieve batches and find candidates</button>
                   <p id="controlled-stock-status" class="help-text" role="status"></p>
-                </details>
+                </details></div>
               </details>
               <div id="part-list" class="part-list" role="group" aria-label="Parts along the strand" aria-describedby="part-list-help" tabindex="-1"></div>
             </details>
@@ -466,7 +466,7 @@
               </div>
               <p id="library-status" class="help-text" role="status"></p>
               <ul id="design-library-list" class="design-library-list"></ul>
-              <details id="owner-library" data-owner-gate hidden>
+              <div data-nosnippet><details id="owner-library" data-owner-gate hidden>
                 <summary>Local account library</summary>
                 <p class="help-text">Library on this server linked to your session. Device library records are stored separately.</p>
                 <p id="owner-library-status" class="help-text" role="status"></p>
@@ -510,7 +510,7 @@
                     </details>
                   </div>
                 </fieldset>
-              </details>
+              </details></div>
             </details>
             <details class="workshop-group" id="workshop-production" data-owner-gate="hidden" hidden>
               <summary><span class="workshop-group-heading">Production and ordering<small>Workshop mode · Summary and production tools</small></span></summary>
@@ -518,7 +518,7 @@
                 <button id="order-summary-open" class="text-button" type="button" aria-haspopup="dialog" aria-controls="order-summary-dialog">Order summary</button>
               </div>
               <p class="help-text">View a summary of your design's components and materials. Online ordering and payment are not yet available.</p>
-              <details id="workshop-operator-tools" class="info-disclosure workshop-operator-tools" data-owner-gate>
+              <div data-nosnippet><details id="workshop-operator-tools" class="info-disclosure workshop-operator-tools" data-owner-gate>
                 <summary>Workshop tools</summary>
                 <p class="help-text">Production sheets, sheet revisions, and material entry for the workshop team.</p>
                 <div class="quick-design-actions">
@@ -527,7 +527,7 @@
                   <input id="production-revision-file" type="file" accept=".json,application/json" hidden />
                   <button id="material-intake-open" class="text-button" type="button">Material entry draft</button>
                 </div>
-              </details>
+              </details></div>
             </details>
 
       <footer class="page-footer"><span>A piece of nature. A piece of you.</span><p>A visual design space. Measurements, holes and production suitability have not been verified.</p><span class="footer-brand">MORYUNA · 2026</span></footer>
@@ -757,7 +757,7 @@
       <p class="help-text" data-i18n="export.share.openNote">It replaces your current design. You can go back with Undo.</p>
       <div class="dialog-actions"><button id="share-open-cancel" class="button" type="button" data-i18n="export.share.openCancel">Cancel</button><button id="share-open-accept" class="button button-primary" type="button" data-i18n="export.share.openAccept" autofocus>Open</button></div>
     </dialog>
-    <dialog id="production-dialog" class="workshop-dialog operator-dialog" aria-labelledby="production-title">
+    <div data-nosnippet><dialog id="production-dialog" class="workshop-dialog operator-dialog" aria-labelledby="production-title">
       <header class="operator-dialog-header">
         <h2 id="production-title">Production draft</h2>
         <div class="dialog-actions">
@@ -934,8 +934,8 @@
       <ul id="production-bom"></ul>
       <h3>Assembly steps</h3>
       <ol id="production-operations"></ol>
-    </dialog>
-    <dialog id="production-order-worksheet-dialog" class="operator-dialog" aria-labelledby="production-order-worksheet-title" aria-describedby="production-order-worksheet-warning">
+    </dialog></div>
+    <div data-nosnippet><dialog id="production-order-worksheet-dialog" class="operator-dialog" aria-labelledby="production-order-worksheet-title" aria-describedby="production-order-worksheet-warning">
       <header class="demo-worksheet-toolbar">
         <h2 id="production-order-worksheet-title">Operator trial sheet</h2>
         <button id="production-order-worksheet-print" class="button button-primary" type="button" hidden>Print / PDF</button>
@@ -952,10 +952,10 @@
         <p id="production-order-worksheet-status" role="status"></p>
         <article id="production-order-worksheet-content" aria-labelledby="production-order-worksheet-name" hidden></article>
       </div>
-    </dialog>
+    </dialog></div>
     <div id="production-order-worksheet-print-root" hidden></div>
 
-    <dialog id="physical-pilot-dialog" class="operator-dialog" aria-labelledby="physical-pilot-title" aria-describedby="physical-pilot-warning">
+    <div data-nosnippet><dialog id="physical-pilot-dialog" class="operator-dialog" aria-labelledby="physical-pilot-title" aria-describedby="physical-pilot-warning">
       <header class="demo-worksheet-toolbar">
         <h2 id="physical-pilot-title">Physical trial</h2>
         <button id="physical-pilot-print" class="button button-primary" type="button" hidden>Print sheet / PDF</button>
@@ -966,7 +966,7 @@
         <p id="physical-pilot-status" role="status" aria-atomic="true"></p>
         <div id="physical-pilot-workspace"></div>
       </div>
-    </dialog>
+    </dialog></div>
     <div id="physical-pilot-print-root" hidden></div>
     <dialog id="kesfet-picker" class="kesfet-picker" data-view="home" aria-labelledby="kesfet-picker-title" aria-describedby="kesfet-picker-hint kesfet-picker-note">
       <button id="kesfet-picker-handle" class="kesfet-picker-handle" type="button" aria-label="Swipe down to close" title="Swipe down to close"><span aria-hidden="true"></span></button><div id="kesfet-picker-header" class="kesfet-picker-header sheet-head" data-depth="0"><button id="kesfet-picker-back" class="kesfet-icon-button kesfet-picker-back sh-back" type="button" aria-label="Back" title="Back" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span id="kesfet-picker-back-label" class="sh-back-label"></span></button><h2 id="kesfet-picker-title" class="sh-title">How would you like to start?</h2><p id="kesfet-picker-sub" class="sh-sub" hidden></p><p id="kesfet-picker-hint" class="sr-only">Single selection: tap a model set to switch Models to it; the selected set appears pressed.</p><button id="kesfet-picker-close" class="kesfet-icon-button sh-close" type="button" aria-label="Close selection" title="Close (Esc)"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
@@ -991,7 +991,7 @@
     </dialog>
     <div id="toast" class="toast" aria-hidden="true" hidden></div>
     <p id="toast-live" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
-    <dialog id="material-intake-dialog" class="workshop-dialog operator-dialog" aria-labelledby="material-intake-title">
+    <div data-nosnippet><dialog id="material-intake-dialog" class="workshop-dialog operator-dialog" aria-labelledby="material-intake-title">
       <header class="operator-dialog-header">
         <h2 id="material-intake-title">Material entry draft</h2>
       </header>
@@ -1111,7 +1111,7 @@
         <button id="material-intake-inspect" class="button button-primary" type="button">Review files</button>
         <button id="material-intake-export" class="button" type="button" disabled>Download draft record</button>
       </div>
-    </dialog>
+    </dialog></div>
     <input type="file" id="import-file" accept=".json,application/json" hidden />
   </body>
 </html>
