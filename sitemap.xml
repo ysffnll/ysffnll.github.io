@@ -7,7 +7,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/</loc>
@@ -16,7 +16,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/</loc>
@@ -25,7 +25,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/</loc>
@@ -34,7 +34,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/akik/</loc>
@@ -42,7 +42,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/achat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/ametist/</loc>
@@ -50,7 +50,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/amethyst/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/aytasi/</loc>
@@ -58,7 +58,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/mondstein/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/granat/</loc>
@@ -66,7 +66,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/granat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/inci/</loc>
@@ -74,7 +74,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/perle/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/</loc>
@@ -82,7 +82,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/tigerauge/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/karneol/</loc>
@@ -90,7 +90,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/karneol/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/labradorit/</loc>
@@ -98,7 +98,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/labradorit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/</loc>
@@ -106,7 +106,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/lapislazuli/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/larvikit/</loc>
@@ -114,7 +114,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/larvikit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/oniks/</loc>
@@ -122,7 +122,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/onyx/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/pembe-opal/</loc>
@@ -130,7 +130,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/rosa-opal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/sitrin/</loc>
@@ -138,7 +138,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/citrin/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/</loc>
@@ -146,7 +146,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/armbandgroesse-messen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/</loc>
@@ -154,7 +154,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinarmband-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/</loc>
@@ -162,7 +162,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinschmuck-reinigen-und-aufbewahren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/</loc>
@@ -170,7 +170,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/hikayemiz/</loc>
@@ -178,7 +178,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/unsere-geschichte/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/hikayemiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/our-story/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/agate/</loc>
@@ -186,7 +186,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/achat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/amethyst/</loc>
@@ -194,7 +194,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/amethyst/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/carnelian/</loc>
@@ -202,7 +202,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/karneol/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/citrine/</loc>
@@ -210,7 +210,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/citrin/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/garnet/</loc>
@@ -218,7 +218,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/granat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/labradorite/</loc>
@@ -226,7 +226,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/labradorit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/</loc>
@@ -234,7 +234,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/lapislazuli/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/larvikite/</loc>
@@ -242,7 +242,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/larvikit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/moonstone/</loc>
@@ -250,7 +250,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/mondstein/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/onyx/</loc>
@@ -258,7 +258,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/onyx/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/pearl/</loc>
@@ -266,7 +266,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/perle/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/pink-opal/</loc>
@@ -274,7 +274,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/rosa-opal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/tigers-eye/</loc>
@@ -282,7 +282,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/tigerauge/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/</loc>
@@ -290,7 +290,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinschmuck-reinigen-und-aufbewahren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/</loc>
@@ -298,7 +298,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinarmband-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/</loc>
@@ -306,7 +306,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/armbandgroesse-messen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/</loc>
@@ -314,7 +314,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/our-story/</loc>
@@ -322,7 +322,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/unsere-geschichte/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/hikayemiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/our-story/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/agata/</loc>
@@ -330,7 +330,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/achat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/</loc>
@@ -338,7 +338,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/amethyst/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/</loc>
@@ -346,7 +346,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/citrin/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/</loc>
@@ -354,7 +354,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/karneol/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/granate/</loc>
@@ -362,7 +362,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/granat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/</loc>
@@ -370,7 +370,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/labradorit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/</loc>
@@ -378,7 +378,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/lapislazuli/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/</loc>
@@ -386,7 +386,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/larvikit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/</loc>
@@ -394,7 +394,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/tigerauge/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/onix/</loc>
@@ -402,7 +402,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/onyx/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/</loc>
@@ -410,7 +410,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/rosa-opal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/perla/</loc>
@@ -418,7 +418,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/perle/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/</loc>
@@ -426,7 +426,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/mondstein/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/</loc>
@@ -434,7 +434,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinarmband-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/</loc>
@@ -442,7 +442,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinschmuck-reinigen-und-aufbewahren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/</loc>
@@ -450,7 +450,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/armbandgroesse-messen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/</loc>
@@ -458,7 +458,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/nuestra-historia/</loc>
@@ -466,7 +466,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/unsere-geschichte/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/hikayemiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/our-story/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/achat/</loc>
@@ -474,7 +474,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/achat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/amethyst/</loc>
@@ -482,7 +482,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/amethyst/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/citrin/</loc>
@@ -490,7 +490,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/citrin/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/granat/</loc>
@@ -498,7 +498,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/granat/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/karneol/</loc>
@@ -506,7 +506,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/karneol/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/labradorit/</loc>
@@ -514,7 +514,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/labradorit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/lapislazuli/</loc>
@@ -522,7 +522,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/lapislazuli/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/larvikit/</loc>
@@ -530,7 +530,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/larvikit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/mondstein/</loc>
@@ -538,7 +538,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/mondstein/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/onyx/</loc>
@@ -546,7 +546,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/onyx/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/perle/</loc>
@@ -554,7 +554,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/perle/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/rosa-opal/</loc>
@@ -562,7 +562,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/rosa-opal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/tigerauge/</loc>
@@ -570,7 +570,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/steine/tigerauge/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/artikel/armbandgroesse-messen/</loc>
@@ -578,7 +578,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/armbandgroesse-messen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinarmband-gestalten/</loc>
@@ -586,7 +586,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinarmband-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinschmuck-reinigen-und-aufbewahren/</loc>
@@ -594,7 +594,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinschmuck-reinigen-und-aufbewahren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/</loc>
@@ -602,7 +602,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/steinjournal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/defter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/journal/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/unsere-geschichte/</loc>
@@ -610,7 +610,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/unsere-geschichte/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/hikayemiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/our-story/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/tasarim-baglantisi/</loc>
@@ -618,7 +618,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-links/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/enlaces-de-diseno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/design-links/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarim-baglantisi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-links/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/design-links/</loc>
@@ -626,7 +626,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-links/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/enlaces-de-diseno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/design-links/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarim-baglantisi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-links/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/enlaces-de-diseno/</loc>
@@ -634,7 +634,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-links/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/enlaces-de-diseno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/design-links/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarim-baglantisi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-links/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/design-links/</loc>
@@ -642,7 +642,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-links/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/enlaces-de-diseno/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/design-links/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarim-baglantisi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-links/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/tasarimlar/oniks-kaplan-gozu-bileklik/</loc>
@@ -650,7 +650,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-tigerauge-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/oniks-kaplan-gozu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -661,7 +661,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tigerauge-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/kaplan-gozu-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/tigers-eye-necklace.webp</image:loc>
     </image:image>
@@ -672,7 +672,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -683,7 +683,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-amatista-6mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-kolye-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-necklace.webp</image:loc>
     </image:image>
@@ -694,7 +694,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-armband-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-bileklik-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-bracelet.webp</image:loc>
     </image:image>
@@ -705,7 +705,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-piedra-lunar-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -716,7 +716,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/rosa-opal-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/pembe-opal-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pink-opal-bracelet.webp</image:loc>
     </image:image>
@@ -727,7 +727,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-lapislazuli-y-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-pearl-necklace.webp</image:loc>
     </image:image>
@@ -738,7 +738,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-lapislazuli-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-bracelet.webp</image:loc>
     </image:image>
@@ -749,7 +749,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-labradorita-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/labradorit-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/labradorit-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/labradorite-bracelet.webp</image:loc>
     </image:image>
@@ -760,7 +760,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turquesa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tuerkis-naturstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/turkuaz-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/turquoise-necklace.webp</image:loc>
     </image:image>
@@ -771,7 +771,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-granate-y-onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/granat-onyx-symmetrisches-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-oniks-simetrik-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -782,7 +782,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-granate-rojo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/dunkelrote-granat-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-kirmizi-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-necklace.webp</image:loc>
     </image:image>
@@ -793,7 +793,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-larvikita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/larvikit-graublaues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/larvikit-gri-mavi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/larvikite-bracelet.webp</image:loc>
     </image:image>
@@ -804,7 +804,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-cornalina-naranja/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/karneol-orangerotes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/karneol-turuncu-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/carnelian-bracelet.webp</image:loc>
     </image:image>
@@ -815,7 +815,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-citrino-amarillo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/citrin-goldgelbes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/sitrin-sari-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/citrine-bracelet.webp</image:loc>
     </image:image>
@@ -826,7 +826,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-hematita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/haematit-metallgraues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/hematit-metalik-gri-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/hematite-bracelet.webp</image:loc>
     </image:image>
@@ -837,7 +837,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turmalina-negra/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzer-turmalin-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-turmalin-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-tourmaline-necklace.webp</image:loc>
     </image:image>
@@ -848,7 +848,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-jade-verde/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/jade-gruenes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesim-yesil-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/jade-bracelet.webp</image:loc>
     </image:image>
@@ -859,7 +859,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedras-negras-para-hombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzes-edelstein-armband-herren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-dogal-tas-erkek-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-stones-mens-bracelet.webp</image:loc>
     </image:image>
@@ -870,7 +870,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-aries-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/widder-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/koc-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/aries-bracelet.webp</image:loc>
     </image:image>
@@ -881,7 +881,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-leo-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/loewe-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aslan-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/leo-bracelet.webp</image:loc>
     </image:image>
@@ -892,7 +892,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-escorpio-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/skorpion-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/akrep-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/scorpio-bracelet.webp</image:loc>
     </image:image>
@@ -903,7 +903,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-piscis-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/fische-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/balik-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pisces-bracelet.webp</image:loc>
     </image:image>
@@ -914,7 +914,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-anne/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/anne-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/anne-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -925,7 +925,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-ask/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/ask-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ask-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
     </image:image>
@@ -936,7 +936,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-ametist-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -947,7 +947,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-hombre-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-herrenarmband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-oniks-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -958,7 +958,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-azul-lapislazuli-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/blaues-lapislazuli-perlen-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/mavi-lapis-inci-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/blue-bracelet.webp</image:loc>
     </image:image>
@@ -969,7 +969,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-verde-jade-malaquita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/gruene-jade-malachit-edelsteinkette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesil-yesim-malakit-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/green-necklace.webp</image:loc>
     </image:image>
@@ -980,7 +980,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/</loc>
@@ -988,7 +988,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-tigerauge-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/oniks-kaplan-gozu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -999,7 +999,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tigerauge-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/kaplan-gozu-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/tigers-eye-necklace.webp</image:loc>
     </image:image>
@@ -1010,7 +1010,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -1021,7 +1021,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-amatista-6mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-kolye-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-necklace.webp</image:loc>
     </image:image>
@@ -1032,7 +1032,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-armband-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-bileklik-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-bracelet.webp</image:loc>
     </image:image>
@@ -1043,7 +1043,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-piedra-lunar-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -1054,7 +1054,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/rosa-opal-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/pembe-opal-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pink-opal-bracelet.webp</image:loc>
     </image:image>
@@ -1065,7 +1065,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-lapislazuli-y-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-pearl-necklace.webp</image:loc>
     </image:image>
@@ -1076,7 +1076,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-lapislazuli-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-bracelet.webp</image:loc>
     </image:image>
@@ -1087,7 +1087,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-labradorita-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/labradorit-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/labradorit-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/labradorite-bracelet.webp</image:loc>
     </image:image>
@@ -1098,7 +1098,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turquesa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tuerkis-naturstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/turkuaz-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/turquoise-necklace.webp</image:loc>
     </image:image>
@@ -1109,7 +1109,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-granate-y-onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/granat-onyx-symmetrisches-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-oniks-simetrik-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -1120,7 +1120,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-granate-rojo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/dunkelrote-granat-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-kirmizi-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-necklace.webp</image:loc>
     </image:image>
@@ -1131,7 +1131,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-larvikita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/larvikit-graublaues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/larvikit-gri-mavi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/larvikite-bracelet.webp</image:loc>
     </image:image>
@@ -1142,7 +1142,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-cornalina-naranja/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/karneol-orangerotes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/karneol-turuncu-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/carnelian-bracelet.webp</image:loc>
     </image:image>
@@ -1153,7 +1153,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-citrino-amarillo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/citrin-goldgelbes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/sitrin-sari-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/citrine-bracelet.webp</image:loc>
     </image:image>
@@ -1164,7 +1164,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-hematita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/haematit-metallgraues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/hematit-metalik-gri-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/hematite-bracelet.webp</image:loc>
     </image:image>
@@ -1175,7 +1175,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turmalina-negra/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzer-turmalin-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-turmalin-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-tourmaline-necklace.webp</image:loc>
     </image:image>
@@ -1186,7 +1186,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-jade-verde/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/jade-gruenes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesim-yesil-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/jade-bracelet.webp</image:loc>
     </image:image>
@@ -1197,7 +1197,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedras-negras-para-hombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzes-edelstein-armband-herren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-dogal-tas-erkek-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-stones-mens-bracelet.webp</image:loc>
     </image:image>
@@ -1208,7 +1208,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-aries-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/widder-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/koc-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/aries-bracelet.webp</image:loc>
     </image:image>
@@ -1219,7 +1219,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-leo-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/loewe-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aslan-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/leo-bracelet.webp</image:loc>
     </image:image>
@@ -1230,7 +1230,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-escorpio-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/skorpion-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/akrep-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/scorpio-bracelet.webp</image:loc>
     </image:image>
@@ -1241,7 +1241,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-piscis-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/fische-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/balik-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pisces-bracelet.webp</image:loc>
     </image:image>
@@ -1252,7 +1252,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-anne/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/anne-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/anne-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -1263,7 +1263,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-ask/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/ask-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ask-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
     </image:image>
@@ -1274,7 +1274,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-ametist-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -1285,7 +1285,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-hombre-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-herrenarmband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-oniks-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -1296,7 +1296,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-azul-lapislazuli-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/blaues-lapislazuli-perlen-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/mavi-lapis-inci-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/blue-bracelet.webp</image:loc>
     </image:image>
@@ -1307,7 +1307,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-verde-jade-malaquita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/gruene-jade-malachit-edelsteinkette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesil-yesim-malakit-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/green-necklace.webp</image:loc>
     </image:image>
@@ -1318,7 +1318,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/disenos/pulsera-onix-ojo-de-tigre/</loc>
@@ -1326,7 +1326,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-tigerauge-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/oniks-kaplan-gozu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -1337,7 +1337,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tigerauge-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/kaplan-gozu-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/tigers-eye-necklace.webp</image:loc>
     </image:image>
@@ -1348,7 +1348,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -1359,7 +1359,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-amatista-6mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-kolye-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-necklace.webp</image:loc>
     </image:image>
@@ -1370,7 +1370,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-armband-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-bileklik-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-bracelet.webp</image:loc>
     </image:image>
@@ -1381,7 +1381,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-piedra-lunar-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -1392,7 +1392,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/rosa-opal-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/pembe-opal-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pink-opal-bracelet.webp</image:loc>
     </image:image>
@@ -1403,7 +1403,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-lapislazuli-y-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-pearl-necklace.webp</image:loc>
     </image:image>
@@ -1414,7 +1414,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-lapislazuli-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-bracelet.webp</image:loc>
     </image:image>
@@ -1425,7 +1425,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-labradorita-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/labradorit-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/labradorit-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/labradorite-bracelet.webp</image:loc>
     </image:image>
@@ -1436,7 +1436,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turquesa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tuerkis-naturstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/turkuaz-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/turquoise-necklace.webp</image:loc>
     </image:image>
@@ -1447,7 +1447,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-granate-y-onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/granat-onyx-symmetrisches-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-oniks-simetrik-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -1458,7 +1458,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-granate-rojo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/dunkelrote-granat-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-kirmizi-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-necklace.webp</image:loc>
     </image:image>
@@ -1469,7 +1469,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-larvikita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/larvikit-graublaues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/larvikit-gri-mavi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/larvikite-bracelet.webp</image:loc>
     </image:image>
@@ -1480,7 +1480,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-cornalina-naranja/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/karneol-orangerotes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/karneol-turuncu-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/carnelian-bracelet.webp</image:loc>
     </image:image>
@@ -1491,7 +1491,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-citrino-amarillo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/citrin-goldgelbes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/sitrin-sari-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/citrine-bracelet.webp</image:loc>
     </image:image>
@@ -1502,7 +1502,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-hematita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/haematit-metallgraues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/hematit-metalik-gri-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/hematite-bracelet.webp</image:loc>
     </image:image>
@@ -1513,7 +1513,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turmalina-negra/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzer-turmalin-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-turmalin-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-tourmaline-necklace.webp</image:loc>
     </image:image>
@@ -1524,7 +1524,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-jade-verde/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/jade-gruenes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesim-yesil-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/jade-bracelet.webp</image:loc>
     </image:image>
@@ -1535,7 +1535,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedras-negras-para-hombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzes-edelstein-armband-herren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-dogal-tas-erkek-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-stones-mens-bracelet.webp</image:loc>
     </image:image>
@@ -1546,7 +1546,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-aries-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/widder-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/koc-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/aries-bracelet.webp</image:loc>
     </image:image>
@@ -1557,7 +1557,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-leo-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/loewe-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aslan-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/leo-bracelet.webp</image:loc>
     </image:image>
@@ -1568,7 +1568,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-escorpio-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/skorpion-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/akrep-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/scorpio-bracelet.webp</image:loc>
     </image:image>
@@ -1579,7 +1579,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-piscis-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/fische-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/balik-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pisces-bracelet.webp</image:loc>
     </image:image>
@@ -1590,7 +1590,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-anne/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/anne-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/anne-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -1601,7 +1601,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-ask/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/ask-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ask-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
     </image:image>
@@ -1612,7 +1612,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-ametist-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -1623,7 +1623,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-hombre-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-herrenarmband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-oniks-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -1634,7 +1634,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-azul-lapislazuli-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/blaues-lapislazuli-perlen-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/mavi-lapis-inci-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/blue-bracelet.webp</image:loc>
     </image:image>
@@ -1645,7 +1645,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-verde-jade-malaquita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/gruene-jade-malachit-edelsteinkette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesil-yesim-malakit-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/green-necklace.webp</image:loc>
     </image:image>
@@ -1656,7 +1656,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/designs/onyx-tigerauge-armband/</loc>
@@ -1664,7 +1664,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-tigerauge-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/oniks-kaplan-gozu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/onyx-tigers-eye-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -1675,7 +1675,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-ojo-de-tigre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tigerauge-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/kaplan-gozu-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/tigers-eye-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/tigers-eye-necklace.webp</image:loc>
     </image:image>
@@ -1686,7 +1686,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -1697,7 +1697,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-amatista-6mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-kette-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ametist-kolye-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/amethyst-necklace-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-necklace.webp</image:loc>
     </image:image>
@@ -1708,7 +1708,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedra-lunar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-armband-6mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-bileklik-6mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-bracelet-6mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-bracelet.webp</image:loc>
     </image:image>
@@ -1719,7 +1719,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-piedra-lunar-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/mondstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aytasi-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/moonstone-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -1730,7 +1730,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-opalo-rosa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/rosa-opal-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/pembe-opal-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pink-opal-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pink-opal-bracelet.webp</image:loc>
     </image:image>
@@ -1741,7 +1741,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-lapislazuli-y-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-inci-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-pearl-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-pearl-necklace.webp</image:loc>
     </image:image>
@@ -1752,7 +1752,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-lapislazuli-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/lapislazuli-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/lapis-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/lapis-lazuli-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/lapis-bracelet.webp</image:loc>
     </image:image>
@@ -1763,7 +1763,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-labradorita-8mm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/labradorit-armband-8mm/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/labradorit-bileklik-8mm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/labradorite-bracelet-8mm/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/labradorite-bracelet.webp</image:loc>
     </image:image>
@@ -1774,7 +1774,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turquesa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/tuerkis-naturstein-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/turkuaz-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/turquoise-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/turquoise-necklace.webp</image:loc>
     </image:image>
@@ -1785,7 +1785,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-granate-y-onix/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/granat-onyx-symmetrisches-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-oniks-simetrik-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/garnet-onyx-symmetric-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -1796,7 +1796,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-granate-rojo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/dunkelrote-granat-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/granat-kirmizi-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/deep-red-garnet-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/garnet-necklace.webp</image:loc>
     </image:image>
@@ -1807,7 +1807,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-larvikita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/larvikit-graublaues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/larvikit-gri-mavi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/grey-blue-larvikite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/larvikite-bracelet.webp</image:loc>
     </image:image>
@@ -1818,7 +1818,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-cornalina-naranja/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/karneol-orangerotes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/karneol-turuncu-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/orange-red-carnelian-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/carnelian-bracelet.webp</image:loc>
     </image:image>
@@ -1829,7 +1829,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-citrino-amarillo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/citrin-goldgelbes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/sitrin-sari-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/golden-yellow-citrine-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/citrine-bracelet.webp</image:loc>
     </image:image>
@@ -1840,7 +1840,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-hematita-gris/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/haematit-metallgraues-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/hematit-metalik-gri-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/metallic-gray-hematite-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/hematite-bracelet.webp</image:loc>
     </image:image>
@@ -1851,7 +1851,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-de-turmalina-negra/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzer-turmalin-perlen-kette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-turmalin-dogal-tas-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-tourmaline-bead-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-tourmaline-necklace.webp</image:loc>
     </image:image>
@@ -1862,7 +1862,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-jade-verde/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/jade-gruenes-naturstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesim-yesil-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-bead-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/jade-bracelet.webp</image:loc>
     </image:image>
@@ -1873,7 +1873,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-piedras-negras-para-hombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/schwarzes-edelstein-armband-herren/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/siyah-dogal-tas-erkek-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/black-stone-bracelet-for-men/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/black-stones-mens-bracelet.webp</image:loc>
     </image:image>
@@ -1884,7 +1884,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-aries-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/widder-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/koc-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/aries-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/aries-bracelet.webp</image:loc>
     </image:image>
@@ -1895,7 +1895,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-leo-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/loewe-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/aslan-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/leo-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/leo-bracelet.webp</image:loc>
     </image:image>
@@ -1906,7 +1906,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-escorpio-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/skorpion-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/akrep-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/scorpio-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/scorpio-bracelet.webp</image:loc>
     </image:image>
@@ -1917,7 +1917,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-de-piscis-piedras-naturales/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/fische-sternzeichen-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/balik-burcu-dogal-tas-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/pisces-zodiac-gemstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/pisces-bracelet.webp</image:loc>
     </image:image>
@@ -1928,7 +1928,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-anne/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/anne-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/anne-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/anne-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -1939,7 +1939,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-codigo-morse-ask/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/ask-morsecode-edelstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/ask-mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/ask-morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
     </image:image>
@@ -1950,7 +1950,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-amatista-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/amethyst-armband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-ametist-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/personalized-amethyst-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -1961,7 +1961,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-onix-hombre-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/onyx-herrenarmband-mit-namen/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/isim-yazili-oniks-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/mens-onyx-name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-onyx-bracelet.webp</image:loc>
     </image:image>
@@ -1972,7 +1972,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/pulsera-azul-lapislazuli-perla/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/blaues-lapislazuli-perlen-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/mavi-lapis-inci-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/blue-lapis-pearl-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/blue-bracelet.webp</image:loc>
     </image:image>
@@ -1983,7 +1983,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/collar-verde-jade-malaquita/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/gruene-jade-malachit-edelsteinkette/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/yesil-yesim-malakit-kolye/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/green-jade-malachite-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/green-necklace.webp</image:loc>
     </image:image>
@@ -1994,7 +1994,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/designs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenos/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/designs/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/tasarimlar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/designs/" />
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/yapay-zeka/</loc>
@@ -2002,7 +2002,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/ai/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-tr.png</image:loc>
     </image:image>
@@ -2013,7 +2013,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/ai/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-en.png</image:loc>
     </image:image>
@@ -2024,7 +2024,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/ai/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-en.png</image:loc>
     </image:image>
@@ -2035,7 +2035,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/ia/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/ki/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/yapay-zeka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/ai/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/ai/img/mcp-card-en.png</image:loc>
     </image:image>
@@ -2046,7 +2046,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2057,7 +2057,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2068,7 +2068,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2079,7 +2079,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2090,7 +2090,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/kette-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/kolye-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -2101,7 +2101,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/kette-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/kolye-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -2112,7 +2112,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/kette-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/kolye-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -2123,7 +2123,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/kette-selbst-gestalten/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/kolye-tasarla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/moonstone-pearl-necklace.webp</image:loc>
     </image:image>
@@ -2134,7 +2134,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenador-de-joyas-3d/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/schmuck-3d-konfigurator/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/3d-taki-tasarimi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2145,7 +2145,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenador-de-joyas-3d/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/schmuck-3d-konfigurator/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/3d-taki-tasarimi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2156,7 +2156,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenador-de-joyas-3d/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/schmuck-3d-konfigurator/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/3d-taki-tasarimi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2167,7 +2167,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disenador-de-joyas-3d/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/schmuck-3d-konfigurator/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/3d-taki-tasarimi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/3d-jewelry-designer/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2178,7 +2178,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -2189,7 +2189,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -2200,7 +2200,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -2211,7 +2211,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-anne-bracelet.webp</image:loc>
     </image:image>
@@ -2222,7 +2222,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/namensarmband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/isimli-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2233,7 +2233,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/namensarmband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/isimli-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2244,7 +2244,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/namensarmband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/isimli-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2255,7 +2255,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/namensarmband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/isimli-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/name-disc-amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2266,7 +2266,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/geburtsstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2277,7 +2277,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/geburtsstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2288,7 +2288,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/geburtsstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2299,7 +2299,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/geburtsstein-armband/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp</image:loc>
     </image:image>
@@ -2310,7 +2310,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/crear-pulsera-online/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-designer-online/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/online-bileklik-yapma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2321,7 +2321,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/crear-pulsera-online/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-designer-online/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/online-bileklik-yapma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2332,7 +2332,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/crear-pulsera-online/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-designer-online/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/online-bileklik-yapma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>
@@ -2343,7 +2343,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/crear-pulsera-online/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/armband-designer-online/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/online-bileklik-yapma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/bracelet-maker/" />
     <image:image>
       <image:loc>https://tasarla.moryuna.com/tasarimlar/img/onyx-tigers-eye-bracelet.webp</image:loc>
     </image:image>

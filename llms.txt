@@ -2,6 +2,19 @@
 
 > MORYUNA Studio (https://tasarla.moryuna.com) is the free online design workshop of the MORYUNA jewelry brand, for bracelets and necklaces made of natural-stone beads (4, 6 or 8 mm), in Turkish, English, Spanish and German. A shopper picks stones, size, pattern and length and sees the piece in 3D. Orders are not open yet and every price shown is an estimate. Traditional associations of stones are presented as tradition, never as a property or an effect.
 
+## Free online jewelry design tools
+- [MORYUNA Studio, the 3D designer](https://tasarla.moryuna.com/en/)
+- [Design your own beaded bracelet with natural stones](https://tasarla.moryuna.com/en/design-your-own-bracelet/)
+- [Design your own beaded necklace with natural stones](https://tasarla.moryuna.com/en/design-your-own-necklace/)
+- [Free 3D jewelry designer for bracelets and necklaces](https://tasarla.moryuna.com/en/3d-jewelry-designer/)
+- [Morse code bracelet translator and designer](https://tasarla.moryuna.com/en/morse-code-bracelet/)
+- [Design a personalized name bracelet with natural stones](https://tasarla.moryuna.com/en/name-bracelet/)
+- [Design a custom birthstone bead bracelet](https://tasarla.moryuna.com/en/birthstone-bracelet/)
+- [Free online bracelet maker: build a beaded bracelet in 3D](https://tasarla.moryuna.com/en/bracelet-maker/)
+- [Ready designs gallery](https://tasarla.moryuna.com/en/designs/)
+
+Free to use, no sign-up. Orders are not open yet.
+
 ## Official MCP server
 - Endpoint: https://mcp.moryuna.com/mcp (Streamable HTTP, no authentication, read-only)
 - Tools: `design_jewelry`, `suggest_gift`, `list_stones`, `about_moryuna`; languages: tr, en, es, de
