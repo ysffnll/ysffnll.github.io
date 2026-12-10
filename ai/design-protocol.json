@@ -23,7 +23,7 @@
   ],
   "note": "An MCP client can call design_jewelry instead of composing the link; it applies these same rules and says what it adjusted."
  },
- "description": "A link that opens MORYUNA Studio on a ready bead-jewelry design. The studio builds the design itself from the query parameters, so no design data travels in the link.",
+ "description": "A link that opens MORYUNA Studio on a ready bead-jewelry design. The studio builds the design itself from the query parameters. The link carries no saved design file, only those parameters: stones, size, pattern and, if asked for, the Morse message or engraving text, which anyone with the link can read.",
  "baseUrls": {
   "tr": "https://tasarla.moryuna.com/tr/",
   "en": "https://tasarla.moryuna.com/en/",
