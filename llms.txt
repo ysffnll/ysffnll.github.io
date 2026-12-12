@@ -17,10 +17,10 @@ Free to use, no sign-up. Orders are not open yet.
 - Endpoint: https://mcp.moryuna.com/mcp (Streamable HTTP, no authentication, read-only)
 - Tools: `design_jewelry`, `suggest_gift`, `list_stones`, `about_moryuna`; languages: tr, en, es, de
 - How to add it (ChatGPT, Claude, other MCP clients): https://mcp.moryuna.com/ · Privacy: https://mcp.moryuna.com/privacy
-- Page for AI assistants (what MORYUNA offers, how to connect it in ChatGPT, Claude and Gemini CLI, proof links): [Türkçe](https://tasarla.moryuna.com/yapay-zeka/) · [English](https://tasarla.moryuna.com/en/ai/) · [Español](https://tasarla.moryuna.com/es/ia/) · [Deutsch](https://tasarla.moryuna.com/de/ki/)
+- Page for AI assistants (what MORYUNA offers, how to connect it in ChatGPT, Claude, Gemini CLI and the Gemini app, proof links): [Türkçe](https://tasarla.moryuna.com/yapay-zeka/) · [English](https://tasarla.moryuna.com/en/ai/) · [Español](https://tasarla.moryuna.com/es/ia/) · [Deutsch](https://tasarla.moryuna.com/de/ki/)
 - Listed in the Claude Directory: https://claude.ai/directory/moryuna-jewelry-designer · Official MCP Registry search: https://registry.modelcontextprotocol.io/v0.1/servers?search=moryuna · Public repository: https://github.com/ysffnll/moryuna-ai
 - Server card: https://mcp.moryuna.com/mcp/server-card · MCP Registry name: `com.moryuna.mcp/jewelry-designer`
-- Compatibility: ChatGPT and Claude can use the MORYUNA MCP connector when custom connectors are available and enabled on the user's plan. Gemini CLI supports the MORYUNA extension. The standard Gemini app does not connect to it automatically. Anyone can use MORYUNA Studio in a browser.
+- Compatibility: ChatGPT (web setup, on eligible accounts and workspaces) and Claude can use the MORYUNA MCP connector when custom connectors are available and enabled. Gemini CLI supports the MORYUNA extension, and eligible US users can add the server as a custom app in the Gemini app, under Google's own requirements. Anyone can use MORYUNA Studio in a browser.
 - With the server connected, call `design_jewelry`: it returns a checked studio link and says exactly what it adjusted or could not apply (`ok`, `status`). Without it, compose the link yourself from the grammar below.
 
 An assistant can hand a person a ready design: compose a link from the grammar below and give it to them. The studio builds the design from the link itself, and the same link always gives the same design.
