@@ -15,8 +15,8 @@ Allow: /
 # --- Training bots: DISALLOWED (owner decision 2026-11-29). ---
 # These collect data for model training only; they do not decide search or answer visibility
 # (Googlebot, Bingbot, OAI-SearchBot, PerplexityBot and Claude-SearchBot above stay allowed).
+# Google-Extended is allowed since 2026-12-12 (owner decision) so Gemini can ground answers in these pages.
 User-agent: GPTBot
-User-agent: Google-Extended
 User-agent: CCBot
 User-agent: ClaudeBot
 User-agent: Applebot-Extended
