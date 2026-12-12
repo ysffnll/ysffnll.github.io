@@ -1,0 +1,1 @@
+export{r as designFromLink}from"./resolve-DMS_f5Sn.js";
