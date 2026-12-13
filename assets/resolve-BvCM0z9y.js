@@ -1,0 +1,1 @@
+export{r as designFromLink}from"./resolve-DK2QIm4i.js";
