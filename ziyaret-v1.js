@@ -1,6 +1,7 @@
 /* MORYUNA visit counter (docs/guides/olcum.md, "Ziyaret sayacı"). Cookieless: nothing is stored on the device, no identifier is created or read.
    It sends one small text/plain message to MORYUNA's own API (api.moryuna.com) per page view, and "design_start" / "share" when the studio calls
    window.moryunaHit(name). The address and the browser are never read here: the server turns them into a one-day anonymous code and keeps neither.
+   The visitor's choice wins: after Reddet on the studio's measurement card (the localStorage record moryuna.olcum-izni.v1 = denied, READ here, never written) nothing is counted.
    Silent when: Global Privacy Control or Do Not Track is on, the page is not the live site (localhost, previews, tests), or the browser is automated. */
 (function () {
   'use strict';
@@ -24,7 +25,11 @@
         return h && h !== loc.hostname ? h : '';
       } catch (e) { return ''; }
     }
+    function declined() {
+      try { return w.localStorage.getItem('moryuna.olcum-izni.v1') === 'denied'; } catch (e) { return false; }
+    }
     function send(event, first) {
+      if (declined()) return; // checked at every send: a Reddet pressed during the visit stops the rest
       var body = JSON.stringify({ s: 'studio', e: event, p: loc.pathname.slice(0, 120), l: langOf(), r: first ? refHost() : '' });
       try { if (n.sendBeacon && n.sendBeacon(URL_HIT, new Blob([body], { type: 'text/plain;charset=UTF-8' }))) return; } catch (e) { /* fall through */ }
       try { w.fetch(URL_HIT, { method: 'POST', body: body, headers: { 'content-type': 'text/plain;charset=UTF-8' }, keepalive: true, mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(function () {}); } catch (e) { /* silent */ }
