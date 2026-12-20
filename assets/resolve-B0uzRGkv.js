@@ -1,0 +1,1 @@
+export{r as designFromLink}from"./resolve-DTfG1EH6.js";
