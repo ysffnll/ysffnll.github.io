@@ -1,0 +1,1 @@
+export{r as designFromLink}from"./resolve-6Vt9oHRe.js";
