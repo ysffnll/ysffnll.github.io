@@ -103,4 +103,4 @@ One page per thing a person may want to design, in every language: what the stud
 
 ## The brand
 - [MORYUNA store](https://moryuna.com)
-- [What is MORYUNA?](https://moryuna.com/pages/moryuna-nedir)
+- [What is MORYUNA?](https://moryuna.com/pages/what-is-moryuna)
