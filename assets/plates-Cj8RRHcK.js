@@ -1,0 +1,1 @@
+export{t as FIXED_SCENES}from"./plates-Cpw_H975.js";
