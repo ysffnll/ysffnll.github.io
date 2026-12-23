@@ -31,9 +31,11 @@
     <meta name="twitter:title" content="Doğum Taşı Bileklik Tasarla: Ücretsiz 3D | MORYUNA" />
     <meta name="twitter:description" content="Doğum ayına göre doğal taş boncuklu bilekliğini ücretsiz 3D ortamda tasarla. Aylara göre taş seçeneklerini incele, üyelik olmadan tasarımını paylaş." />
     <meta name="twitter:image" content="https://tasarla.moryuna.com/tasarimlar/img/amethyst-bracelet.webp" />
+
     <link rel="stylesheet" crossorigin href="/assets/brand-font-ClQOCUaS.css">
     <link rel="stylesheet" crossorigin href="/assets/shell-nav-C0hghgKl.css">
     <link rel="stylesheet" crossorigin href="/assets/defter-CZKUS-hb.css">
+    <link rel="stylesheet" crossorigin href="/assets/niyet-CdjPKJk4.css">
       <script src="/ziyaret-v1.js" defer></script>
   </head>
   <body class="sayfa design-page intent-page has-shell-nav">
@@ -73,18 +75,18 @@
           <caption>Aylara göre modern doğum taşları ve stüdyoda açabileceğin taşlar</caption>
           <thead><tr><th scope="col">Ay</th><th scope="col">Modern doğum taşı</th><th scope="col">Stüdyoda</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Ocak</th><td>Granat</td><td><a href="/tr/?yap=bileklik&amp;taslar=granat&amp;giris=niyet-birthstone-bracelet-ocak-granat">Granat</a></td></tr>
-            <tr><th scope="row">Şubat</th><td>Ametist</td><td><a href="/tr/?yap=bileklik&amp;taslar=ametist&amp;giris=niyet-birthstone-bracelet-subat-ametist">Ametist</a></td></tr>
-            <tr><th scope="row">Mart</th><td>Akuamarin, kan taşı</td><td>Katalogda yok</td></tr>
-            <tr><th scope="row">Nisan</th><td>Elmas</td><td>Katalogda yok</td></tr>
-            <tr><th scope="row">Mayıs</th><td>Zümrüt</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=akik&amp;giris=niyet-birthstone-bracelet-mayis-akik">Akik</a></td></tr>
-            <tr><th scope="row">Haziran</th><td>İnci, ay taşı, aleksandrit</td><td><a href="/tr/?yap=bileklik&amp;taslar=aytasi,inci&amp;giris=niyet-birthstone-bracelet-haziran-ay-tasi-inci">Ay taşı &amp; inci</a></td></tr>
-            <tr><th scope="row">Temmuz</th><td>Yakut</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=oniks&amp;giris=niyet-birthstone-bracelet-temmuz-oniks">Oniks</a>, <a href="/tr/?yap=bileklik&amp;taslar=turkuaz&amp;giris=niyet-birthstone-bracelet-temmuz-turkuaz">Turkuaz</a>, <a href="/tr/?yap=bileklik&amp;taslar=karneol&amp;giris=niyet-birthstone-bracelet-temmuz-karneol">Karneol</a></td></tr>
-            <tr><th scope="row">Ağustos</th><td>Peridot, spinel, sardoniks</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=aytasi&amp;giris=niyet-birthstone-bracelet-agustos-ay-tasi">Ay taşı</a>, <a href="/tr/?yap=bileklik&amp;taslar=oniks&amp;giris=niyet-birthstone-bracelet-agustos-oniks">Oniks</a>, <a href="/tr/?yap=bileklik&amp;taslar=karneol&amp;giris=niyet-birthstone-bracelet-agustos-karneol">Karneol</a></td></tr>
-            <tr><th scope="row">Eylül</th><td>Safir</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=lapis&amp;giris=niyet-birthstone-bracelet-eylul-lapis-lazuli">Lapis lazuli</a></td></tr>
-            <tr><th scope="row">Ekim</th><td>Opal, turmalin</td><td><a href="/tr/?yap=bileklik&amp;taslar=opal&amp;giris=niyet-birthstone-bracelet-ekim-opal">Opal</a>, <a href="/tr/?yap=bileklik&amp;taslar=siyah-turmalin&amp;giris=niyet-birthstone-bracelet-ekim-siyah-turmalin">Siyah turmalin</a></td></tr>
-            <tr><th scope="row">Kasım</th><td>Topaz, sitrin</td><td><a href="/tr/?yap=bileklik&amp;taslar=sitrin&amp;giris=niyet-birthstone-bracelet-kasim-sitrin">Sitrin</a></td></tr>
-            <tr><th scope="row">Aralık</th><td>Turkuaz, tanzanit, zirkon</td><td><a href="/tr/?yap=bileklik&amp;taslar=turkuaz&amp;giris=niyet-birthstone-bracelet-aralik-turkuaz">Turkuaz</a></td></tr>
+            <tr><th scope="row" id="january">Ocak</th><td>Granat</td><td><a href="/tr/?yap=bileklik&amp;taslar=granat&amp;giris=niyet-birthstone-bracelet-ocak-granat">Granat</a></td></tr>
+            <tr><th scope="row" id="february">Şubat</th><td>Ametist</td><td><a href="/tr/?yap=bileklik&amp;taslar=ametist&amp;giris=niyet-birthstone-bracelet-subat-ametist">Ametist</a></td></tr>
+            <tr><th scope="row" id="march">Mart</th><td>Akuamarin, kan taşı</td><td>Katalogda yok</td></tr>
+            <tr><th scope="row" id="april">Nisan</th><td>Elmas</td><td>Katalogda yok</td></tr>
+            <tr><th scope="row" id="may">Mayıs</th><td>Zümrüt</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=akik&amp;giris=niyet-birthstone-bracelet-mayis-akik">Akik</a></td></tr>
+            <tr><th scope="row" id="june">Haziran</th><td>İnci, ay taşı, aleksandrit</td><td><a href="/tr/?yap=bileklik&amp;taslar=aytasi,inci&amp;giris=niyet-birthstone-bracelet-haziran-ay-tasi-inci">Ay taşı &amp; inci</a></td></tr>
+            <tr><th scope="row" id="july">Temmuz</th><td>Yakut</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=oniks&amp;giris=niyet-birthstone-bracelet-temmuz-oniks">Oniks</a>, <a href="/tr/?yap=bileklik&amp;taslar=turkuaz&amp;giris=niyet-birthstone-bracelet-temmuz-turkuaz">Turkuaz</a>, <a href="/tr/?yap=bileklik&amp;taslar=karneol&amp;giris=niyet-birthstone-bracelet-temmuz-karneol">Karneol</a></td></tr>
+            <tr><th scope="row" id="august">Ağustos</th><td>Peridot, spinel, sardoniks</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=aytasi&amp;giris=niyet-birthstone-bracelet-agustos-ay-tasi">Ay taşı</a>, <a href="/tr/?yap=bileklik&amp;taslar=oniks&amp;giris=niyet-birthstone-bracelet-agustos-oniks">Oniks</a>, <a href="/tr/?yap=bileklik&amp;taslar=karneol&amp;giris=niyet-birthstone-bracelet-agustos-karneol">Karneol</a></td></tr>
+            <tr><th scope="row" id="september">Eylül</th><td>Safir</td><td>Katalogda yok. Alternatif: <a href="/tr/?yap=bileklik&amp;taslar=lapis&amp;giris=niyet-birthstone-bracelet-eylul-lapis-lazuli">Lapis lazuli</a></td></tr>
+            <tr><th scope="row" id="october">Ekim</th><td>Opal, turmalin</td><td><a href="/tr/?yap=bileklik&amp;taslar=opal&amp;giris=niyet-birthstone-bracelet-ekim-opal">Opal</a>, <a href="/tr/?yap=bileklik&amp;taslar=siyah-turmalin&amp;giris=niyet-birthstone-bracelet-ekim-siyah-turmalin">Siyah turmalin</a></td></tr>
+            <tr><th scope="row" id="november">Kasım</th><td>Topaz, sitrin</td><td><a href="/tr/?yap=bileklik&amp;taslar=sitrin&amp;giris=niyet-birthstone-bracelet-kasim-sitrin">Sitrin</a></td></tr>
+            <tr><th scope="row" id="december">Aralık</th><td>Turkuaz, tanzanit, zirkon</td><td><a href="/tr/?yap=bileklik&amp;taslar=turkuaz&amp;giris=niyet-birthstone-bracelet-aralik-turkuaz">Turkuaz</a></td></tr>
           </tbody>
         </table></div>
         <p class="section-source"><a href="https://www.gia.edu/birthstones" rel="noopener noreferrer">Doğum taşı listesi: Gemological Institute of America (GIA), İngilizce</a></p>

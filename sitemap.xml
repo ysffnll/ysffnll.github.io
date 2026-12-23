@@ -2,7 +2,7 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tasarla.moryuna.com/tr/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/tr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/tr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/tr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/tr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/" />
@@ -38,6 +38,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/akik/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
@@ -46,6 +47,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/ametist/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
@@ -57,6 +59,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/aytasi/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
@@ -68,6 +71,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/granat/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
@@ -79,6 +83,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/hematit/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/hematit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/hematite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/hematita/" />
@@ -90,6 +95,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/inci/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
@@ -101,6 +107,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
@@ -112,6 +119,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/karneol/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
@@ -123,6 +131,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/labradorit/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
@@ -134,6 +143,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
@@ -145,6 +155,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/larvikit/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
@@ -156,6 +167,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/oniks/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
@@ -167,6 +179,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/opal/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo/" />
@@ -175,6 +188,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/pembe-opal/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
@@ -186,6 +200,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/sitrin/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
@@ -197,6 +212,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/siyah-turmalin/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/siyah-turmalin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/black-tourmaline/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turmalina-negra/" />
@@ -208,6 +224,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/taslar/turkuaz/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/turkuaz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/turquoise/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turquesa/" />
@@ -219,6 +236,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
@@ -227,6 +245,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
@@ -235,6 +254,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/</loc>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
@@ -251,6 +271,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/hikayemiz/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/hikayemiz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
@@ -259,6 +280,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/agate/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
@@ -267,6 +289,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/amethyst/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
@@ -278,6 +301,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/black-tourmaline/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/siyah-turmalin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/black-tourmaline/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turmalina-negra/" />
@@ -289,6 +313,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/carnelian/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
@@ -300,6 +325,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/citrine/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
@@ -311,6 +337,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/garnet/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
@@ -322,6 +349,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/hematite/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/hematit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/hematite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/hematita/" />
@@ -333,6 +361,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/labradorite/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
@@ -344,6 +373,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
@@ -355,6 +385,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/larvikite/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
@@ -366,6 +397,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/moonstone/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
@@ -377,6 +409,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/onyx/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
@@ -388,6 +421,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/opal/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo/" />
@@ -396,6 +430,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/pearl/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
@@ -407,6 +442,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/pink-opal/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
@@ -418,6 +454,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/tigers-eye/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
@@ -429,6 +466,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/stones/turquoise/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/turkuaz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/turquoise/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turquesa/" />
@@ -440,6 +478,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/</loc>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
@@ -448,6 +487,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
@@ -456,6 +496,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
@@ -472,6 +513,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/our-story/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/hikayemiz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
@@ -480,6 +522,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/agata/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
@@ -488,6 +531,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
@@ -499,6 +543,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
@@ -510,6 +555,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
@@ -521,6 +567,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/granate/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
@@ -532,6 +579,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/hematita/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/hematit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/hematite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/hematita/" />
@@ -543,6 +591,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
@@ -554,6 +603,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
@@ -565,6 +615,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
@@ -576,6 +627,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
@@ -587,6 +639,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/onix/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
@@ -598,6 +651,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
@@ -609,6 +663,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/opalo/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo/" />
@@ -617,6 +672,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/perla/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
@@ -628,6 +684,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
@@ -639,6 +696,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/turmalina-negra/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/siyah-turmalin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/black-tourmaline/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turmalina-negra/" />
@@ -650,6 +708,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/piedras/turquesa/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/turkuaz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/turquoise/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turquesa/" />
@@ -661,6 +720,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
@@ -669,6 +729,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/</loc>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
@@ -677,6 +738,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
@@ -693,6 +755,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/nuestra-historia/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/hikayemiz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
@@ -701,6 +764,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/achat/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/akik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/agate/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/agata/" />
@@ -709,6 +773,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/amethyst/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/ametist/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/amethyst/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/amatista/" />
@@ -720,6 +785,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/citrin/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/sitrin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/citrine/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/citrino/" />
@@ -731,6 +797,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/granat/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/granat/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/garnet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/granate/" />
@@ -742,6 +809,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/haematit/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/hematit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/hematite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/hematita/" />
@@ -753,6 +821,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/karneol/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/karneol/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/carnelian/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/cornalina/" />
@@ -764,6 +833,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/labradorit/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/labradorit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/labradorite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/labradorita/" />
@@ -775,6 +845,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/lapislazuli/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/lapis-lazuli/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/lapislazuli/" />
@@ -786,6 +857,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/larvikit/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/larvikit/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/larvikite/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/larvikita/" />
@@ -797,6 +869,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/mondstein/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/aytasi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/moonstone/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/piedra-lunar/" />
@@ -808,6 +881,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/onyx/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/oniks/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/onyx/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/onix/" />
@@ -819,6 +893,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/opal/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo/" />
@@ -827,6 +902,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/perle/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/inci/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pearl/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/perla/" />
@@ -838,6 +914,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/rosa-opal/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/pembe-opal/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/pink-opal/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/opalo-rosa/" />
@@ -849,6 +926,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/schwarzer-turmalin/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/siyah-turmalin/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/black-tourmaline/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turmalina-negra/" />
@@ -860,6 +938,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/tigerauge/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/kaplan-gozu/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/tigers-eye/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/ojo-de-tigre/" />
@@ -871,6 +950,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/steine/tuerkis/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/taslar/turkuaz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/stones/turquoise/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/piedras/turquesa/" />
@@ -882,6 +962,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/artikel/armbandgroesse-messen/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/bileklik-olcusu-nasil-alinir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-measure-bracelet-size/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-medir-la-talla-de-una-pulsera/" />
@@ -890,6 +971,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinarmband-gestalten/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-bileklik-nasil-tasarlanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-design-a-natural-stone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-disenar-una-pulsera-de-piedras-naturales/" />
@@ -898,6 +980,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/steinjournal/artikel/natursteinschmuck-reinigen-und-aufbewahren/</loc>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/defter/yazilar/dogal-tas-taki-nasil-temizlenir-ve-saklanir/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/journal/articles/how-to-clean-and-store-natural-stone-jewelry/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/cuaderno/articulos/como-limpiar-y-guardar-joyas-de-piedras-naturales/" />
@@ -914,6 +997,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/unsere-geschichte/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/hikayemiz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/our-story/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/nuestra-historia/" />
@@ -2350,6 +2434,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/bileklik-tasarla/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
@@ -2361,6 +2446,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/design-your-own-bracelet/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
@@ -2372,6 +2458,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/disena-tu-pulsera/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
@@ -2383,6 +2470,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/armband-selbst-gestalten/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/bileklik-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-pulsera/" />
@@ -2394,6 +2482,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/kolye-tasarla/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/kolye-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
@@ -2405,6 +2494,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/design-your-own-necklace/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/kolye-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
@@ -2416,6 +2506,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/disena-tu-collar/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/kolye-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
@@ -2427,6 +2518,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/kette-selbst-gestalten/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/kolye-tasarla/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/design-your-own-necklace/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/disena-tu-collar/" />
@@ -2438,6 +2530,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/mors-kodlu-bileklik/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
@@ -2449,6 +2542,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/morse-code-bracelet/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
@@ -2460,6 +2554,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/pulsera-codigo-morse/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
@@ -2471,6 +2566,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/morsecode-armband/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-codigo-morse/" />
@@ -2481,7 +2577,56 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tasarla.moryuna.com/mors-kodlu-cift-bilekligi/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-cift-bilekligi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulseras-pareja-codigo-morse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-partnerarmbaender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/en/morse-code-couple-bracelets/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-cift-bilekligi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulseras-pareja-codigo-morse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-partnerarmbaender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/es/pulseras-pareja-codigo-morse/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-cift-bilekligi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulseras-pareja-codigo-morse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-partnerarmbaender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tasarla.moryuna.com/de/morsecode-partnerarmbaender/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/mors-kodlu-cift-bilekligi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulseras-pareja-codigo-morse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tasarla.moryuna.com/de/morsecode-partnerarmbaender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tasarla.moryuna.com/en/morse-code-couple-bracelets/" />
+    <image:image>
+      <image:loc>https://tasarla.moryuna.com/tasarimlar/img/morse-ask-bracelet.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tasarla.moryuna.com/isimli-bileklik/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/isimli-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
@@ -2493,6 +2638,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/name-bracelet/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/isimli-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
@@ -2504,6 +2650,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/pulsera-con-nombre/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/isimli-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
@@ -2515,6 +2662,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/namensarmband/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/isimli-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/name-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-con-nombre/" />
@@ -2526,6 +2674,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/dogum-tasi-bileklik/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
@@ -2537,6 +2686,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/en/birthstone-bracelet/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
@@ -2548,6 +2698,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
@@ -2559,6 +2710,7 @@
   </url>
   <url>
     <loc>https://tasarla.moryuna.com/de/geburtsstein-armband/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://tasarla.moryuna.com/dogum-tasi-bileklik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tasarla.moryuna.com/en/birthstone-bracelet/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://tasarla.moryuna.com/es/pulsera-piedra-de-nacimiento/" />
