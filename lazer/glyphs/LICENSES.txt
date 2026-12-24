@@ -8,12 +8,16 @@ the SIL Open Font License, Version 1.1 (the text of each licence sits beside the
   font-sans-v1.json      Noto Sans, version 2.015      Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)   OFL-NotoSans.txt
   font-serif-v1.json     Noto Serif, version 2.015     Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)   OFL-NotoSerif.txt
   font-script-v1.json    Great Vibes, version 1.103    Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)  OFL-GreatVibes.txt
+  font-roman-v1.json     Marcellus, version 1.000   Copyright (c) 2012, Brian J. Bonislawsky DBA Astigmatic (AOETI), with Reserved Font Names "Marcellus"   OFL-Marcellus.txt
+  font-script2-v1.json   Courgette, version 1.002   Copyright (c) 2012 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Name "Courgette"   OFL-Courgette.txt
+  font-hand-v1.json      Caveat, version 2.000 (SemiBold instance)   Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)   OFL-Caveat.txt
+  font-<style>-extra-v1.json   the rarer Latin letters of the same font, under the same licence
   emoji-v1.json          Noto Emoji (monochrome, SemiBold instance, version 3.002)   Copyright 2013 Google LLC   OFL.txt
   icons-v1.json          MORYUNA icons: drawn by MORYUNA in code (src/lazer/render/icon-shapes.js); no third-party artwork.
 
 Attribution line for the credits page: "Noto Emoji, Noto Sans and Noto Serif (c) Google and The Noto Project Authors; Great Vibes (c) The Great Vibes Pro
-Project Authors; used under the SIL Open Font License 1.1."
+Project Authors; Marcellus (c) Astigmatic (AOETI); Courgette (c) Sorkin Type Co; Caveat (c) The Caveat Project Authors; used under the SIL Open Font License 1.1."
 
-Modifications: the variable fonts were instantiated at a fixed weight and width (Noto Sans and Noto Serif 400, Noto Emoji 600), overlapping contours were
-merged, and the outlines of the supported characters and the curated emoji were written as path data. The Reserved Font Names of the licences are not used
+Modifications: the variable fonts were instantiated at a fixed weight and width (Noto Sans and Noto Serif 400, Noto Emoji 600, Caveat 600), overlapping contours were
+merged, and the outlines of the supported characters and the curated emoji were written as path data. In the letters made from Courgette and Caveat the needle-thin ends of the inner corners are filled, so that a laser can cut them. The Reserved Font Names of the licences are not used
 for this data. Proprietary Apple or Google colour emoji images are never used.

@@ -1,0 +1,1 @@
+import{n as e,t}from"./scene-BQ_SqbDX.js";import{t as n}from"./first-texture-prefetch-CAAzRRb0.js";export{t as createStudioScene,n as prefetchFirstModelTextures,e as studioTaniHook};

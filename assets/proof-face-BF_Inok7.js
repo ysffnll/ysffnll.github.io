@@ -1,0 +1,1 @@
+export{t as faceSize,n as lettersMissing,r as paintProofFace}from"./proof-face-7svSCen9.js";
