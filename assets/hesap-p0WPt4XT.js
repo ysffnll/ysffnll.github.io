@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/page-BRb7n1Ev.js","assets/preload-helper-BLdHbfdN.js","assets/i18n-CeZL7deU.js","assets/page-dictionaries-BOd5joqv.js","assets/api-CTIKxlmE.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-BLdHbfdN.js";import{t}from"./load-C4TPhzFf.js";t(()=>e(()=>import(`./page-BRb7n1Ev.js`),__vite__mapDeps([0,1,2,3,4])));

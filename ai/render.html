@@ -1,47 +1,66 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>MORYUNA Studio render</title>  <script type="module" crossorigin src="/assets/ai-render-BUfSBNy9.js"></script>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>MORYUNA Studio render</title>  <script id="page-language">(function(){var f=window.__i18nFiles={"tr":"/assets/tr-v5e_PTeT.js","en":"/assets/en-DZQLrdAL.js","es":"/assets/es-DOtTRj4O.js","de":"/assets/de-Vog3pktY.js"},storage=null;try{storage=localStorage}catch(e){}try{var l=document.createElement('link');l.rel='modulepreload';l.crossOrigin='';l.fetchPriority='low';l.href=f[(function stagePosterLang(env) {
+	var norm = function(v) {
+		v = String(v || "").trim().toLowerCase().split(/[-_]/)[0];
+		return /^(tr|en|es|de)$/.test(v) ? v : null;
+	};
+	var path = /^\/(tr|en|es|de)(?:\/|$)/.exec(env.pathname || ""), asked = /[?&]lang=([^&#]*)/.exec(env.search || ""), qa = /[?&]qaSession=([a-z0-9-]{8,64})(?:[&#]|$)/.exec(env.search || ""), saved = null;
+	if (path) return path[1];
+	try {
+		saved = env.storage.getItem((qa ? "jew-studio.qa." + qa[1] + "." : "") + "moryuna.locale.v1");
+	} catch (error) {
+		saved = null;
+	}
+	var found = norm(asked && asked[1]) || norm(saved), list = env.languages || [];
+	for (var i = 0; !found && i < list.length; i++) found = norm(list[i]);
+	return found || "en";
+})({pathname:location.pathname,search:location.search,storage:storage,languages:navigator.languages||[navigator.language]})];document.head.appendChild(l)}catch(e){}})()</script>
+    <script type="module" crossorigin src="/assets/ai-render-DRmHsE9Z.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="modulepreload" crossorigin href="/assets/parts-BB2h7u-V.js">
-  <link rel="modulepreload" crossorigin href="/assets/catalog-admitted-CGak-H9k.js">
-  <link rel="modulepreload" crossorigin href="/assets/i18n-C2mQbQXx.js">
-  <link rel="modulepreload" crossorigin href="/assets/part-manifest-CyP2xcps.js">
-  <link rel="modulepreload" crossorigin href="/assets/bead-sizing-Cy-IWEAN.js">
-  <link rel="modulepreload" crossorigin href="/assets/source-presets-D_YOnyLv.js">
-  <link rel="modulepreload" crossorigin href="/assets/three.core-Dp-eO7LC.js">
-  <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils-BQUZb3zE.js">
-  <link rel="modulepreload" crossorigin href="/assets/appearance-versions-D_4jCH7U.js">
-  <link rel="modulepreload" crossorigin href="/assets/stone-profiles-ZbIdWhPn.js">
-  <link rel="modulepreload" crossorigin href="/assets/taxonomy-FztI82uq.js">
-  <link rel="modulepreload" crossorigin href="/assets/workshop-ui-DmuqAEpM.js">
-  <link rel="modulepreload" crossorigin href="/assets/engraving-lD00j9Cp.js">
-  <link rel="modulepreload" crossorigin href="/assets/model-ozT9u-W3.js">
-  <link rel="modulepreload" crossorigin href="/assets/strand-fit-iS4YzZRm.js">
-  <link rel="modulepreload" crossorigin href="/assets/length-gap-BjLDKTsm.js">
-  <link rel="modulepreload" crossorigin href="/assets/catalog-variants-CPdQKdMe.js">
-  <link rel="modulepreload" crossorigin href="/assets/morse-qbvv8t05.js">
-  <link rel="modulepreload" crossorigin href="/assets/hanging-placement-BarixzyP.js">
-  <link rel="modulepreload" crossorigin href="/assets/glyph-ids-CEhaDwaQ.js">
-  <link rel="modulepreload" crossorigin href="/assets/resolve-DVZ8teLT.js">
-  <link rel="modulepreload" crossorigin href="/assets/component-registry-BspYDhW0.js">
-  <link rel="modulepreload" crossorigin href="/assets/RoomEnvironment-OXggCNpH.js">
-  <link rel="modulepreload" crossorigin href="/assets/render-path-5cV5Jv7R.js">
   <link rel="modulepreload" crossorigin href="/assets/preload-helper-BLdHbfdN.js">
-  <link rel="modulepreload" crossorigin href="/assets/hash-mmwzJ4TN.js">
-  <link rel="modulepreload" crossorigin href="/assets/mask-hash-DLADnpzA.js">
-  <link rel="modulepreload" crossorigin href="/assets/motifs-PB8xVykP.js">
-  <link rel="modulepreload" crossorigin href="/assets/figure-370721CT.js">
-  <link rel="modulepreload" crossorigin href="/assets/mood-DHMAlXAj.js">
-  <link rel="modulepreload" crossorigin href="/assets/first-texture-prefetch-CAAzRRb0.js">
-  <link rel="modulepreload" crossorigin href="/assets/face-view-Dimy7ATT.js">
-  <link rel="modulepreload" crossorigin href="/assets/asset-proof-DtuS1tS0.js">
-  <link rel="modulepreload" crossorigin href="/assets/fixed-photograph-m0xrjPux.js">
-  <link rel="modulepreload" crossorigin href="/assets/compose-DgYFtygl.js">
-  <link rel="modulepreload" crossorigin href="/assets/material-BUvTnT_b.js">
-  <link rel="modulepreload" crossorigin href="/assets/glyph-runtime-Bn51RAzn.js">
-  <link rel="modulepreload" crossorigin href="/assets/provider-CdOEGsev.js">
-  <link rel="modulepreload" crossorigin href="/assets/compile-C5kM3E5c.js">
-  <link rel="modulepreload" crossorigin href="/assets/stage-tuner-BCNLKv7g.js">
-  <link rel="modulepreload" crossorigin href="/assets/scene-DUns-Oxe.js">
+  <link rel="modulepreload" crossorigin href="/assets/page-dictionaries-BOd5joqv.js">
+  <link rel="modulepreload" crossorigin href="/assets/load-C4TPhzFf.js">
   <link rel="stylesheet" crossorigin href="/assets/ai-render-Bay9aIc8.css">
+  <link rel="modulepreload" crossorigin="" href="/assets/three.core-Dp-eO7LC.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/RoomEnvironment-OXggCNpH.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/parts-BB2h7u-V.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/i18n-CeZL7deU.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/part-manifest-9JzoYIHJ.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/motifs-PB8xVykP.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/figure-370721CT.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/stone-profiles-AD46Lldv.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/mood-v29R2Uoz.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/BufferGeometryUtils-BQUZb3zE.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/catalog-admitted-CGak-H9k.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/first-texture-prefetch-CAAzRRb0.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/appearance-versions-D_4jCH7U.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/asset-proof-DeG4pacH.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/fixed-photograph-m0xrjPux.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/render-path-IfTdv9GD.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/bead-sizing-Di57Q5Nz.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/source-presets-D_YOnyLv.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/taxonomy-CMfaaTum.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/workshop-ui-BKH6cSls.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/engraving-lD00j9Cp.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/model-DD_LG-9w.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/strand-fit-xQRNNjs2.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/hanging-placement-Brjwwnuc.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/compose-DgYFtygl.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/material-BUvTnT_b.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/glyph-ids-CEhaDwaQ.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/glyph-runtime-Bn51RAzn.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/provider-DODyUHSV.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/hash-mmwzJ4TN.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/raster-B7VN5huO.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/compile-CuegFPxX.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/face-view-Dimy7ATT.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/stage-tuner-BCNLKv7g.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/scene-Bwu1MUQZ.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/component-registry-DXhP2Dt3.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/morse-qbvv8t05.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/length-gap-CyMYsQ1m.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/catalog-variants-B7H0yOuD.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/resolve-DjBMW0yE.js">
+  <link rel="modulepreload" crossorigin="" href="/assets/render-BcoOalrT.js">
 </head>
 <body><main id="stage" aria-label="MORYUNA Studio"></main><img id="still" alt="MORYUNA Studio product render" hidden></body></html>

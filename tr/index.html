@@ -17,7 +17,7 @@
            everything else              default-src 'none': no frames, workers, media, plugins or foreign hosts; base-uri and form-action 'self'.
          What a meta policy cannot do: frame-ancestors, sandbox and report-uri/report-to are ignored in a meta tag (clickjacking
          protection and violation reports need a real response header, for example a Cloudflare Response Header Transform Rule). -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Cf/Bvz3ldjlRBb4L76JuXPPoXT0mrZY4kuNNgU7EmTw=' 'sha256-5s2Olcyf45Ot99LFUqY2Cj2Meiejx8tzfxXPeU0NL20=' 'sha256-necXkovZ5BVfjJOEI0XdFJ956FcRcOjkgP6WbFM6+Ko=' 'sha256-9L/b+8/83cNa9NP+dHAEfySsIbAiSmlyhrMqB+4SElc=' 'sha256-o6yH0hJisFvZ5PV3kDDkMwv4VOO0a7RjLBxkzx2yqjo=' 'sha256-dH6XnKFPQJmvQXFhdPp2LK4I3P350P2pa9syWXj/Zn4=' 'sha256-np+8y9s0JqrgLzgc5LikPxhJF5ZWTOg1iA6q1d2+wlM=' 'sha256-yFp/9YdzwtrvBo+9matCOw/bEkPV+SSKhoC1PSmIaEs=' 'sha256-gtR1paeajTwpxoCMO9k7Qr8tS3/OwACleqQXROaD1yA=' 'sha256-6O0RBmKVEwNY+2kww2+2FrHi13OaBlNpQo/j0nkYDeE=' https://challenges.cloudflare.com; style-src 'self'; style-src-elem 'self' 'sha256-6vB4R6CuONrVxxt/MoHNhbZDQpKPJSN6Fr3hCE+PHRo='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: https://api.moryuna.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://challenges.cloudflare.com" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Cf/Bvz3ldjlRBb4L76JuXPPoXT0mrZY4kuNNgU7EmTw=' 'sha256-5s2Olcyf45Ot99LFUqY2Cj2Meiejx8tzfxXPeU0NL20=' 'sha256-necXkovZ5BVfjJOEI0XdFJ956FcRcOjkgP6WbFM6+Ko=' 'sha256-9L/b+8/83cNa9NP+dHAEfySsIbAiSmlyhrMqB+4SElc=' 'sha256-o6yH0hJisFvZ5PV3kDDkMwv4VOO0a7RjLBxkzx2yqjo=' 'sha256-dywZMXfXXnSlsM97+sBXV1nsl9Giko6eXfLZ47GkOcQ=' 'sha256-ehoiokCANA2DZYykVTy7w6W+fSbfEoMDmoXf42hWuHw=' 'sha256-np+8y9s0JqrgLzgc5LikPxhJF5ZWTOg1iA6q1d2+wlM=' 'sha256-yFp/9YdzwtrvBo+9matCOw/bEkPV+SSKhoC1PSmIaEs=' 'sha256-gtR1paeajTwpxoCMO9k7Qr8tS3/OwACleqQXROaD1yA=' 'sha256-6O0RBmKVEwNY+2kww2+2FrHi13OaBlNpQo/j0nkYDeE=' https://challenges.cloudflare.com; style-src 'self'; style-src-elem 'self' 'sha256-6vB4R6CuONrVxxt/MoHNhbZDQpKPJSN6Fr3hCE+PHRo='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: https://api.moryuna.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://challenges.cloudflare.com" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#F5F0E8" />
     <!-- Görünüm (src/theme.js, docs/guides/gorunum.md): sets <html data-theme="light|dark"> before the first paint from the stored choice (Sistem | Gündüz | Gece) and the system's colour scheme, so the page never flashes the other theme. Same rules as resolveTheme() in src/theme.js (a test runs this script against it); the build hashes its exact bytes into the policy above. -->
@@ -92,8 +92,8 @@
           return words[code];
         } catch (error) { return words.en; }
       })();
-      document.addEventListener('error', event => {
-        if (event.target !== document.querySelector('script[type="module"][src]')) return;
+      // Called for the entry script itself (below) and by it, when the language or the studio's own scripts do not arrive (src/entry/studio.js).
+      window.__studioBootFailed = () => {
         const showRetry = () => {
           const scene = document.getElementById('scene');
           const message = document.querySelector('#scene-fallback .scene-fallback-message');
@@ -109,6 +109,9 @@
         };
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showRetry, { once: true });
         else showRetry();
+      };
+      document.addEventListener('error', event => {
+        if (event.target === document.querySelector('script[type="module"][src]')) window.__studioBootFailed();
       }, true);
     </script>
     <!-- Retain Sedef surfaces; the final layer owns workshop layout. -->
@@ -122,57 +125,78 @@
     <!-- Fit and finish round 2: the shared rules (stage control row, sheet header, one primary, text fields). Loaded after the rings. -->
     <!-- Görünüm: the night palette (html[data-theme="dark"]) over the tokens above, and the Menü's Görünüm row. Loaded after every sheet that declares a token (src/theme.js, docs/guides/gorunum.md). -->
     <!-- Desktop audit (2026-12-01): rules that exist only at >= 761 / >= 900 / >= 1600 px; the phone layout is untouched. Loaded last. -->
-    <script type="module" fetchpriority="low" crossorigin src="/assets/workshop-BxQXMrr2.js"></script>
+    <script id="page-language">(function(){var f=window.__i18nFiles={"tr":"/assets/tr-v5e_PTeT.js","en":"/assets/en-DZQLrdAL.js","es":"/assets/es-DOtTRj4O.js","de":"/assets/de-Vog3pktY.js"},storage=null;try{storage=localStorage}catch(e){}try{var l=document.createElement('link');l.rel='modulepreload';l.crossOrigin='';l.fetchPriority='low';l.href=f[(function stagePosterLang(env) {
+	var norm = function(v) {
+		v = String(v || "").trim().toLowerCase().split(/[-_]/)[0];
+		return /^(tr|en|es|de)$/.test(v) ? v : null;
+	};
+	var path = /^\/(tr|en|es|de)(?:\/|$)/.exec(env.pathname || ""), asked = /[?&]lang=([^&#]*)/.exec(env.search || ""), qa = /[?&]qaSession=([a-z0-9-]{8,64})(?:[&#]|$)/.exec(env.search || ""), saved = null;
+	if (path) return path[1];
+	try {
+		saved = env.storage.getItem((qa ? "jew-studio.qa." + qa[1] + "." : "") + "moryuna.locale.v1");
+	} catch (error) {
+		saved = null;
+	}
+	var found = norm(asked && asked[1]) || norm(saved), list = env.languages || [];
+	for (var i = 0; !found && i < list.length; i++) found = norm(list[i]);
+	return found || "en";
+})({pathname:location.pathname,search:location.search,storage:storage,languages:navigator.languages||[navigator.language]})];document.head.appendChild(l)}catch(e){}})()</script>
+    <script type="module" fetchpriority="low" crossorigin src="/assets/workshop-BmW1_ftV.js"></script>
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/parts-BB2h7u-V.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/catalog-admitted-CGak-H9k.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/i18n-C2mQbQXx.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/part-manifest-CyP2xcps.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/bead-sizing-Cy-IWEAN.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/three.core-Dp-eO7LC.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/render-path-5cV5Jv7R.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/source-presets-D_YOnyLv.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/BufferGeometryUtils-BQUZb3zE.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/appearance-versions-D_4jCH7U.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/stone-profiles-ZbIdWhPn.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/taxonomy-FztI82uq.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/workshop-ui-DmuqAEpM.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/engraving-lD00j9Cp.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/model-ozT9u-W3.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/strand-fit-iS4YzZRm.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/length-gap-BjLDKTsm.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/catalog-variants-CPdQKdMe.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/morse-qbvv8t05.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/hanging-placement-BarixzyP.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/glyph-ids-CEhaDwaQ.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/resolve-DVZ8teLT.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/design-library-dEorRkbC.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/layer-history-DTOrYsMZ.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/material-measurement-DoOVQVW5.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/material-catalog-binding-B6Et137E.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/production-blueprint-XLtIvPym.js">
     <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/preload-helper-BLdHbfdN.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/component-registry-BspYDhW0.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/tr-CRe78HIm.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/a2-items-DqjRwRzG.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/design-snapshot-CB080d3R.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/share-link-S7XCxldT.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/hash-mmwzJ4TN.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/mask-hash-DLADnpzA.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/assets-idb-5TrmEWXV.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/strings-DMqlnNwy.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/profile-DVj6gQUX.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/ideas-list-2AJCBSWm.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/entry-notice-ChGHKaT4.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/motifs-PB8xVykP.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/figure-370721CT.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/mood-DHMAlXAj.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/first-texture-prefetch-CAAzRRb0.js">
-    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/face-view-Dimy7ATT.js">
-    <link rel="stylesheet" crossorigin href="/assets/workshop-CLArZhMf.css">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/page-dictionaries-BOd5joqv.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin href="/assets/load-C4TPhzFf.js">
+    <link rel="stylesheet" crossorigin href="/assets/workshop-BOuUc9Rm.css">
     <link rel="stylesheet" crossorigin href="/assets/brand-font-ClQOCUaS.css">
     <link rel="stylesheet" crossorigin href="/assets/shell-nav-C0hghgKl.css">
     <link rel="stylesheet" crossorigin href="/assets/theme-night-DHBm9ooM.css">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/morse-qbvv8t05.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/parts-BB2h7u-V.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/i18n-CeZL7deU.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/part-manifest-9JzoYIHJ.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/stone-profiles-AD46Lldv.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/motifs-PB8xVykP.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/figure-370721CT.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/mood-v29R2Uoz.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/three.core-Dp-eO7LC.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/render-path-IfTdv9GD.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/catalog-admitted-CGak-H9k.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/bead-sizing-Di57Q5Nz.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/BufferGeometryUtils-BQUZb3zE.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/appearance-versions-D_4jCH7U.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/source-presets-D_YOnyLv.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/taxonomy-CMfaaTum.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/workshop-ui-BKH6cSls.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/engraving-lD00j9Cp.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/model-DD_LG-9w.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/strand-fit-xQRNNjs2.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/first-texture-prefetch-CAAzRRb0.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/hash-mmwzJ4TN.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/raster-B7VN5huO.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/face-view-Dimy7ATT.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/component-registry-DXhP2Dt3.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/hanging-placement-Brjwwnuc.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/glyph-ids-CEhaDwaQ.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/length-gap-CyMYsQ1m.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/catalog-variants-B7H0yOuD.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/resolve-DjBMW0yE.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/design-library-Y7oekou1.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/entry-notice-DeF5kNc_.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/profile-BrvZ-PNl.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/satis-BAlMg1lG.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/layer-history-DTOrYsMZ.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/strings-DMqlnNwy.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/ideas-list-2AJCBSWm.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/store-Bwku21th.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/material-measurement-DoOVQVW5.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/material-catalog-binding-CLq0UjF9.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/production-blueprint-DVYnESGR.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/tr-CAfMAugI.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/a2-items-CbdCjEA3.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/design-snapshot-CiJGXNyb.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/share-link-Z8w3Upgp.js">
+    <link rel="modulepreload" fetchpriority="low" crossorigin="" href="/assets/main-DPZk2mn0.js">
+    <link rel="stylesheet" crossorigin="" href="/assets/main-Bttopv0Z.css">
       <script src="/ziyaret-v1.js" defer></script>
   </head>
   <body>
@@ -207,7 +231,7 @@
       </div>
     </header>
     <main>
-      <!--seo:body--><section class="seo-intro" id="seo-intro" lang="tr" aria-labelledby="seo-h1"><h1 id="seo-h1">Ücretsiz 3D doğal taş bileklik ve kolye tasarlama aracı</h1><p>Bu ücretsiz 3D takı tasarım aracı üyelik istemez. Bir bileklik ya da kolyeyle başla, her boncuğu değiştir ve tasarımını bağlantıyla paylaş.</p><p>MORYUNA, Türkiye’de tasarlanan doğal taş boncuk takılara odaklanan bir takı markasıdır. MORYUNA Studio ise kendi takını tarayıcı üzerinden üç boyutlu (3D) olarak oluşturabileceğin bir tasarım aracıdır. İster günlük tarzına uygun bir bileklik düşün, ister sevdiğin birine hediye olarak anlamlı bir kolye hayal et; taşların renklerini, boyutlarını ve dizilişini bir arada değerlendirebilirsin.</p><p>Tasarım üç adımdan oluşur. Önce bir bileklik ya da kolye modeli seçersin. Renk, burç veya dört element temalı hazır modeller başlangıç noktası olabilir. Ardından doğal taş boncukları tek tek seçer, çaplarını ve sıralarını değiştirirsin. Son olarak bilekliğinin boyunu (bilek çevren + yaklaşık 2 cm), kolyenin uzunluğunu tercihine göre ayarlar ve tasarımını farklı açılardan incelersin. Büyük ve küçük boncukların birlikte nasıl göründüğünü karşılaştırabilir, renk uyumunu kendi zevkine göre değerlendirebilirsin.</p><p>Doğal taşlarla ilgili sembolik anlamlar yalnızca kültürel gelenekler çerçevesinde ele alınır. Stüdyoda gösterilen tutarlar örnek fiyattır.</p><nav class="seo-paths" aria-label="Başla"><a tabindex="-1" href="/tr/">Kendi takını tasarla</a> <a tabindex="-1" href="/tasarimlar/">Hazır tasarımlar</a> <a tabindex="-1" href="/defter/">Taşları keşfet</a> <a tabindex="-1" href="/hikayemiz/">Hikâyemiz</a> <a tabindex="-1" href="https://moryuna.com/tr">Mağaza</a> <a tabindex="-1" href="https://moryuna.com/tr/pages/moryuna-nedir">MORYUNA nedir?</a> <a tabindex="-1" href="/yapay-zeka/">Yapay zekâ asistanlarıyla kullan</a> <a tabindex="-1" href="/bileklik-tasarla/">Bileklik tasarla</a> <a tabindex="-1" href="/kolye-tasarla/">Kolye tasarla</a> <a tabindex="-1" href="/mors-kodlu-bileklik/">Mors kodlu bileklik</a> <a tabindex="-1" href="/mors-kodlu-cift-bilekligi/">Mors çift bilekliği</a> <a tabindex="-1" href="/isimli-bileklik/">İsimli bileklik</a> <a tabindex="-1" href="/dogum-tasi-bileklik/">Doğum taşı bilekliği</a></nav><h2>Nasıl çalışır</h2><ol><li>Bileklik veya kolye modelini seç.</li><li>Doğal taşları, boncuk çaplarını ve dizilimini belirle.</li><li>Ölçüyü ayarla ve tasarımını 3D olarak incele.</li></ol><h2>Sık sorulan sorular</h2><h3>MORYUNA Studio nedir, kendi takımı nasıl tasarlarım?</h3><p>MORYUNA Studio, doğal taş bileklik ve kolye tasarlayabileceğin tarayıcı tabanlı bir 3D araçtır. Bir model seçerek başlayabilir, boncukları tek tek değiştirebilir ve tasarımının farklı açılardan nasıl göründüğünü inceleyebilirsin.</p><h3>Bileklik ölçüsü nasıl alınır?</h3><p>Esnek bir mezurayı bileğine, bilekliği takacağın noktadan, sıkmadan sar ve çevresini santimetre olarak ölç. Bileklik boyu, bilek çevrenin 1,5–2,5 cm fazlasıdır: ölçüne yaklaşık 2 cm ekleyip stüdyoda o boyu seçebilirsin; boncuk çapı ve istediğin bolluk, takının bilekteki duruşunu etkileyebilir.</p><h3>Hangi doğal taşları seçebilirim?</h3><p>Stüdyonun taş kataloğunda tasarımına ekleyebileceğin doğal taş boncuklar bulunur. Seçenekleri renk ve görünüm açısından karşılaştırabilirsin; kullanılabilir taşların güncel listesi stüdyodaki katalogda yer alır.</p><h3>Boncuk çapı bileklik ve kolyenin görünümünü nasıl değiştirir?</h3><p>Küçük çaplı boncuklar daha ince, büyük çaplı boncuklar ise daha belirgin bir görünüm oluşturur. Farklı çapları 3D tasarım üzerinde karşılaştırabilirsin; aynı uzunlukta gereken boncuk sayısı da çapa göre değişebilir.</p><h3>Burç taşı, doğum taşı veya element temalı takı tasarlayabilir miyim?</h3><p>Burç, dört element ve renk temalı hazır modelleri kendi tasarımın için başlangıç olarak kullanabilirsin. Doğum taşları da seçimlerine ilham verebilir; taşlarla burçlar veya doğum ayları arasındaki ilişkiler geleneksel sembolik eşleştirmelerdir.</p><h3>Stüdyoda gösterilen fiyat gerçek satış fiyatı mı?</h3><p>Hayır, gösterilen tutar örnek fiyattır ve kesin satış fiyatı değildir. Gerçek satış fiyatları siparişler açıldığında geçerli ürün bilgileriyle birlikte açıklanacak.</p><h3>Tasarladığım bileklik veya kolyeyi ne zaman sipariş edebilirim?</h3><p>MORYUNA Studio şu anda tasarım deneyimine açıktır, ancak sipariş alınmamaktadır. Sipariş açılışı için bir tarih henüz açıklanmadı.</p><nav aria-label="Diller"><a tabindex="-1" href="/tr/" hreflang="tr" lang="tr" aria-current="true">Türkçe</a> <a tabindex="-1" href="/en/" hreflang="en" lang="en">English</a> <a tabindex="-1" href="/es/" hreflang="es" lang="es">Español</a> <a tabindex="-1" href="/de/" hreflang="de" lang="de">Deutsch</a></nav></section><!--/seo:body-->
+      <!--seo:body--><section class="seo-intro" id="seo-intro" lang="tr" aria-labelledby="seo-h1"><h1 id="seo-h1">Ücretsiz 3D doğal taş bileklik ve kolye tasarlama aracı</h1><p>Bu ücretsiz 3D takı tasarım aracı üyelik istemez. Bir bileklik ya da kolyeyle başla, her boncuğu değiştir ve tasarımını bağlantıyla paylaş.</p><p>MORYUNA, Türkiye’de tasarlanan doğal taş boncuk takılara odaklanan bir takı markasıdır. MORYUNA Studio ise kendi takını tarayıcı üzerinden üç boyutlu (3D) olarak oluşturabileceğin bir tasarım aracıdır. İster günlük tarzına uygun bir bileklik düşün, ister sevdiğin birine hediye olarak anlamlı bir kolye hayal et; taşların renklerini, boyutlarını ve dizilişini bir arada değerlendirebilirsin.</p><p>Tasarım üç adımdan oluşur. Önce bir bileklik ya da kolye modeli seçersin. Renk, burç veya dört element temalı hazır modeller başlangıç noktası olabilir. Ardından doğal taş boncukları tek tek seçer, çaplarını ve sıralarını değiştirirsin. Son olarak bilekliğinin boyunu (bilek çevren + yaklaşık 2 cm), kolyenin uzunluğunu tercihine göre ayarlar ve tasarımını farklı açılardan incelersin. Büyük ve küçük boncukların birlikte nasıl göründüğünü karşılaştırabilir, renk uyumunu kendi zevkine göre değerlendirebilirsin.</p><p>Doğal taşlarla ilgili sembolik anlamlar yalnızca kültürel gelenekler çerçevesinde ele alınır. Stüdyoda gösterilen tutarlar örnek fiyattır.</p><nav class="seo-paths" aria-label="Başla"><a tabindex="-1" href="/tr/">Kendi takını tasarla</a> <a tabindex="-1" href="/tasarimlar/">Hazır tasarımlar</a> <a tabindex="-1" href="/defter/">Taşları keşfet</a> <a tabindex="-1" href="/hikayemiz/">Hikâyemiz</a> <a tabindex="-1" href="https://moryuna.com/tr">Mağaza</a> <a tabindex="-1" href="https://moryuna.com/tr/pages/moryuna-nedir">MORYUNA nedir?</a> <a tabindex="-1" href="/yapay-zeka/">Yapay zekâ asistanlarıyla kullan</a> <a tabindex="-1" href="/bileklik-tasarla/">Bileklik tasarla</a> <a tabindex="-1" href="/kolye-tasarla/">Kolye tasarla</a> <a tabindex="-1" href="/mors-kodlu-bileklik/">Mors kodlu bileklik</a> <a tabindex="-1" href="/mors-kodlu-cift-bilekligi/">Mors çift bilekliği</a> <a tabindex="-1" href="/isimli-bileklik/">İsimli bileklik</a> <a tabindex="-1" href="/dogum-tasi-bileklik/">Doğum taşı bilekliği</a></nav><h2>Nasıl çalışır</h2><ol><li>Bileklik veya kolye modelini seç.</li><li>Doğal taşları, boncuk çaplarını ve dizilimini belirle.</li><li>Ölçüyü ayarla ve tasarımını 3D olarak incele.</li></ol><div class="seo-faq"><h2>Sık sorulan sorular</h2><h3>MORYUNA Studio nedir, kendi takımı nasıl tasarlarım?</h3><p>MORYUNA Studio, doğal taş bileklik ve kolye tasarlayabileceğin tarayıcı tabanlı bir 3D araçtır. Bir model seçerek başlayabilir, boncukları tek tek değiştirebilir ve tasarımının farklı açılardan nasıl göründüğünü inceleyebilirsin.</p><h3>Bileklik ölçüsü nasıl alınır?</h3><p>Esnek bir mezurayı bileğine, bilekliği takacağın noktadan, sıkmadan sar ve çevresini santimetre olarak ölç. Bileklik boyu, bilek çevrenin 1,5–2,5 cm fazlasıdır: ölçüne yaklaşık 2 cm ekleyip stüdyoda o boyu seçebilirsin; boncuk çapı ve istediğin bolluk, takının bilekteki duruşunu etkileyebilir.</p><h3>Hangi doğal taşları seçebilirim?</h3><p>Stüdyonun taş kataloğunda tasarımına ekleyebileceğin doğal taş boncuklar bulunur. Seçenekleri renk ve görünüm açısından karşılaştırabilirsin; kullanılabilir taşların güncel listesi stüdyodaki katalogda yer alır.</p><h3>Boncuk çapı bileklik ve kolyenin görünümünü nasıl değiştirir?</h3><p>Küçük çaplı boncuklar daha ince, büyük çaplı boncuklar ise daha belirgin bir görünüm oluşturur. Farklı çapları 3D tasarım üzerinde karşılaştırabilirsin; aynı uzunlukta gereken boncuk sayısı da çapa göre değişebilir.</p><h3>Burç taşı, doğum taşı veya element temalı takı tasarlayabilir miyim?</h3><p>Burç, dört element ve renk temalı hazır modelleri kendi tasarımın için başlangıç olarak kullanabilirsin. Doğum taşları da seçimlerine ilham verebilir; taşlarla burçlar veya doğum ayları arasındaki ilişkiler geleneksel sembolik eşleştirmelerdir.</p><h3>Stüdyoda gösterilen fiyat gerçek satış fiyatı mı?</h3><p>Hayır, gösterilen tutar örnek fiyattır ve kesin satış fiyatı değildir. Gerçek satış fiyatları siparişler açıldığında geçerli ürün bilgileriyle birlikte açıklanacak.</p><h3>Tasarladığım bileklik veya kolyeyi ne zaman sipariş edebilirim?</h3><p>MORYUNA Studio şu anda tasarım deneyimine açıktır, ancak sipariş alınmamaktadır. Sipariş açılışı için bir tarih henüz açıklanmadı.</p></div><nav aria-label="Diller"><a tabindex="-1" href="/tr/" hreflang="tr" lang="tr" aria-current="true">Türkçe</a> <a tabindex="-1" href="/en/" hreflang="en" lang="en">English</a> <a tabindex="-1" href="/es/" hreflang="es" lang="es">Español</a> <a tabindex="-1" href="/de/" hreflang="de" lang="de">Deutsch</a></nav></section><!--/seo:body-->
       <div class="intro"><div><p class="eyebrow">KİŞİSEL TAKI STÜDYON</p><h2 class="intro-title">Biraz hayal, <em>biraz sen.</em></h2></div><p class="intro-copy">Bir tasarımla başla, parçalarını seç.</p></div>
       <noscript><p class="noscript">3D stüdyoyu ve tasarım kaydını kullanmak için JavaScript'i aç. Görsel bir örnektir; takı ve görünüm seçeneklerini aşağıda inceleyebilirsin.</p></noscript>
       <section class="workbench" id="studio" data-catalog-mode="tray" data-catalog-rows="1" aria-label="Takı tasarım stüdyosu" tabindex="-1">
