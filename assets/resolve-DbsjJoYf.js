@@ -1,1 +1,0 @@
-export{r as designFromLink}from"./resolve-BMdgbfeA.js";

@@ -1,1 +1,0 @@
-export{r as parseMaterialCatalogBinding}from"./material-catalog-binding-B1C5EfsF.js";

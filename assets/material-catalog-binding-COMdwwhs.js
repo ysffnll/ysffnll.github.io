@@ -1,1 +1,0 @@
-export{r as parseMaterialCatalogBinding}from"./material-catalog-binding-B0yBug0R.js";

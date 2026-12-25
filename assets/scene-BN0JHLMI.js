@@ -1,1 +1,0 @@
-import{d as e}from"./asset-proof-CsWfPUhk.js";import{t}from"./scene-B7oBQZdE.js";export{t as createStudioScene,e as prefetchFirstModelTextures};

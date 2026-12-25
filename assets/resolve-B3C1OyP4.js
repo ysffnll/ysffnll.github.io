@@ -1,1 +1,0 @@
-export{r as designFromLink}from"./resolve-DAz9NcDo.js";

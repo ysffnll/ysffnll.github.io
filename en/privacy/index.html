@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <!-- Content-Security-Policy (decision D24): same reasoning as index.html, stricter because this page has no inline script, no
          inline style and no blob or data image. Meta tags cannot carry frame-ancestors or report-uri. -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5s2Olcyf45Ot99LFUqY2Cj2Meiejx8tzfxXPeU0NL20=' 'sha256-DhRPJt0LMoax2Jtgpe122+CaX3nCICxVr6kjrlWBJxo='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://api.moryuna.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5s2Olcyf45Ot99LFUqY2Cj2Meiejx8tzfxXPeU0NL20=' 'sha256-ql3gUq2HqcXT5P76MBR3IECLaMzyOwpI2/pLLm22FHg='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://api.moryuna.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#F5F0E8" />
     <!-- Görünüm (src/theme.js, docs/guides/gorunum.md): sets <html data-theme="light|dark"> before the first paint from the stored choice (Sistem | Gündüz | Gece) and the system's colour scheme, so the page never flashes the other theme. Same rules as resolveTheme() in src/theme.js (a test runs this script against it); the build hashes its exact bytes into the policy above. -->
@@ -17,7 +17,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/moryuna-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/moryuna-180.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <script id="page-language">(function(){var f=window.__i18nFiles={"tr":"/assets/tr-CEQdsqhP.js","en":"/assets/en-wO3YS8wD.js","es":"/assets/es-DnOLGneQ.js","de":"/assets/de-DKbWiTVl.js"},storage=null;try{storage=localStorage}catch(e){}try{var l=document.createElement('link');l.rel='modulepreload';l.crossOrigin='';l.fetchPriority='low';l.href=f[(function stagePosterLang(env) {
+    <script id="page-language">(function(){var f=window.__i18nFiles={"tr":"/assets/tr-D8VeWjEY.js","en":"/assets/en-N_zDXZmV.js","es":"/assets/es-0RY25Ske.js","de":"/assets/de-RKkeg0xi.js"},storage=null;try{storage=localStorage}catch(e){}try{var l=document.createElement('link');l.rel='modulepreload';l.crossOrigin='';l.fetchPriority='low';l.href=f[(function stagePosterLang(env) {
 	var norm = function(v) {
 		v = String(v || "").trim().toLowerCase().split(/[-_]/)[0];
 		return /^(tr|en|es|de)$/.test(v) ? v : null;
@@ -33,22 +33,22 @@
 	for (var i = 0; !found && i < list.length; i++) found = norm(list[i]);
 	return found || "en";
 })({pathname:location.pathname,search:location.search,storage:storage,languages:navigator.languages||[navigator.language]})];document.head.appendChild(l)}catch(e){}})()</script>
-    <script type="module" crossorigin src="/assets/gizlilik-CsyXgACR.js"></script>
+    <script type="module" crossorigin src="/assets/gizlilik-B_P_fiP-.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BLdHbfdN.js">
-    <link rel="modulepreload" crossorigin href="/assets/page-dictionaries-Dbu0CNdw.js">
-    <link rel="modulepreload" crossorigin href="/assets/load-JGUxbELa.js">
+    <link rel="modulepreload" crossorigin href="/assets/page-dictionaries-CG2DKNcl.js">
+    <link rel="modulepreload" crossorigin href="/assets/load-BAwSuKtb.js">
     <link rel="stylesheet" crossorigin href="/assets/brand-font-ClQOCUaS.css">
-    <link rel="stylesheet" crossorigin href="/assets/theme-night-DHBm9ooM.css">
+    <link rel="stylesheet" crossorigin href="/assets/theme-night-C5lZKwN1.css">
     <link rel="stylesheet" crossorigin href="/assets/gizlilik-Cr2eGWl7.css">
-    <link rel="modulepreload" crossorigin="" href="/assets/i18n-B5bc1Fmp.js">
-    <link rel="modulepreload" crossorigin="" href="/assets/entry-notice-BcEaWHSO.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/i18n-CqK_5tuD.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/entry-notice-4yNhvdCD.js">
     <link rel="modulepreload" crossorigin="" href="/assets/parts-BB2h7u-V.js">
-    <link rel="modulepreload" crossorigin="" href="/assets/part-manifest-B4Yofd3J.js">
-    <link rel="modulepreload" crossorigin="" href="/assets/taxonomy-DLVSRlvJ.js">
-    <link rel="modulepreload" crossorigin="" href="/assets/profile-DuQloCsM.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/part-manifest-1ZVfScUK.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/taxonomy-BkwqWuRg.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/profile-BfseJ6jn.js">
     <link rel="modulepreload" crossorigin="" href="/assets/tr-DZSnpPZ9.js">
-    <link rel="modulepreload" crossorigin="" href="/assets/gizlilik-DJ2T-8SW.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/gizlilik-crkugiVi.js">
       <script src="/ziyaret-v1.js" defer></script>
   </head>
   <body>
@@ -702,7 +702,7 @@
 <p class="note credits"><a href="/es/licencias/">Licencias y créditos</a></p>
 <p class="back"><a href="/">Volver al estudio</a></p>
 <p class="note small">Esta página se genera automáticamente a partir de la lista de registros del código del estudio.</p>
-<footer class="page-foot"><a href="/es/disenos/">Diseños listos</a><a href="/es/cuaderno/">Cuaderno de piedras</a><a href="/es/nuestra-historia/">Nuestra historia</a><a href="https://moryuna.com/es">Tienda MORYUNA — moryuna.com</a><a href="https://moryuna.com/es/pages/what-is-moryuna">¿Qué es MORYUNA?</a><a href="/es/ia/">Úsalo con asistentes de IA</a></footer>
+<footer class="page-foot"><a href="/es/disenos/">Diseños listos</a><a href="/es/cuaderno/">Cuaderno de piedras</a><a href="/es/nuestra-historia/">Nuestra historia</a><a href="https://moryuna.com/es">Tienda MORYUNA — moryuna.com</a><a href="https://moryuna.com/es/pages/que-es-moryuna">¿Qué es MORYUNA?</a><a href="/es/ia/">Úsalo con asistentes de IA</a></footer>
 </div>
 <div class="locale-body" data-locale-body="de" lang="de" hidden>
 <header class="page-head"><p class="brand"><a href="https://moryuna.com/de">MORYUNA</a></p><nav aria-label="MORYUNA"><a href="/de/">Studio</a><a href="https://moryuna.com/de">Shop</a></nav></header>
@@ -919,7 +919,7 @@
 <p class="note credits"><a href="/de/lizenzen/">Lizenzen und Danksagungen</a></p>
 <p class="back"><a href="/">Zurück zum Studio</a></p>
 <p class="note small">Diese Seite wird automatisch aus der Liste der Speichereinträge im Code des Studios erstellt.</p>
-<footer class="page-foot"><a href="/de/designs/">Fertige Designs</a><a href="/de/steinjournal/">Steinjournal</a><a href="/de/unsere-geschichte/">Unsere Geschichte</a><a href="https://moryuna.com/de">MORYUNA Shop — moryuna.com</a><a href="https://moryuna.com/de/pages/what-is-moryuna">Was ist MORYUNA?</a><a href="/de/ki/">Mit KI-Assistenten nutzen</a></footer>
+<footer class="page-foot"><a href="/de/designs/">Fertige Designs</a><a href="/de/steinjournal/">Steinjournal</a><a href="/de/unsere-geschichte/">Unsere Geschichte</a><a href="https://moryuna.com/de">MORYUNA Shop — moryuna.com</a><a href="https://moryuna.com/de/pages/was-ist-moryuna">Was ist MORYUNA?</a><a href="/de/ki/">Mit KI-Assistenten nutzen</a></footer>
 </div>
     </main>
   </body>

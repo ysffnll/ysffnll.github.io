@@ -1,1 +1,0 @@
-export{r as designFromLink}from"./resolve-BONXB9Zt.js";

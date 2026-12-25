@@ -1,1 +1,0 @@
-export{r as designFromLink}from"./resolve-2prA_sQR.js";

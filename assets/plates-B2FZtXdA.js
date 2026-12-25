@@ -1,1 +1,0 @@
-export{t as FIXED_SCENES}from"./plates-DrA9t-5u.js";

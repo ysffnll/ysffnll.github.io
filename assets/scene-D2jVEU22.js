@@ -1,1 +1,0 @@
-export{t as createStudioScene}from"./scene-DMIgv4mP.js";

@@ -1,1 +1,0 @@
-export{t as createStudioScene}from"./scene-CSQRncI8.js";

@@ -1,1 +1,0 @@
-export{t as createStudioScene}from"./scene-BTGe85F_.js";

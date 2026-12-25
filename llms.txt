@@ -44,13 +44,21 @@ Base address by language: tr: https://tasarla.moryuna.com/tr/ · en: https://tas
 - `desen` (pattern): a pattern id or any plain word of patterns[] in catalog.json (sade, simetrik, mixed, symmetric ...). Example: `?desen=simetrik`
 - `olcu` (length): length in cm, snapped to the nearest size the studio offers: bracelet 15, 16, 17, 18, 19, 20; necklace 40, 45, 50, 55, 60. Example: `?olcu=18`
 - `metal` (): gold | silver (any word of metals[].words): the tone of the discs and the clasp. Example: `?metal=altin`
-- `mors` (morse): a message of at most 40 characters, written in Morse beads (dot = small bead, dash = large bead); not combined with desen, cap, burc, renk or yazi. Example: `?mors=ANNE`
+- `mors` (morse): a message of at most 40 characters, written in Morse beads (dot = small bead, dash = large bead); not combined with desen, cap, burc, renk, yazi or figur; of the stones named, the first is the dot and the second the dash. Example: `?mors=ANNE`
 - `yazi` (engrave): a name or date of at most 60 characters for the round silver-tone engraving disc added at the front; text that does not fit the disc is never cut: the studio opens the disc's card with the whole text and the reason. Example: `?yazi=Elif`
+- `figur` (symbol): one engravable symbol for the round silver-tone disc added at the front, as its Unicode code point in hexadecimal (an emoji itself is not read); not combined with mors or yazi. The 215 accepted code points are parameterSchema.properties.figur.enum. Example: `?figur=2764`
 - `burc` (sign): a zodiac sign name (signs[] in catalog.json): the design uses that sign's traditional stones (tradition, not a claim of any effect). Example: `?burc=yengec`
 - `renk` (colour, color): a colour family (colours[] in catalog.json). Example: `?renk=mavi`
 
-A value that is not understood is not applied and the studio says so in one quiet line. Theme priority: taslar, then burc, then renk. `mors` is not combined with desen, cap, burc, renk or yazi.
+A value that is not understood is not applied and the studio says so in one quiet line. Theme priority: taslar, then burc, then renk. `mors` is not combined with desen, cap, burc, renk, yazi or figur, and the disc carries either `yazi` or `figur`.
 
+## Laser engraving
+In MORYUNA Studio a person can lay out a laser engraving on a charm and preview it on the piece in 3D: text, symbols and emoji, their own photo, a star map for a date and place, or the phase of the moon, on several charm shapes. It is a preview: orders are not open yet.
+- By link: a name or date (`yazi`) or one symbol (`figur`) on the round silver-tone disc.
+- Through the MCP server: the same, and an original line drawing or the person's own photo on that disc, applied in the in-chat card.
+- Only in the studio: the star map, the moon phase and the other charm shapes. Neither a link nor an MCP tool can add them.
+
+## Stones and patterns
 Stones (ids; names in four languages are in the catalog): agate, amethyst, black-tourmaline, carnelian, citrine, garnet, hematite, jade, labradorite, lapis, larvikite, malachite, moonstone, onyx, opal, pearl, pink-opal, tiger-eye, turquoise, unakite.
 Patterns: mirror-focal, rhythm, ombre, cluster, accent, blend, station, symmetry, alternation, graduated, size-alternation, color-progression.
 
@@ -59,8 +67,8 @@ Patterns: mirror-focal, rhythm, ombre, cluster, accent, blend, station, symmetry
 - https://tasarla.moryuna.com/en/?yap=kolye&mors=ANNE
 - https://tasarla.moryuna.com/en/?yap=kolye&burc=yengec
 - https://tasarla.moryuna.com/en/?yap=bileklik&taslar=ametist&yazi=Elif
+- https://tasarla.moryuna.com/en/?yap=kolye&taslar=granat&figur=2764
 - https://tasarla.moryuna.com/en/?yap=bileklik&renk=mavi&desen=sade&olcu=17
-- https://tasarla.moryuna.com/en/?yap=bileklik&taslar=turkuaz,aytasi,inci&desen=simetrik&metal=gumus&olcu=18
 
 ## Ready designs
 Each ready design has a page with a representative 3D render (not a photograph of a manufactured piece) and an «open in the studio» link. Gallery: [Türkçe](https://tasarla.moryuna.com/tasarimlar/) · [English](https://tasarla.moryuna.com/en/designs/) · [Español](https://tasarla.moryuna.com/es/disenos/) · [Deutsch](https://tasarla.moryuna.com/de/designs/). The same list, with every language, page, design link and image, is in [/ai/catalog.json](https://tasarla.moryuna.com/ai/catalog.json) under `designs`.
