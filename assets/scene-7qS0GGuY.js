@@ -1,0 +1,1 @@
+import{n as e,t}from"./scene-RN-AK87m.js";import{t as n}from"./first-texture-prefetch-DAcN7TZW.js";export{t as createStudioScene,n as prefetchFirstModelTextures,e as studioTaniHook};
